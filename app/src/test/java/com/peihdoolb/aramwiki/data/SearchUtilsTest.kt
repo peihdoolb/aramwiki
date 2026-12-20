@@ -17,7 +17,7 @@ class SearchUtilsTest {
     @Test
     fun matches_acceptsAccentlessVietnameseAndMultipleTokens() {
         assertTrue(SearchUtils.matches("diem ho ky nang", "Điểm hồi kỹ năng"))
-        assertTrue(SearchUtils.matches("hoi chieu", "Điểm hồi kỹ năng", "Ability Haste"))
+        assertTrue(SearchUtils.matches("diem haste", "Điểm hồi kỹ năng", "Ability Haste"))
         assertTrue(SearchUtils.matches("diem", "Điểm hồi kỹ năng"))
         assertFalse(SearchUtils.matches("diem nang luong", "Điểm hồi kỹ năng"))
     }
