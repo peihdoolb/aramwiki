@@ -485,17 +485,17 @@ private fun QuickThirtySecondCard() {
         QuickStep(
             number = "01",
             title = "0–10 giây · Nhìn đội hình",
-            body = "Đội bạn thiếu sát thương vật lý, phép, mở giao tranh hay bảo kê? Chọn tướng theo vai trò còn thiếu, mở tab Tướng, ghim tướng tổ tiên và xem ngay thẻ cốt lõi, trang bị, ngọc cùng combo đề xuất."
+            body = "Đội bạn thiếu sát thương vật lý, phép, mở giao tranh hay bảo kê? Chọn tướng theo vai trò còn thiếu, mở tab Tướng, ghim tướng tổ tiên rồi chọn bảng ngọc ở đầu trang chi tiết."
         )
         QuickStep(
             number = "02",
-            title = "10–20 giây · Chọn một hướng thẻ",
-            body = "Ưu tiên thẻ cốt lõi Tier S+/S. Xác định bạn đang cấu rỉa, sốc sát thương, đánh hiệu ứng đòn đánh hay đỡ đòn. Chỉ chọn thẻ linh hoạt khi nó bổ khuyết tình huống; đừng trộn nhiều hướng đến mức không hoàn thành được combo."
+            title = "10–20 giây · Chọn hướng thẻ và combo",
+            body = "Thẻ cường hóa và combo được xếp Tier cao trước, ưu tiên BUG/EX và thẻ đã ghim. Xác định bạn đang cấu rỉa, sốc sát thương, đánh hiệu ứng đòn đánh hay đỡ đòn; chỉ chọn thẻ linh hoạt khi nó bổ khuyết tình huống. Mỗi combo đã kèm sẵn bản dựng 6 trang bị riêng cho tướng."
         )
         QuickStep(
             number = "03",
-            title = "20–30 giây · Chốt đồ, ngọc và lối chơi",
-            body = "Lên trang bị cốt lõi trước, chọn giày ưu tiên, rồi chọn bảng ngọc hợp lối chơi. Chỉ mua món Đại Gia 4000 vàng khi đã có thẻ Đại Gia và đã hoàn thành trang bị lõi thường; đừng tiêu hết vàng vào lựa chọn tình huống khi còn thiếu món chính."
+            title = "20–30 giây · Chốt trang bị sau cùng",
+            body = "Theo bản dựng của combo đã chọn, mua đúng thứ tự: giày ưu tiên → trang bị cốt lõi → lựa chọn tình huống. Nếu không theo combo riêng, dùng lộ trình mặc định ở cuối trang tướng. Chỉ mua món Đại Gia 4000 vàng khi đã có thẻ Đại Gia và hoàn thành trang bị lõi thường."
         )
         Surface(
             shape = RoundedCornerShape(10.dp),
