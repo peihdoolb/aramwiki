@@ -4,7 +4,11 @@ import android.content.Context
 import com.peihdoolb.aramwiki.data.model.*
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonNull
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.io.File
@@ -73,6 +77,58 @@ class AramRepository(private val context: Context) {
             return cached.readText(Charsets.UTF_8)
         }
         return context.assets.open("data/$fileName").bufferedReader(Charsets.UTF_8).use { it.readText() }
+    }
+
+    /**
+     * /api/items returns localized maps such as name:{en,zh,ko}; the bundled
+     * snapshot and the Kotlin models use the flattened English strings. Flatten
+     * before validation/caching so the in-app updater is lossless.
+     */
+    private fun normalizeRemoteItems(raw: String): String {
+        val root = json.parseToJsonElement(raw) as? JsonObject ?: error("Gói trang bị không phải JSON object.")
+        val source = root["items"] as? JsonArray ?: error("Gói trang bị thiếu mảng items.")
+        val normalized = source.map { element ->
+            val obj = element as? JsonObject ?: error("Phần tử trang bị không hợp lệ.")
+            val map = obj.toMutableMap()
+            for (field in listOf("name", "stats", "effect", "aramNote")) {
+                val localized = map[field] as? JsonObject
+                if (localized != null) {
+                    map[field] = localized["en"] ?: JsonPrimitive("")
+                }
+            }
+            if (map["equipId"] == JsonNull) map["equipId"] = JsonPrimitive(0)
+            JsonObject(map)
+        }
+        val out = root.toMutableMap().apply { put("items", JsonArray(normalized)) }
+        return json.encodeToString(JsonObject.serializer(), JsonObject(out))
+    }
+
+    /**
+     * The public champions index is intentionally small. Enrich it with the
+     * summary-only fields already bundled with the app (archetype, tags, VI
+     * title, counts). Brand-new champions without details simply use defaults.
+     */
+    private fun normalizeRemoteChampions(raw: String, previous: Map<String, ChampionSummary>): String {
+        val root = json.parseToJsonElement(raw) as? JsonObject ?: error("Gói tướng không phải JSON object.")
+        val source = root["champions"] as? JsonArray ?: error("Gói tướng thiếu mảng champions.")
+        val normalized = source.map { element ->
+            val obj = element as? JsonObject ?: error("Phần tử tướng không hợp lệ.")
+            val id = (obj["id"] as? JsonPrimitive)?.content.orEmpty()
+            val old = previous[id]
+            val map = obj.toMutableMap()
+            if (old != null) {
+                if (map["archetype"] == null) map["archetype"] = JsonPrimitive(old.archetype)
+                if (map["tags"] == null) map["tags"] = JsonArray(old.tags.map { JsonPrimitive(it) })
+                if (map["ddId"] == null) map["ddId"] = old.ddId?.let { JsonPrimitive(it) } ?: JsonNull
+                if (map["titleVi"] == null) map["titleVi"] = JsonPrimitive(old.titleVi)
+                if (map["hiddenCount"] == null) map["hiddenCount"] = JsonPrimitive(old.hiddenCount)
+                if (map["comboCount"] == null) map["comboCount"] = JsonPrimitive(old.comboCount)
+                if (map["pinnedComboCount"] == null) map["pinnedComboCount"] = JsonPrimitive(old.pinnedComboCount)
+            }
+            JsonObject(map)
+        }
+        val out = root.toMutableMap().apply { put("champions", JsonArray(normalized)) }
+        return json.encodeToString(JsonObject.serializer(), JsonObject(out))
     }
 
     suspend fun loadAll() = withContext(Dispatchers.IO) {
@@ -226,9 +282,9 @@ class AramRepository(private val context: Context) {
 
             val remoteCards = fetch("$base/data/cards.json")
             val remoteSets = fetch("$base/api/sets")
-            val remoteItems = fetch("$base/api/items")
+            val remoteItems = normalizeRemoteItems(fetch("$base/api/items"))
             val remoteRunes = fetch("$base/api/runes")
-            val remoteChamps = fetch("$base/data/champions.json")
+            val remoteChamps = normalizeRemoteChampions(fetch("$base/data/champions.json"), champById)
             val remoteSim = runCatching { fetch("$base/data/sim-card-bench.json") }.getOrNull()
 
             // Validate every payload before touching the cache. A partial or

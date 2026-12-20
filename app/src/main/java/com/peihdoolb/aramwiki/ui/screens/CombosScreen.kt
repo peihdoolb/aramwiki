@@ -179,7 +179,7 @@ private fun ComboListCard(
                 primary = repo.comboName(combo, mode),
                 englishOriginal = combo.en,
                 mode = mode,
-                fontSize = 14.5,
+                fontSize = 14.5f,
                 maxLines = 2
             )
 

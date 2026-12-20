@@ -364,7 +364,7 @@ private fun AugmentCardGridTile(
                         primary = repository.cardName(card, langMode),
                         englishOriginal = card.en,
                         mode = langMode,
-                        fontSize = 13,
+                        fontSize = 13f,
                         maxLines = 2
                     )
                     Row(
@@ -440,7 +440,7 @@ private fun AugmentSetCard(
                         primary = repository.setName(set, langMode),
                         englishOriginal = set.en,
                         mode = langMode,
-                        fontSize = 14.5,
+                        fontSize = 14.5f,
                         maxLines = 2
                     )
                     Row(

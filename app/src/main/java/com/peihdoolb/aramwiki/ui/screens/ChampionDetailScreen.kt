@@ -281,7 +281,7 @@ fun ChampionDetailScreen(
                                                 bootItem?.let { repository.itemName(it, langMode) } ?: bootRef.en,
                                                 bootRef.en,
                                                 langMode,
-                                                fontSize = 13.5
+                                                fontSize = 13.5f
                                             )
                                             val s = bootItem?.let { repository.itemStats(it, langMode) }.orEmpty()
                                             if (s.isNotBlank()) {
@@ -387,7 +387,7 @@ fun ChampionDetailScreen(
                                         primary = card?.let { repository.cardName(it, langMode) } ?: rec.en,
                                         englishOriginal = card?.en ?: rec.en,
                                         mode = langMode,
-                                        fontSize = 12,
+                                        fontSize = 12f,
                                         maxLines = 1
                                     )
                                     if (!card?.tier.isNullOrBlank()) {
@@ -644,7 +644,7 @@ private fun ChampionComboCard(
                 primary = repository.comboName(combo, langMode),
                 englishOriginal = combo.en,
                 mode = langMode,
-                fontSize = 14.5,
+                fontSize = 14.5f,
                 maxLines = 2
             )
 
@@ -845,7 +845,7 @@ private fun ChampionCardRow(
                         primary = card?.let { repository.cardName(it, langMode) } ?: fallbackName,
                         englishOriginal = card?.en ?: fallbackName,
                         mode = langMode,
-                        fontSize = 13.5,
+                        fontSize = 13.5f,
                         modifier = Modifier.weight(1f)
                     )
                     if (!card?.tier.isNullOrBlank()) {

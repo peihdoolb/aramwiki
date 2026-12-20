@@ -342,7 +342,7 @@ private fun ShopItemListCard(
                     primary = repository.itemName(item, langMode),
                     englishOriginal = item.name,
                     mode = langMode,
-                    fontSize = 14,
+                    fontSize = 14f,
                     maxLines = 2
                 )
                 FlowRow(
@@ -429,7 +429,7 @@ private fun RuneListCard(
                     primary = repository.runeName(rune, langMode),
                     englishOriginal = rune.en,
                     mode = langMode,
-                    fontSize = 14,
+                    fontSize = 14f,
                     maxLines = 2
                 )
                 FlowRow(

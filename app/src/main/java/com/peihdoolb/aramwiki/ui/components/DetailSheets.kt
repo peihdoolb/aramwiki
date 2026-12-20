@@ -141,7 +141,7 @@ private fun CardSheetBody(
             borderWidth = 2.dp
         )
         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            LocalizedHeading(name, card.en, mode, fontSize = 17, maxLines = 2)
+            LocalizedHeading(name, card.en, mode, fontSize = 17f, maxLines = 2)
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                 verticalArrangement = Arrangement.spacedBy(4.dp)
@@ -342,7 +342,7 @@ private fun ItemSheetBody(
             borderWidth = 2.dp
         )
         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            LocalizedHeading(name, item.name, mode, fontSize = 17, maxLines = 2)
+            LocalizedHeading(name, item.name, mode, fontSize = 17f, maxLines = 2)
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                 verticalArrangement = Arrangement.spacedBy(4.dp)
@@ -466,7 +466,7 @@ private fun RuneSheetBody(
             borderWidth = 2.dp
         )
         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            LocalizedHeading(name, rune.en, mode, fontSize = 17, maxLines = 2)
+            LocalizedHeading(name, rune.en, mode, fontSize = 17f, maxLines = 2)
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                 verticalArrangement = Arrangement.spacedBy(4.dp)
@@ -571,7 +571,7 @@ private fun ComboSheetBody(
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            LocalizedHeading(name, combo.en, mode, fontSize = 17, maxLines = 3)
+            LocalizedHeading(name, combo.en, mode, fontSize = 17f, maxLines = 3)
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                 verticalArrangement = Arrangement.spacedBy(4.dp)
@@ -611,7 +611,7 @@ private fun ComboSheetBody(
         ) {
             GameIcon(repo.cardIconUri(card.id), card.en, 44.dp, borderColor = AramColors.tierColor(card.tier))
             Column(modifier = Modifier.weight(1f)) {
-                LocalizedHeading(repo.cardName(card, mode), card.en, mode, fontSize = 14)
+                LocalizedHeading(repo.cardName(card, mode), card.en, mode, fontSize = 14f)
                 Text(
                     repo.cardDesc(card, mode),
                     color = AramColors.TextSecondary,
@@ -686,7 +686,7 @@ private fun ComboSheetBody(
             ) {
                 GameIcon(repo.itemIconUri(item.id), item.name, 40.dp)
                 Column(modifier = Modifier.weight(1f)) {
-                    LocalizedHeading(repo.itemName(item, mode), item.name, mode, fontSize = 13.5)
+                    LocalizedHeading(repo.itemName(item, mode), item.name, mode, fontSize = 13.5f)
                     val s = repo.itemStats(item, mode)
                     if (s.isNotBlank()) {
                         Text(s, color = AramColors.Gold, fontSize = 11.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
