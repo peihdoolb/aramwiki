@@ -153,6 +153,9 @@ private fun CardSheetBody(
                 if (card.bonus) {
                     SmallTagPill("Thẻ thưởng", AramColors.Amber)
                 }
+                if (mode != LanguageMode.EN_ONLY && repo.vi.cards[card.id]?.descVi.isNullOrBlank()) {
+                    SmallTagPill("EN · chưa có bản dịch", AramColors.Amber)
+                }
             }
         }
         IconButton(onClick = onDismiss) {
@@ -355,6 +358,9 @@ private fun ItemSheetBody(
                 if (item.kejin) {
                     SmallTagPill("Đại Gia · 4000 vàng", AramColors.Purple)
                 }
+                if (mode != LanguageMode.EN_ONLY && repo.vi.items[item.id]?.effectVi.isNullOrBlank()) {
+                    SmallTagPill("EN · chưa có bản dịch", AramColors.Amber)
+                }
             }
         }
         IconButton(onClick = onDismiss) {
@@ -470,6 +476,9 @@ private fun RuneSheetBody(
                 if (rune.usedByChampions > 0) {
                     SmallTagPill("${rune.usedByChampions} tướng dùng", AramColors.Emerald)
                 }
+                if (mode != LanguageMode.EN_ONLY && repo.vi.runes[rune.id]?.descVi.isNullOrBlank()) {
+                    SmallTagPill("EN · chưa có bản dịch", AramColors.Amber)
+                }
             }
         }
         IconButton(onClick = onDismiss) {
@@ -576,6 +585,9 @@ private fun ComboSheetBody(
                 }
                 if (!combo.verifiedPatch.isNullOrBlank()) {
                     SmallTagPill("Xác nhận ${combo.verifiedPatch}", AramColors.Emerald)
+                }
+                if (mode != LanguageMode.EN_ONLY && repo.vi.combos[combo.id]?.descVi.isNullOrBlank()) {
+                    SmallTagPill("EN · chưa có bản dịch", AramColors.Amber)
                 }
             }
         }

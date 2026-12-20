@@ -280,7 +280,7 @@ fun LocalizedHeading(
     mode: LanguageMode,
     modifier: Modifier = Modifier,
     maxLines: Int = 2,
-    fontSize: Int = 14
+    fontSize: Float = 14f
 ) {
     Column(modifier = modifier) {
         Text(

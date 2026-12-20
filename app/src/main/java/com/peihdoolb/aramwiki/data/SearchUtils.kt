@@ -45,7 +45,7 @@ object SearchUtils {
         "heal", "healing" -> "Hồi máu"
         "shield" -> "Tạo khiên"
         "tank" -> "Đỡ đòn"
-        "speed", "haste" -> "Hồi kỹ năng"
+        "speed", "haste" -> "Điểm hồi kỹ năng"
         "summon", "minion" -> "Triệu hồi"
         "dash", "mobility" -> "Cơ động"
         "range" -> "Tầm đánh"

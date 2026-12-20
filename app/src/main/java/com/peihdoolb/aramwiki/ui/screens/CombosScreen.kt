@@ -28,7 +28,7 @@ import com.peihdoolb.aramwiki.data.model.LanguageMode
 import com.peihdoolb.aramwiki.ui.components.*
 import com.peihdoolb.aramwiki.ui.theme.AramColors
 
-private val COMBO_TIERS = listOf("Tất cả", "Cộng đồng", "EX", "S+", "S", "A+", "A")
+private val COMBO_TIERS = listOf("Tất cả", "Cộng đồng", "EX", "S+", "S", "A+", "A", "B")
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable

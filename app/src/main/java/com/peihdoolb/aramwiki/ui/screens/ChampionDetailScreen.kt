@@ -160,6 +160,9 @@ fun ChampionDetailScreen(
                                     ) {
                                         Icon(Icons.Rounded.Lightbulb, null, tint = AramColors.Gold, modifier = Modifier.size(16.dp))
                                         Text("Hướng dẫn nhanh", color = AramColors.Gold, fontSize = 12.5.sp, fontWeight = FontWeight.Bold)
+                                        if (langMode != LanguageMode.EN_ONLY && repository.vi.champions[detail.id]?.tipsVi.isNullOrBlank()) {
+                                            SmallTagPill("EN · chưa có bản dịch", AramColors.Amber)
+                                        }
                                     }
                                     Text(tips, color = AramColors.TextPrimary, fontSize = 13.5.sp, lineHeight = 20.sp)
                                 }
@@ -181,6 +184,9 @@ fun ChampionDetailScreen(
                                     ) {
                                         Icon(Icons.Rounded.Tune, null, tint = AramColors.Cyan, modifier = Modifier.size(15.dp))
                                         Text("Điều chỉnh ARAM (Patch ${detail.patch.ifBlank { repository.meta.patch }})", color = AramColors.Cyan, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                        if (langMode != LanguageMode.EN_ONLY && repository.vi.champions[detail.id]?.balanceVi.isNullOrBlank()) {
+                                            SmallTagPill("EN", AramColors.Amber)
+                                        }
                                     }
                                     Text(balance, color = AramColors.TextPrimary, fontSize = 13.sp, lineHeight = 19.sp)
                                 }
@@ -377,11 +383,12 @@ fun ChampionDetailScreen(
                                     borderColor = AramColors.tierColor(card?.tier ?: "")
                                 )
                                 Column {
-                                    Text(
-                                        card?.let { repository.cardName(it, langMode) } ?: rec.en,
-                                        color = AramColors.TextPrimary,
-                                        fontSize = 12.sp,
-                                        fontWeight = FontWeight.Medium
+                                    LocalizedHeading(
+                                        primary = card?.let { repository.cardName(it, langMode) } ?: rec.en,
+                                        englishOriginal = card?.en ?: rec.en,
+                                        mode = langMode,
+                                        fontSize = 12,
+                                        maxLines = 1
                                     )
                                     if (!card?.tier.isNullOrBlank()) {
                                         Text(

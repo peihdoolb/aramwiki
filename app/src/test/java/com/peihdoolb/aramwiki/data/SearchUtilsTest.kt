@@ -1,0 +1,68 @@
+package com.peihdoolb.aramwiki.data
+
+import com.peihdoolb.aramwiki.data.model.LanguageMode
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class SearchUtilsTest {
+    @Test
+    fun normalize_removesVietnameseDiacriticsAndFoldsD() {
+        assertEquals("diem so toc chien", SearchUtils.normalize("  Điểm số Tốc Chiến  "))
+        assertEquals("dau si duong dan", SearchUtils.normalize("Đấu sĩ Đường dẫn"))
+        assertEquals("", SearchUtils.normalize("   "))
+    }
+
+    @Test
+    fun matches_acceptsAccentlessVietnameseAndMultipleTokens() {
+        assertTrue(SearchUtils.matches("diem ho ky nang", "Điểm hồi kỹ năng"))
+        assertTrue(SearchUtils.matches("hoi chieu", "Điểm hồi kỹ năng", "Ability Haste"))
+        assertTrue(SearchUtils.matches("diem", "Điểm hồi kỹ năng"))
+        assertFalse(SearchUtils.matches("diem nang luong", "Điểm hồi kỹ năng"))
+    }
+
+    @Test
+    fun matches_combinesEnglishVietnameseAndPunctuation() {
+        val fields = arrayOf("Hiệu ứng đòn đánh", "On-Hit", "Hiệu ứng cộng thêm vào mỗi đòn đánh thường")
+        assertTrue(SearchUtils.matches("on hit", *fields))
+        assertTrue(SearchUtils.matches("HIEU UNG don", *fields))
+        assertTrue(SearchUtils.matches("", *fields))
+        assertFalse(SearchUtils.matches("true damage", *fields))
+    }
+
+    @Test
+    fun tierRank_ordersExclusiveThenStandardTiers() {
+        assertEquals(0, SearchUtils.tierRank("EX"))
+        assertEquals(0, SearchUtils.tierRank("T0"))
+        assertEquals(1, SearchUtils.tierRank("S+"))
+        assertEquals(1, SearchUtils.tierRank("T1"))
+        assertTrue(SearchUtils.tierRank("S") < SearchUtils.tierRank("A"))
+        assertTrue(SearchUtils.tierRank("A") < SearchUtils.tierRank("B"))
+        assertTrue(SearchUtils.tierRank("B") < SearchUtils.tierRank("C"))
+        assertEquals(9, SearchUtils.tierRank("không rõ"))
+    }
+
+    @Test
+    fun glossaryLabels_coverGameTermsUsedByCards() {
+        assertEquals("Sát thương chuẩn", SearchUtils.tagVi("true-damage"))
+        assertEquals("Hiệu ứng đòn đánh", SearchUtils.tagVi("on-hit"))
+        assertEquals("Sát thương theo thời gian", SearchUtils.tagVi("dot"))
+        assertEquals("Điểm hồi kỹ năng", SearchUtils.tagVi("haste"))
+        assertEquals("Hồi máu", SearchUtils.tagVi("healing"))
+        assertEquals("Pháp sư", SearchUtils.roleVi("Mage"))
+        assertEquals("Đỡ đòn", SearchUtils.roleVi("Tank"))
+        assertEquals("Ngọc siêu cấp", SearchUtils.runePathVi("keystone"))
+        assertEquals("Đại gia (Big Spender)", SearchUtils.categoryVi("kejin"))
+    }
+
+    @Test
+    fun pickText_honoursLanguageModeAndFallsBackToEnglish() {
+        assertEquals("Tiếng Việt", SearchUtils.pickText("Tiếng Việt", "English", LanguageMode.BILINGUAL))
+        assertEquals("Tiếng Việt", SearchUtils.pickText("Tiếng Việt", "English", LanguageMode.VI_ONLY))
+        assertEquals("English", SearchUtils.pickText("Tiếng Việt", "English", LanguageMode.EN_ONLY))
+        assertEquals("English", SearchUtils.pickText("", "English", LanguageMode.BILINGUAL))
+        assertEquals("English", SearchUtils.pickText("", "English", LanguageMode.VI_ONLY))
+        assertEquals("Tiếng Việt", SearchUtils.pickText("Tiếng Việt", "", LanguageMode.EN_ONLY))
+    }
+}
