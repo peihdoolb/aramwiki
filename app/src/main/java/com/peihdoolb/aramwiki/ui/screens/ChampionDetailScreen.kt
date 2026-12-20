@@ -90,7 +90,9 @@ fun ChampionDetailScreen(
         ?.let { repository.runeBuildLabel(detail.id, it, langMode) }
         .orEmpty()
 
-    val bugExCount = allCombos.count { it.pinKind == ComboPinKind.PINNED_EX }
+    val bugExCount = allCombos.count {
+        it.combo.category.equals("bug", ignoreCase = true) || it.combo.tier.equals("EX", ignoreCase = true)
+    }
     val pinnedCount = allCombos.count { it.pinKind != ComboPinKind.RECOMMENDED && it.pinKind != ComboPinKind.PINNED_EX }
     val sPlusCount = allCombos.count { it.combo.tier.equals("S+", ignoreCase = true) }
     val totalRecommended = webGuide?.quickPicks?.size ?: 0
@@ -455,9 +457,9 @@ fun ChampionDetailScreen(
             if (allCombos.isNotEmpty()) {
                 item {
                     SectionHeader(
-                        title = "Combo đề xuất (thứ tự theo web)",
+                        title = "Combo đề xuất",
                         count = allCombos.size,
-                        subtitle = "Bước 2 · $bugExCount BUG/EX · $pinnedCount đã ghim · $sPlusCount S+ nằm trên · Mỗi combo đã kèm bản dựng 6 trang bị riêng"
+                        subtitle = "Bước 2 · Ưu tiên BUG/EX ($bugExCount) → đã ghim ($pinnedCount) → S+ ($sPlusCount) → bậc thấp · Cùng nhóm xếp theo thứ tự web · Mỗi combo kèm bản dựng 6 trang bị riêng"
                     )
                 }
                 items(allCombos, key = { "combo_${it.combo.id}" }) { comboItem ->

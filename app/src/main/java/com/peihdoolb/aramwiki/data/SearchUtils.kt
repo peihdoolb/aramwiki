@@ -1,6 +1,7 @@
 package com.peihdoolb.aramwiki.data
 
 import com.peihdoolb.aramwiki.data.model.ComboEntry
+import com.peihdoolb.aramwiki.data.model.ComboPinKind
 import java.text.Normalizer
 
 object SearchUtils {
@@ -158,6 +159,17 @@ object SearchUtils {
     fun comboSortPriority(combo: ComboEntry): Int = when {
         combo.category.equals("bug", ignoreCase = true) || combo.tier.equals("EX", ignoreCase = true) -> 0
         combo.community -> 1
+        combo.tier.equals("S+", ignoreCase = true) -> 2
+        else -> 3
+    }
+
+    /**
+     * Champion-detail priority: BUG/EX (including community EX), then every
+     * pinned/community combo, then regular S+, then lower tiers.
+     */
+    fun championComboPriority(combo: ComboEntry, pinKind: ComboPinKind): Int = when {
+        combo.category.equals("bug", ignoreCase = true) || combo.tier.equals("EX", ignoreCase = true) -> 0
+        pinKind == ComboPinKind.COMMUNITY || pinKind == ComboPinKind.CURATED || pinKind == ComboPinKind.PINNED_EX -> 1
         combo.tier.equals("S+", ignoreCase = true) -> 2
         else -> 3
     }

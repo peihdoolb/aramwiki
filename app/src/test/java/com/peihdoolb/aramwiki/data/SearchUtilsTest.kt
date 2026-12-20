@@ -2,6 +2,7 @@ package com.peihdoolb.aramwiki.data
 
 import com.peihdoolb.aramwiki.data.model.LanguageMode
 import com.peihdoolb.aramwiki.data.model.ComboEntry
+import com.peihdoolb.aramwiki.data.model.ComboPinKind
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -85,6 +86,23 @@ class SearchUtilsTest {
                 combo(tier = "S+")
             ).sortedBy { SearchUtils.comboSortPriority(it) }.map { it.tier to it.community } ==
                 listOf("EX" to false, "S" to true, "S+" to false, "A" to false)
+        )
+    }
+
+    @Test
+    fun championComboPriority_groupsBugExThenPinnedThenSPlus() {
+        fun combo(tier: String, category: String = "") =
+            ComboEntry(id = "test", tier = tier, category = category)
+
+        assertEquals(0, SearchUtils.championComboPriority(combo("EX"), ComboPinKind.COMMUNITY))
+        assertEquals(0, SearchUtils.championComboPriority(combo("S", "bug"), ComboPinKind.RECOMMENDED))
+        assertEquals(1, SearchUtils.championComboPriority(combo("S"), ComboPinKind.CURATED))
+        assertEquals(1, SearchUtils.championComboPriority(combo("A"), ComboPinKind.COMMUNITY))
+        assertEquals(2, SearchUtils.championComboPriority(combo("S+"), ComboPinKind.RECOMMENDED))
+        assertEquals(3, SearchUtils.championComboPriority(combo("S"), ComboPinKind.RECOMMENDED))
+        assertTrue(
+            SearchUtils.championComboPriority(combo("S+"), ComboPinKind.RECOMMENDED) <
+                SearchUtils.championComboPriority(combo("S"), ComboPinKind.RECOMMENDED)
         )
     }
 }

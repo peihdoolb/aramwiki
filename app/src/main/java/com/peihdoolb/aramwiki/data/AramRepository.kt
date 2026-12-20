@@ -273,13 +273,13 @@ class AramRepository(private val context: Context) {
                 )
             }.sortedWith(
                 compareBy(
-                    // All combos currently shown by aramwiki come first, in the
-                    // exact order Bug/EX, pinned and top-ranked picks appear there.
-                    { it.webOrder ?: Int.MAX_VALUE },
-                    // Extra related combos then follow the same priority:
-                    // community -> BUG/EX -> pinned -> S+ -> lower tiers.
-                    { it.pinKind.ordinal },
+                    // Hard priority requested for the champion screen:
+                    // BUG/EX -> pinned/community -> regular S+ -> lower tiers.
+                    { SearchUtils.championComboPriority(it.combo, it.pinKind) },
                     { SearchUtils.tierRank(it.combo.tier) },
+                    // Within the same priority group/tier, the live web order wins.
+                    { it.webOrder == null },
+                    { it.webOrder ?: Int.MAX_VALUE },
                     { -it.score },
                     { it.combo.en.lowercase() }
                 )
