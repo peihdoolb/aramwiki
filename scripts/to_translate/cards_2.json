@@ -1,0 +1,418 @@
+{
+ "leviathan": {
+  "en": "Leviathan",
+  "descEn": "Grow 20%. Every 10% growth grants 3% AD and AP up to 60%. Shrinking converts to growth."
+ },
+ "backup_battery": {
+  "en": "Backup Battery",
+  "descEn": "Fight briefly after death and reduce respawn time by 30%."
+ },
+ "cross_starlight": {
+  "en": "Cross Starlight",
+  "descEn": "Spells and attacks add magic damage every 5s. In addition to AD/AP, CN lists 6% max mana and the TW capture lists 6% max health."
+ },
+ "starburst_cc": {
+  "en": "Starburst CC",
+  "descEn": "Crowd control deals area magic damage of 50 plus 20% of each resistance."
+ },
+ "feather_barrage": {
+  "en": "Feather Barrage",
+  "descEn": "Attacks launch four blades behind the target, or six on a crit."
+ },
+ "plague_brand": {
+  "en": "Plague Brand",
+  "descEn": "Attacks mark for true damage. Five stacks deal area true damage, slow by 40% and spread marks."
+ },
+ "charged_shield": {
+  "en": "Charged Shield",
+  "descEn": "When incoming damage fills the meter, shield for 20% of stored damage and reset basic abilities, once per 5s."
+ },
+ "binding_chains": {
+  "en": "Binding Chains",
+  "descEn": "Crowd control links an enemy champion for 5% max health magic damage and damages enemies along the chain."
+ },
+ "jeweled_gauntlet": {
+  "en": "Jeweled Gauntlet",
+  "descEn": "Ability damage and healing can crit. Gain 25% crit chance plus an additional 3% of AP."
+ },
+ "master_of_duality": {
+  "en": "Master of Duality",
+  "descEn": "Attacks on champions stack AP and spell hits stack AD for 4s. CN: 5 per hit; TW capture: 4."
+ },
+ "windspeakers_blessing": {
+  "en": "Windspeaker's Blessing",
+  "descEn": "Healing or shielding grants the target 15 plus 1.5 per target level in armor and MR for 3s."
+ },
+ "original_titanic": {
+  "en": "Original Titanic Hydra",
+  "descEn": "Gain 15 AD plus 2% bonus health as AD. Spells and attacks cleave for physical damage scaling with bonus health."
+ },
+ "original_heartsteel": {
+  "en": "Original Heartsteel",
+  "descEn": "Enhances Heartsteel range and shortens its charge and cooldown by 40% in the CN capture or 50% in the TW record. This is an augment, not the shop item."
+ },
+ "unbreakable_shield": {
+  "en": "Unbreakable Shield",
+  "descEn": "Gain crowd control immunity while shielded. It ends when the shield breaks."
+ },
+ "ultimate_revolution": {
+  "en": "Ultimate Revolution",
+  "descEn": "Every 50s, gain an opportunity to cast your ultimate twice."
+ },
+ "infernal_conduit": {
+  "en": "Infernal Conduit",
+  "descEn": "Spells stack a 5s burn with increased damage above 10 and 20 stacks. Burns also shorten basic cooldowns."
+ },
+ "cant_touch_this": {
+  "en": "Can't Touch This",
+  "descEn": "Become immune to damage for 2s on casting R. Cooldown: 8s. This does not imply CC immunity."
+ },
+ "heart_melody": {
+  "en": "Heart Melody",
+  "descEn": "Gain 15% heal and shield power and 1 ability haste per 1% heal and shield power."
+ },
+ "runic_censer": {
+  "en": "Runic Censer",
+  "descEn": "Receiving a heal or shield gives 20% attack speed and 20 haste for 4s. Further stacks add 5% attack speed and 5 haste, up to five stacks."
+ },
+ "celestial_body": {
+  "en": "Celestial Body",
+  "descEn": "Gain bonus health (900 in CN, 600 in the TW capture). Get an extra augment only if you are the sole melee champion."
+ },
+ "recursion": {
+  "en": "Recursion",
+  "descEn": "Gain ability haste: 60 in the CN screenshot, 45 in the TW record."
+ },
+ "spellblade_combo": {
+  "en": "Spellblade Combo",
+  "descEn": "The next attack within 10s of casting strikes an extra time for 100% damage."
+ },
+ "blood_pact_scorch": {
+  "en": "Blood Pact: Scorch",
+  "descEn": "Lower health grants up to 80 AD or 180 AP."
+ },
+ "blood_pact_abyss": {
+  "en": "Blood Pact: Abyssal Armor",
+  "descEn": "Lower health grants up to 60 armor and MR."
+ },
+ "dive_bomber": {
+  "en": "Dive Bomber",
+  "descEn": "Explode on death for 20% target max health true damage. Respawn time falls by 30%."
+ },
+ "slow_detonate": {
+  "en": "Slow Detonate",
+  "descEn": "Slowing an enemy deals area adaptive damage once per second."
+ },
+ "cc_master": {
+  "en": "CC Master",
+  "descEn": "Gain 75 ability haste for crowd control abilities."
+ },
+ "willpower": {
+  "en": "Willpower",
+  "descEn": "Below 30% health, restore 40% max health over 3s. Applying CC cuts 10s off the 50s cooldown."
+ },
+ "twice_thrice": {
+  "en": "Twice Thrice",
+  "descEn": "Attacks have a chance to strike again. CN screenshot: 40%; TW record: 20%."
+ },
+ "scoped_weapons": {
+  "en": "Scoped Weapons",
+  "descEn": "Gain 200 attack range as melee or 100 as ranged. Does not extend ability range."
+ },
+ "apex_inventor": {
+  "en": "Apex Inventor",
+  "descEn": "Grants item haste, not champion haste: 250 in the CN capture and 150 in the TW record."
+ },
+ "darksoul_chain": {
+  "en": "Darksoul Hunter's Chain",
+  "descEn": "Spells mark enemies. Attacks deal bonus physical damage to marked enemies that can crit and carry on-hit effects."
+ },
+ "piercing_spellblade": {
+  "en": "Piercing Spellblade",
+  "descEn": "The next attack within 10s of casting reduces nearby enemies’ resists by 10 and speed by 20% for 3s, dealing magic damage over time."
+ },
+ "windwalk": {
+  "en": "Windwalk",
+  "descEn": "Giving a heal or shield grants you 15% move speed for 3s."
+ },
+ "heavy_hitter": {
+  "en": "Heavy Hitter",
+  "descEn": "Gain 400 bonus health and 10% size per 1,000 bonus health. Attacks add 1.5% bonus health as true damage."
+ },
+ "haste_fusion": {
+  "en": "Haste Fusion",
+  "descEn": "Gain 50 summoner spell haste. Casting one grants 30% decaying speed and CC immunity for 3s."
+ },
+ "magic_missile": {
+  "en": "Magic Missile",
+  "descEn": "Ability hits fire three missiles, each dealing 5–15 true damage plus 0.4–0.8% target max health magic damage, scaling with distance."
+ },
+ "thread_the_needle": {
+  "en": "Thread the Needle",
+  "descEn": "Gain both armor and magic penetration: 20% in the CN screenshot, 15% in the TW capture."
+ },
+ "firebrand": {
+  "en": "Firebrand",
+  "descEn": "Attacks stack a physical burn dealing 1.5% target max health per stack over 5s."
+ },
+ "spell_expert": {
+  "en": "Spell Expert",
+  "descEn": "Gain summoner spell haste: 150 in the CN screenshot, 120 in the TW record."
+ },
+ "with_haste": {
+  "en": "With Haste",
+  "descEn": "Gain movement speed equal to 150% of ability haste."
+ },
+ "life_guard": {
+  "en": "Life Guard",
+  "descEn": "Close-range damage triggers a knockback, 40% max-health shield and 20% move speed. Long-range hits shorten the 35s cooldown."
+ },
+ "levin_mastery": {
+  "en": "Levin Mastery",
+  "descEn": "Attacks arc lightning to other nearby enemy champions for adaptive damage."
+ },
+ "witchful_thinking": {
+  "en": "Witchful Thinking",
+  "descEn": "Gain flat and percentage AP. CN: 50 and 10%; TW capture: 30 and 8%."
+ },
+ "stubborn_giant": {
+  "en": "Stubborn Giant",
+  "descEn": "Gain 20% size. Each 1% size adds 0.5% CC duration and 1% tenacity, up to 50% tenacity."
+ },
+ "executioner": {
+  "en": "Executioner",
+  "descEn": "Deal 10% more damage below half target health. Takedowns reduce active cooldowns by 10s."
+ },
+ "cooldown_meow": {
+  "en": "Cooldown! Meow!",
+  "descEn": "Gain 100 ability haste for projectile abilities only."
+ },
+ "ice_cold": {
+  "en": "Ice Cold",
+  "descEn": "Your slows additionally reduce the target’s movement speed by 75."
+ },
+ "crit_ascension": {
+  "en": "Crit Ascension",
+  "descEn": "Crits reduce remaining ultimate cooldown by 2% of its maximum duration."
+ },
+ "thunder_equipment": {
+  "en": "Thunder Equipment",
+  "descEn": "Item damage arcs for 40% of that damage as physical damage and slows by 20% for 1s. Cooldown: 0.5s per item source."
+ },
+ "nebula_rift": {
+  "en": "Nebula Rift",
+  "descEn": "Gain 20% size. Taking damage has a 15% chance to steal 1% max health and 10 speed from nearby enemies, with a 0.5s cooldown."
+ },
+ "smaller_and_smaller": {
+  "en": "Smaller & Smaller",
+  "descEn": "Shrink 20% and gain 20% speed. Each takedown shrinks you another 0.8% and grants 1 move speed."
+ },
+ "speed_empower": {
+  "en": "Speed Empower",
+  "descEn": "Deal 0.6% extra damage per 10 speed ahead of the target. Every 10 bonus speed grants 3% heal and shield power."
+ },
+ "crit_empower": {
+  "en": "Crit Empower",
+  "descEn": "Crits give 20% speed for 2.5s and add magic damage scaling with crit chance, reaching 50% at 100% chance."
+ },
+ "dizzy_strikes": {
+  "en": "Dizzy Strikes",
+  "descEn": "Attacks have a 50% chance to stun for 0.1s."
+ },
+ "dying_whisper": {
+  "en": "Dying Whisper",
+  "descEn": "Gain 25% crit chance. Crits grant 20% speed for 1s and add 3% of target missing health as true damage."
+ },
+ "vulnerability": {
+  "en": "Vulnerability",
+  "descEn": "Item damage and ability DoTs can crit. Gain 25% crit chance."
+ },
+ "shadow_runner": {
+  "en": "Shadow Runner",
+  "descEn": "Gain 200 movement speed for 2s after using a movement ability or leaving stealth."
+ },
+ "star_overdrive": {
+  "en": "Starfire Overdrive",
+  "descEn": "Allies in the field gain 50 range (75 melee). Incoming damage charges an 8s boost of 50% attack and movement speed."
+ },
+ "pix_trick": {
+  "en": "Pix’s Trick",
+  "descEn": "Knocks up divers for 0.3s every 5s. Damage charges an 8s window of +20% ally size and a cleanse each second inside the field."
+ },
+ "star_wish": {
+  "en": "Starlit Recovery",
+  "descEn": "Allies inside recover 3% max mana every 5s. When charged by damage, the field restores 30% of prior damage every 3s for 8s."
+ },
+ "pandora_gear": {
+  "en": "Pandora’s Equipment",
+  "descEn": "Unlock a dedicated slot and an item with three random passives, not actives. Reroll those passives for 750 gold."
+ },
+ "debuff_stacker": {
+  "en": "Double Debuff Stacks",
+  "descEn": "Stacks enemy debuffs 100% faster. This does not double personal growth or every passive."
+ },
+ "siren_rush": {
+  "en": "Emergency Siren",
+  "descEn": "Moving toward an ally below half health grants 50% move speed and 30% heal and shield power."
+ },
+ "protein_shake": {
+  "en": "Protein Shake",
+  "descEn": "Gain 10% heal and shield power plus scaling from 8% of armor and magic resistance."
+ },
+ "ultimate_awakening": {
+  "en": "Ultimate Awakening",
+  "descEn": "Gain 50 ultimate haste. Casting R resets basic abilities, with a 10s cooldown on the reset."
+ },
+ "final_form": {
+  "en": "Final Form",
+  "descEn": "Casting R grants a 30% max-health shield, 20% omnivamp and 20% move speed for 8s. Cooldown: 16s."
+ },
+ "deathless_beat": {
+  "en": "Deathless Beat",
+  "descEn": "Lethal damage triggers 1s of invulnerability and unstoppable, heals 15–25% max health and resets basic abilities. Takedowns refresh the 5s slow immunity and 45% speed buff. 150s cooldown."
+ },
+ "angelic_ascent": {
+  "en": "Angelic Ascent",
+  "descEn": "Attacks stack speed and grant move speed at full stacks. Gain range at level 5, waves at full stacks at 9, and permanent full stacks plus more range at 13."
+ },
+ "cross_blast": {
+  "en": "Cross Blast",
+  "descEn": "Store up to five bombs, one every 5s. Ability hits plant bombs that explode after 2.5s, can chain and earn coins on hit."
+ },
+ "broken_blade": {
+  "en": "Broken Blade Sequence",
+  "descEn": "Dash after casting to earn a coin and empower your next attack with area physical damage. Check where the dash will end."
+ },
+ "carnival_song": {
+  "en": "Carnival Song",
+  "descEn": "Alternates a shield and 25% movement speed for nearby allies every 5s. Buffs last 3s and each cast earns a coin."
+ },
+ "iron_hooves": {
+  "en": "Iron Hooves",
+  "descEn": "Moving builds speed and earns coins. An energized attack spends the speed bonus for extra physical damage."
+ },
+ "rust_orange": {
+  "en": "Rust Orange",
+  "descEn": "Spray nearby enemies each second. Four coats throw a can and shred both resists by 30% for 2s. Paint hurts enemies and heals allies."
+ },
+ "neon_pink": {
+  "en": "Neon Pink",
+  "descEn": "Takedowns throw paint and grant 25% attack speed and 30% move speed for 6s, stacking up to five times."
+ },
+ "rest_note": {
+  "en": "Rest Note",
+  "descEn": "Stealth or a dash empowers the next attack with a whirlwind that deals true damage and knocks up for 0.5s."
+ },
+ "next_beat": {
+  "en": "Drop the Beat",
+  "descEn": "Moving and attacking charge an extended-range attack that blinks to the target and deals true damage. Ranged users take a range penalty."
+ },
+ "golden_single": {
+  "en": "Golden Single",
+  "descEn": "Gain five Steelbuff stacks every 6s. Ability hits advance the timer by 0.5s; 100 stacks open a chest."
+ },
+ "minion_master": {
+  "en": "Minion Master",
+  "descEn": "Summons gain 50% size, maximum health and damage. Most useful with durable pets."
+ },
+ "minion_dive": {
+  "en": "Minion Dive",
+  "descEn": "Summon damage adds 50% physical damage that counts as your ability damage."
+ },
+ "stealth_cut": {
+  "en": "Stealth Syncopation",
+  "descEn": "Dashes or stealth summon a Prism. Prism generation increases by 100%; up to six can be held."
+ },
+ "refracting_steps": {
+  "en": "Refracting Steps",
+  "descEn": "Attacking a champion generates a Prism. Prisms can hit two additional targets."
+ },
+ "deadly_tour": {
+  "en": "Deadly Tour",
+  "descEn": "Generate one Prism per 200 distance moved in combat and six on a kill. Prisms beyond six attack immediately."
+ },
+ "eight_scope": {
+  "en": "8× Scope",
+  "descEn": "Choose again from up to three range-related augments. This is not a fixed range bonus."
+ },
+ "believers_blessing": {
+  "en": "Believer’s Blessing",
+  "descEn": "Heal or shield an ally to bless them for 8s. Their damage builds Devotion; at 50, a shockwave executes enemies below 6% health."
+ },
+ "double_shot": {
+  "en": "Double Shot",
+  "descEn": "Gain 25% crit chance. Critical hits apply an extra on-hit effect at 30% strength."
+ },
+ "fanatic": {
+  "en": "Fanatic",
+  "descEn": "Gain 15% crit and 20% attack speed. AP adds up to 20% more crit and 40% more attack speed."
+ },
+ "mana_infusion": {
+  "en": "Mana Infusion",
+  "descEn": "Spend 2.5% max mana per attack for bonus magic damage, with a missile every third attack. Maximum mana also grants attack speed."
+ },
+ "last_train": {
+  "en": "Last City Train",
+  "descEn": "On death a train rushes toward the attacker, knocking up and dealing true damage along its path. Respawn time falls by 30%."
+ },
+ "shared_recovery": {
+  "en": "Shared Recovery",
+  "descEn": "When a nearby ally receives healing or shielding, you receive 50% of it. This flows in the opposite direction to Transmissible Agents."
+ },
+ "ap_to_ad": {
+  "en": "AP to AD",
+  "descEn": "Convert 100% of AP to AD. Check your ratios before giving up AP."
+ },
+ "dash_mastery": {
+  "en": "Dash Mastery",
+  "descEn": "Gain 120 ability haste on mobility abilities only."
+ },
+ "blooming_life": {
+  "en": "Blooming Life",
+  "descEn": "Your healing and recovery deal 50% of the amount as magic damage to nearby enemies."
+ },
+ "draw_your_sword": {
+  "en": "Draw Your Sword",
+  "descEn": "Become melee, trading range for attack damage, health, attack speed, lifesteal and movement speed. Avoid if you rely on range."
+ },
+ "forbidden_evil": {
+  "en": "Forbidden Evil",
+  "descEn": "Gain 8 adaptive force and another 0.4 permanently per ability hit."
+ },
+ "restless_recovery": {
+  "en": "Restless Recovery",
+  "descEn": "Heal for 30–90 plus 1% maximum health per 1,000 distance moved."
+ },
+ "ad_to_ap": {
+  "en": "AD to AP",
+  "descEn": "Convert bonus AD to AP at a 300% ratio. Check that your abilities benefit from AP."
+ },
+ "ruined_touch": {
+  "en": "Ruined Touch",
+  "descEn": "Abilities deal 70% damage up front and 15% of original damage as magic damage each second for 5s. Trades burst for sustained damage."
+ },
+ "virtuous_cycle": {
+  "en": "Virtuous Cycle",
+  "descEn": "Healing adds a 30% shield and shielding adds a 30% heal. Do not assume recursive triggers."
+ },
+ "first_aid": {
+  "en": "First Aid Kit",
+  "descEn": "Increases outgoing healing by 30%, not shielding."
+ },
+ "the_blade_seeker": {
+  "en": "The Blade Seeker",
+  "descEn": "[Bonus Easter Egg · Spiritwind Blade] Unlocks the Flying Sword augment pool and summons a Sword Spirit. Choose Red Sword (Crimson Shadowflight): ability hits launch a flying sword dealing adaptive damage that counts as a basic attack, can critically strike, and applies on-hit effects; or Blue Sword (Azure Moonfall): basic-attack hits launch a flying sword dealing adaptive damage and applying ability-hit effects. Triggering the Spiritwind Blade Easter egg also grants +1 reroll in Round 1."
+ },
+ "blademanship": {
+  "en": "Blademanship",
+  "descEn": "[Bonus Easter Egg · Spiritwind Blade] Requires The Blade Seeker. Grants +1 Flying Sword and unlocks 1 of 3 Sword Stances: Sword Shuttle (the sword pierces out and back; its trajectory counts as a dash/movement trigger for augments like Shadow Footwork stealth and Earthwake even without a dash skill), Sword Orbit (swords orbit you continuously in melee combat) or Sword Counter (taking damage launches counter-swords)."
+ },
+ "sword_arts": {
+  "en": "Sword Arts",
+  "descEn": "[Bonus Easter Egg · Spiritwind Blade] Requires The Blade Seeker. Unlocks 1 of 4 active [Flying Sword] Summoner Spells: Heaven-Earth Strike (also searched as Qiankun Reversal, the most reliable burst), All-Severing Slash (dash-slash through enemies, recast to snap back), Sweeping Cleave (teamfight area slash) or Myriad Blades (also called Ten Thousand Swords, a volley that needs 3-4+ swords). The 3 Sword Stances come from Blademanship instead."
+ },
+ "anvil_specialist": {
+  "en": "Anvil Specialist",
+  "descEn": "[Bonus Easter Egg · Body Cultivation] Unlocks the Stat Anvil in the shop (850g per forge) and grants bonus free Stat Anvils as you level up (+1 free forge every 3 champion levels; also triggerable via the limited-time store Easter egg item). Each forge offers up to 3 random stat upgrades stacking up to 40 layers, unlocking bonus and hidden item passive effects at stat milestones and beyond 40 stacks — playable as pure zero-item Anvil hyper-scaling or hybrid item + Anvil builds."
+ }
+}

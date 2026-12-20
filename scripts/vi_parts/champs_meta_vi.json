@@ -1,0 +1,518 @@
+{
+  "coreReasons": {
+    "Ranged champions get 100 extra range, making it safer to attack while waiting for Meeps.": "Tướng đánh xa được cộng thêm 100 tầm đánh, giúp đánh thường an toàn hơn khi chờ hồi Meep.",
+    "Land Q outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng Q từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "Poke for 15% of enemy max health per charge. Four charges drop bombs. Shrapnel is not required.": "Cấu rỉa gây sát thương bằng 15% máu tối đa của địch mỗi điểm tích trữ. Đủ 4 điểm sẽ thả bom. Không bắt buộc phải có Shrapnel.",
+    "Ability hits fire three missiles that scale with travel distance. Keep space for better poke.": "Đánh trúng bằng kỹ năng sẽ bắn ra 3 tên lửa có sát thương tăng theo quãng đường bay. Giữ khoảng cách để cấu rỉa hiệu quả hơn.",
+    "Abilities apply a 5s burn. Burn damage increases by 50% above 10 stacks and by 100% above 20.": "Kỹ năng gây thiêu đốt trong 5 giây. Sát thương thiêu đốt tăng thêm 50% khi trên 10 cộng dồn và 100% khi trên 20 cộng dồn.",
+    "Land W / E outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng W / E từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "Item and ability damage over time can crit. Prefer it when you already have a sustained damage source.": "Sát thương theo thời gian từ trang bị và kỹ năng có thể chí mạng. Ưu tiên chọn khi bạn đã có nguồn sát thương duy trì.",
+    "Constant auto-attacks feed Blue Sword: each hit also fires ability-hit effects.": "Đánh thường liên tục kích hoạt Blue Sword: mỗi đòn đánh cũng gây thêm hiệu ứng trúng kỹ năng.",
+    "Projectiles gain 50% speed and 20% damage. You still need to lead moving targets.": "Đường đạn tăng 50% tốc độ bay và 20% sát thương. Bạn vẫn cần đón đầu các mục tiêu đang di chuyển.",
+    "Attacks refund 0.8s of cooldown. The value depends on how often you can safely attack.": "Đòn đánh thường hoàn trả 0.8 giây hồi chiêu. Giá trị phụ thuộc vào tần suất bạn có thể đánh thường an toàn.",
+    "Frequent spell hits feed Red Sword: each one launches a crit-capable on-hit sword.": "Tung kỹ năng trúng liên tục kích hoạt Red Sword: mỗi lần sẽ phóng ra một thanh kiếm gây hiệu ứng đòn đánh và có thể chí mạng.",
+    "Land QQ / QW outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng QQ / QW từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "Lower base HP makes a defensive shield more valuable against divers.": "Máu cơ bản thấp khiến lá chắn phòng thủ giá trị hơn khi đối đầu với tướng lao vào.",
+    "Land W outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng W từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "Use the mitigation and missiles during R while enemies are nearby.": "Tận dụng khả năng giảm sát thương và tên lửa trong thời gian dùng R khi có kẻ địch ở gần.",
+    "Land W / Q outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng W / Q từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "Land E / Q outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng E / Q từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "Land Q / E outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng Q / E từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "Basic attacks bring Q back sooner for the next last hit. The increase from 5 to 6 stacks comes from Q itself.": "Đánh thường giúp hồi Q sớm hơn cho lần kết liễu lính tiếp theo. Mức tăng từ 5 lên 6 cộng dồn đến từ chính chiêu Q.",
+    "Trade empowered attacks against champions to build health. Q last hits build ability damage separately.": "Trao đổi đòn đánh cường hóa lên tướng để tích máu. Kết liễu bằng Q tích sát thương kỹ năng riêng biệt.",
+    "Land E outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng E từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "Faster Q attacks reward crit investment while kiting.": "Tốc độ đánh Q nhanh hơn giúp tận dụng tốt trang bị chí mạng khi thả diều.",
+    "With lower HP scaling on E, AP benefits more of your kit.": "Khi tỷ lệ máu trên E thấp hơn, SMPT mang lại lợi ích cho nhiều kỹ năng trong bộ chiêu hơn.",
+    "Protection on R buys time to land Q3 now that you take more damage.": "Khả năng bảo vệ khi dùng R giúp câu giờ để tung Q3 khi bạn phải chịu nhiều sát thương hơn.",
+    "A late-game scaler: the Stat Anvil turns spare gold and level-up forges into lasting stats.": "Lựa chọn tăng tiến sức mạnh cuối trận: Stat Anvil chuyển vàng dư và các lần rèn khi lên cấp thành chỉ số vĩnh viễn.",
+    "Damaging items trigger lightning and a slow. Items that only grant stats cannot trigger it.": "Trang bị gây sát thương sẽ kích hoạt tia sét và làm chậm. Trang bị chỉ cộng chỉ số thuần túy không thể kích hoạt hiệu ứng này.",
+    "E can share part of its shield, not add 40% to the primary target.": "E có thể chia sẻ một phần lá chắn của nó, chứ không cộng thêm 40% cho mục tiêu chính.",
+    "The extra starting range helps you stack attacks without jumping in.": "Tầm đánh khởi đầu cộng thêm giúp bạn tích đòn đánh mà không cần lao vào.",
+    "A shorter W cooldown favors repeated spell-to-attack trades.": "Hồi chiêu W ngắn hơn rất phù hợp cho các pha trao đổi xen kẽ tung chiêu và đánh thường liên tục.",
+    "Land Q + E outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng Q + E từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây.",
+    "The 2s damage immunity begins when you cast R. Check allied follow-up before you start it.": "2 giây miễn nhiễm sát thương bắt đầu ngay khi bạn tung R. Hãy kiểm tra đồng đội có theo kịp không trước khi mở chiêu.",
+    "Q attack speed gives more opportunities to refund cooldowns with basic attacks.": "Tốc độ đánh từ Q tạo thêm nhiều cơ hội hoàn trả hồi chiêu bằng đòn đánh thường.",
+    "Weave an attack after unburrowing, then start the Q sequence.": "Xen kẽ một đòn đánh thường sau khi trồi lên, rồi bắt đầu chuỗi chiêu Q.",
+    "Q attacks build Resolve. Don’t rely on a full-stack revive during a short trade.": "Các đòn đánh từ Q giúp tích Resolve. Đừng quá trông chờ vào hồi sinh đầy cộng dồn trong các pha trao đổi ngắn.",
+    "Use the speed after tunneling to line up the knock-up.": "Tận dụng tốc độ di chuyển sau khi đào hầm để căn chuẩn pha hất tung.",
+    "Focus a wounded target, then use the takedown refund to escape.": "Dồn sát thương vào mục tiêu thấp máu, sau đó tận dụng hoàn trả hồi chiêu khi tham gia hạ gục để rút lui.",
+    "Check the CC block is ready before tunneling into a root.": "Kiểm tra hiệu ứng chặn khống chế đã sẵn sàng chưa trước khi đào hầm vào chiêu trói chân.",
+    "Consider this for repeated burrow heals rather than burst.": "Cân nhắc lựa chọn này để hồi máu liên tục khi độn thổ thay vì sốc sát thương.",
+    "Sustained attacks with Blade of the Ruined King help secure the first takedown.": "Đánh thường duy trì cùng Blade of the Ruined King giúp đảm bảo mạng hạ gục đầu tiên.",
+    "Use the mitigation and missiles during E while enemies are nearby.": "Tận dụng khả năng giảm sát thương và tên lửa trong thời gian dùng E khi có kẻ địch ở gần.",
+    "A CC block on the way in matters more than chasing one extra attack.": "Một lớp chặn khống chế khi lao vào quan trọng hơn việc cố rướn thêm một đòn đánh thường.",
+    "Alternate Duet’s camouflage with R. Let the true damage mark resolve before the next trade.": "Xen kẽ ngụy trang của Duet với R. Hãy chờ dấu ấn sát thương chuẩn kích hoạt xong trước pha trao đổi tiếp theo.",
+    "Front-load damage as you leave camouflage.": "Dồn sát thương ngay khi bạn thoát khỏi trạng thái ngụy trang.",
+    "Faster Fury gains help you use crit movement speed to chase or retreat.": "Tích Fury nhanh hơn giúp bạn tận dụng tốc độ di chuyển từ chí mạng để truy đuổi hoặc rút lui.",
+    "Land W + Q outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.": "Trúng W + Q từ ngoài vòng tròn để đặt hồi chiêu của kỹ năng đó về 0.5 giây và giảm hồi chiêu R đi 0.5 giây."
+  },
+  "runeBuildLabels": {
+    "On-Hit Carry": "Chủ lực Hiệu ứng đòn đánh",
+    "Heal / Catch Support": "Hỗ trợ Hồi máu / Bắt lẻ",
+    "Long-Range Poke": "Cấu rỉa tầm xa",
+    "Burst / Takedown Snowball": "Sốc sát thương / Lăn cầu tuyết hạ gục",
+    "Battle-Mage Sustain": "Pháp sư giao tranh Hồi phục",
+    "On-Hit Reset": "Hiệu ứng đòn đánh Tái lập chiêu",
+    "Drain-Tank Bruiser": "Đấu sĩ Hút máu chống chịu",
+    "Sustained Spell Carry": "Chủ lực Tung chiêu duy trì",
+    "Poke & Snipe": "Cấu rỉa & Bắn tỉa",
+    "Glacial CC Engage": "Mở giao tranh khống chế Băng giá",
+    "Grasp HP Stacking": "Grasp tích máu",
+    "AP Hook One-Shot": "Kéo SMPT sốc chết",
+    "Sustained DPS vs Tanks": "Sát thương duy trì khắc Tank",
+    "Burst / Poke Reset": "Sốc sát thương / Cấu rỉa tái lập",
+    "Dive Assassin": "Sát thủ lao vào",
+    "Harvest Snowball": "Thu thập Lăn cầu tuyết",
+    "Aery / Guardian Enchanter": "Thuật sư Aery / Guardian",
+    "Poke / AP Carry": "Cấu rỉa / Chủ lực SMPT",
+    "Burst One-Shot": "Sốc sát thương kết liễu",
+    "Poke & Reset": "Cấu rỉa & Tái lập chiêu",
+    "Conqueror Brawl": "Đấu tay đôi Conqueror",
+    "Grasp Frontline": "Tuyến trước Grasp",
+    "Q-Stack Raid Boss": "Trùm cuối tích Q",
+    "AP E-Poke Burn": "SMPT cấu rỉa E thiêu đốt",
+    "AP Burn E-Max": "SMPT thiêu đốt tối đa E",
+    "AP Brawler": "Đấu sĩ SMPT",
+    "AP Burst Dive": "Lao vào sốc SMPT",
+    "Attack-Speed On-Hit": "Tốc độ đánh Hiệu ứng đòn đánh",
+    "Venom Poke / Burn": "Cấu rỉa độc / Thiêu đốt",
+    "Burn / Poke Hybrid": "Lai Thiêu đốt / Cấu rỉa",
+    "Grasp Sustain Frontline": "Tuyến trước hồi phục Grasp",
+    "Conqueror Bruiser": "Đấu sĩ Conqueror",
+    "Hybrid Attack Speed": "Lai Tốc độ đánh",
+    "AP W-Snipe Poke": "SMPT bắn tỉa cấu rỉa W",
+    "AP On-Hit Carry": "Chủ lực SMPT Hiệu ứng đòn đánh",
+    "Heal / Peel Utility": "Hồi máu / Bảo kê đa dụng",
+    "AP Cask Nuke": "SMPT nổ thùng rượu",
+    "AP Ult One-Shot": "SMPT sốc chiêu cuối",
+    "Heartsteel Armor Tank": "Chống chịu giáp Heartsteel",
+    "AD On-Hit Reset": "SMVL Hiệu ứng đòn đánh tái lập",
+    "AP Meditate Drain-Tank": "SMPT Thiền hồi máu chống chịu",
+    "Crit Brawler": "Đấu sĩ chí mạng",
+    "Attack-Speed Raid": "Càn quét Tốc độ đánh",
+    "Lethal Tempo On-Hit": "Lethal Tempo Hiệu ứng đòn đánh",
+    "Lethality Poke": "Cấu rỉa Sát lực",
+    "AP Blight One-Shot": "SMPT kích nổ Blight sốc chết",
+    "Dash Burst": "Lướt sốc sát thương",
+    "Duelist Bruiser": "Đấu sĩ song đấu",
+    "AP Nuke": "SMPT dồn nổ",
+    "AD Crit Flay One-Shot": "SMVL chí mạng Flay sốc chết",
+    "AP Dragon Nuke": "SMPT hóa rồng dồn nổ"
+  },
+  "runeBuildNotes": {
+    "Chimes feed Bard's on-hit autos; Lethal Tempo turns him into a ranged attack-speed carry.": "Chuông (Chimes) cường hóa đòn đánh hiệu ứng đòn đánh của Bard; Lethal Tempo biến hắn thành chủ lực đánh xa thiên về tốc độ đánh.",
+    "Aery and Revitalize amplify Healing Shrines and shields while Cosmic Binding picks off targets.": "Aery và Revitalize khuếch đại Healing Shrines và lá chắn trong khi Cosmic Binding bắt lẻ mục tiêu.",
+    "Comet and Scorch turn every long-range spell into free damage while Manaflow keeps mana and haste flowing.": "Comet và Scorch biến mọi kỹ năng tầm xa thành sát thương miễn phí, còn Manaflow duy trì năng lượng và điểm hồi kỹ năng.",
+    "Electrocute plus Axiom Arcanist spikes your ult, and each takedown refunds cooldown for the next fight.": "Electrocute kết hợp Axiom Arcanist giúp chiêu cuối tăng đột biến sát thương, và mỗi lần tham gia hạ gục sẽ hoàn trả hồi chiêu cho giao tranh tiếp theo.",
+    "Conqueror stacks from spell weaving and heals you in long brawls, so you can stay inside the fight.": "Conqueror tích cộng dồn từ việc xen kẽ kỹ năng và hồi máu trong giao tranh kéo dài, giúp bạn trụ vững giữa đội hình địch.",
+    "Lethal Tempo attack speed and Triumph heal let you reset on every takedown.": "Tốc độ đánh từ Lethal Tempo và hồi máu từ Triumph giúp bạn tái lập chiêu sau mỗi lần tham gia hạ gục.",
+    "Grasp and Revitalize turn heal cards into a sustain engine that outlasts the enemy.": "Grasp và Revitalize biến các thẻ hồi máu thành cỗ máy hồi phục giúp bạn trụ lâu hơn kẻ địch.",
+    "Conqueror stacks quickly from fast casts, and Legend: Haste keeps skills ready.": "Conqueror tích cộng dồn nhanh nhờ tung chiêu liên tục, còn Legend: Haste giữ kỹ năng luôn sẵn sàng.",
+    "First Strike and Scorch punish anyone in range; Cut Down handles the tank at over 60% HP.": "First Strike và Scorch trừng phạt bất kỳ ai lọt vào tầm; Cut Down xử lý tướng chống chịu có trên 60% máu.",
+    "Ice Overlord locks the engage target down; Colossus gives a shield on entry.": "Ice Overlord khóa chặt mục tiêu mở giao tranh; Colossus tạo lá chắn khi lao vào.",
+    "Grasp makes the tank deal damage while healing from every trade.": "Grasp giúp tướng chống chịu gây sát thương đồng thời hồi máu trong mọi pha trao đổi.",
+    "Grasp and Overgrowth stack max HP, and every HP point adds Heartsteel and Grasp damage.": "Grasp và Overgrowth tích máu tối đa, và mỗi điểm máu đều cộng thêm sát thương cho Heartsteel và Grasp.",
+    "Rocket Grab drags a target into Electrocute and Gathering Storm, and Axiom Arcanist boosts the follow-up ult for a one-shot.": "Rocket Grab kéo mục tiêu vào Electrocute và Gathering Storm, còn Axiom Arcanist cường hóa chiêu cuối nối tiếp để sốc chết mục tiêu.",
+    "Ice Overlord slows everything you engage on; Colossus shields you for the entry.": "Ice Overlord làm chậm mọi mục tiêu bạn mở giao tranh; Colossus tạo lá chắn khi lao vào.",
+    "Lethal Tempo scales attack speed and Cut Down removes the tank's HP advantage.": "Lethal Tempo tăng tiến tốc độ đánh và Cut Down hóa giải lợi thế máu của tướng chống chịu.",
+    "First Strike opens fights with extra damage and gold, and Coup de Grace finishes low-HP targets.": "First Strike mở giao tranh với sát thương và vàng cộng thêm, còn Coup de Grace kết liễu mục tiêu thấp máu.",
+    "Dash in, Sudden Impact adds true damage, Electrocute pops the target, and Eyeball Collection snowballs takedowns.": "Lướt vào, Sudden Impact cộng thêm sát thương chuẩn, Electrocute kích nổ mục tiêu, và Eyeball Collection lăn cầu tuyết từ các mạng hạ gục.",
+    "Nonstop 5v5 fights feed Dark Harvest; Axiom Arcanist refunds your ult on each takedown.": "Giao tranh 5v5 liên tục nuôi Dark Harvest; Axiom Arcanist hoàn trả hồi chiêu cuối sau mỗi lần tham gia hạ gục.",
+    "Aery heals and shields allies on poke; Revitalize amplifies every heal and shield card.": "Aery hồi máu và tạo lá chắn cho đồng minh khi cấu rỉa; Revitalize khuếch đại mọi thẻ hồi máu và tạo lá chắn.",
+    "Arcane Comet and Scorch let the support win lane by poke and finish with burst.": "Arcane Comet và Scorch giúp hỗ trợ thắng đường bằng cấu rỉa rồi kết liễu bằng sốc sát thương.",
+    "Electrocute and Gathering Storm make the first full combo kill squishies before they react.": "Electrocute và Gathering Storm giúp chuỗi combo đầu tiên hạ gục tướng máu giấy trước khi chúng kịp phản ứng.",
+    "First Strike rewards poking first; Scorch and Manaflow keep the pressure on until you can finish.": "First Strike tưởng thưởng cho việc cấu rỉa trước; Scorch và Manaflow duy trì áp lực cho đến khi bạn kết liễu được mục tiêu.",
+    "Conqueror stacks in extended trades while Cut Down shreds tanks.": "Conqueror tích cộng dồn trong các pha trao đổi kéo dài trong khi Cut Down xé tan tướng chống chịu.",
+    "Grasp's max-HP damage and heal pair well with HP-stacking cards for an unkillable front line.": "Sát thương và hồi máu theo máu tối đa của Grasp kết hợp tốt với các thẻ tích máu để tạo thành tuyến trước bất tử.",
+    "Stack Siphoning Strike for huge HP and damage; Grasp turns every Q into permanent value.": "Tích Siphoning Strike để lấy lượng máu và sát thương khổng lồ; Grasp biến mỗi cú Q thành giá trị vĩnh viễn.",
+    "Spirit Fire zones plus Scorch and Comet burn the whole team from a safe distance.": "Vùng Spirit Fire cùng Scorch và Comet thiêu đốt cả đội địch từ khoảng cách an toàn.",
+    "Make It Rain zones proc Arcane Comet and Scorch repeatedly, while Manaflow Band keeps mana up for the burn.": "Vùng Make It Rain kích hoạt Arcane Comet và Scorch liên tục, còn Manaflow Band giữ năng lượng ổn định để thiêu đốt.",
+    "Conqueror gives AP bruisers staying power and Transcendence converts haste into damage.": "Conqueror mang lại khả năng trụ giao tranh cho đấu sĩ SMPT và Transcendence chuyển điểm hồi kỹ năng thành sát thương.",
+    "Electrocute and Axiom Arcanist make your combo-plus-ult kill a priority carry in one go.": "Electrocute và Axiom Arcanist giúp combo kèm chiêu cuối hạ gục chủ lực ưu tiên chỉ trong một lần tung chiêu.",
+    "Stealth ambush then on-hit attack speed stacks Lethal Tempo; Cut Down handles tanks.": "Phục kích tàng hình rồi đánh thường hiệu ứng đòn đánh để tích Lethal Tempo; Cut Down xử lý tướng chống chịu.",
+    "Venom stacks with First Strike and Scorch burn targets from the brush before the brawl.": "Venom kết hợp First Strike và Scorch thiêu đốt mục tiêu từ bụi cỏ trước khi giao tranh nổ ra.",
+    "On-hit procs refresh Lethal Tempo and Cut Down deals percent damage to tanks.": "Hiệu ứng đòn đánh làm mới Lethal Tempo và Cut Down gây sát thương theo phần trăm máu lên tướng chống chịu.",
+    "Ability poke with First Strike and Scorch lets you burn targets before the brawl starts.": "Cấu rỉa bằng kỹ năng với First Strike và Scorch giúp bạn bào máu mục tiêu trước khi giao tranh bắt đầu.",
+    "Grasp's heal and bonus damage keep bruiser tanks standing in long fights.": "Hồi máu và sát thương cộng thêm của Grasp giúp đấu sĩ chống chịu trụ vững trong giao tranh kéo dài.",
+    "Conqueror turns sustained melee into damage, healing and Cut Down burst on tanks.": "Conqueror chuyển hóa các pha cận chiến duy trì thành sát thương, hồi máu và sốc sát thương Cut Down lên tướng chống chịu.",
+    "Attack-speed spam with Lethal Tempo and Triumph evolves Q quickly and sustains fights.": "Đánh thường tốc độ cao với Lethal Tempo và Triumph giúp tiến hóa Q nhanh và trụ vững trong giao tranh.",
+    "Long-range W hits trigger First Strike and Scorch for map-wide poke.": "Các cú W tầm xa kích hoạt First Strike và Scorch để cấu rỉa trên toàn bản đồ.",
+    "Attack-speed spam with on-hit magic procs scales Lethal Tempo.": "Đánh thường tốc độ cao kèm hiệu ứng đòn đánh sát thương phép giúp tận dụng tối đa Lethal Tempo.",
+    "Grasp and Revitalize amplify ally heals and shields while you stay in the fight.": "Grasp và Revitalize khuếch đại hồi máu và lá chắn cho đồng minh trong khi bạn trụ lại giữa giao tranh.",
+    "Explosive Cask plus Axiom Arcanist boosted burst snowballs Dark Harvest.": "Explosive Cask cùng sát thương bùng nổ cường hóa bởi Axiom Arcanist giúp lăn cầu tuyết với Dark Harvest.",
+    "Axiom Arcanist boosts and refunds Unstoppable Force, and Electrocute finishes the carry it hits.": "Axiom Arcanist cường hóa và hoàn trả hồi chiêu Unstoppable Force, còn Electrocute kết liễu chủ lực trúng chiêu.",
+    "Grasp and Colossus stack bulk and shields for a pure engage frontline with Heartsteel cards.": "Grasp và Colossus cộng dồn độ chống chịu và lá chắn cho tuyến trước thuần mở giao tranh với các thẻ Heartsteel.",
+    "Alpha-strike resets with on-hit cards: Lethal Tempo attack speed, Cut Down and Triumph heal.": "Tái lập Alpha-strike với các thẻ hiệu ứng đòn đánh: tốc độ đánh Lethal Tempo, Cut Down và hồi máu Triumph.",
+    "Meditate plus Blooming Life: Revitalize boosts every heal into damage while Conqueror keeps you sustained.": "Meditate kết hợp Blooming Life: Revitalize chuyển hóa mọi hồi máu thành sát thương trong khi Conqueror giữ bạn trụ giao tranh.",
+    "Conqueror sustains the dive; Coup de Grace and Triumph finish and recover.": "Conqueror giúp trụ vững khi lao vào; Coup de Grace và Triumph lo phần kết liễu và hồi phục.",
+    "Lethal Tempo attack speed plus Cut Down melts tanks in sustained melee fights.": "Tốc độ đánh từ Lethal Tempo kết hợp Cut Down làm tan chảy tướng chống chịu trong giao tranh cận chiến kéo dài.",
+    "Stacked Blight detonations trigger Electrocute and Gathering Storm for a one-shot burst.": "Kích nổ Blight tích cộng dồn sẽ kích hoạt Electrocute và Gathering Storm để sốc chết mục tiêu.",
+    "Sudden Impact and Electrocute delete squishies right after a dash; Triumph heals the takedown.": "Sudden Impact và Electrocute bốc hơi tướng máu giấy ngay sau cú lướt; Triumph hồi máu khi tham gia hạ gục.",
+    "Conqueror gives sustained duel damage and healing; Cut Down cuts down tanks.": "Conqueror mang lại sát thương và hồi máu khi song đấu duy trì; Cut Down hạ gục tướng chống chịu.",
+    "Absolute Zero is amplified by Axiom Arcanist, and Dark Harvest feeds on nonstop fights.": "Absolute Zero được khuếch đại bởi Axiom Arcanist, và Dark Harvest tích sức mạnh nhờ giao tranh không ngừng.",
+    "Crit-scaling Death Sentence and Flay open with First Strike, and Coup de Grace finishes the target.": "Death Sentence và Flay tăng tiến theo chí mạng mở đầu với First Strike, rồi Coup de Grace kết liễu mục tiêu.",
+    "Dragon-form burn with Axiom Arcanist boosted ultimate stacks Dark Harvest every fight.": "Thiêu đốt dạng Rồng cùng chiêu cuối được Axiom Arcanist cường hóa giúp tích Dark Harvest mỗi giao tranh."
+  },
+  "hiddenMechanics": {
+    "Q refunds your whole kit|||Mystic Shot applies on-hit effects and each hit shortens your other cooldowns, so landing Q repeatedly keeps W, E and R close to ready. Skilled Sniper makes a Q that hits from outside the ring return to a 0.5s cooldown (and trims ultimate cooldown by 0.5s), creating a long-range Q loop.": {
+      "titleVi": "Q hoàn trả hồi chiêu toàn bộ kỹ năng",
+      "bodyVi": "Mystic Shot áp dụng hiệu ứng đòn đánh và mỗi lần trúng sẽ rút ngắn hồi chiêu các kỹ năng khác, nên bắn trúng Q liên tục giúp W, E và R gần như luôn sẵn sàng. Skilled Sniper đưa Q bắn trúng từ ngoài vòng tròn về hồi chiêu 0.5 giây (và giảm hồi chiêu cuối 0.5 giây), tạo thành vòng lặp Q tầm xa."
+    },
+    "E blink + Mirage Blade|||Arcane Shift is a blink, so Mirage Blade's on-hit cooldown reduction (15% of dash/blink cooldowns) lets you blink again almost immediately. Ethereal Weapon supports the same on-hit Q build; its 7.3h deactivation range is 25.": {
+      "titleVi": "Dịch chuyển E + Mirage Blade",
+      "bodyVi": "Arcane Shift là kỹ năng dịch chuyển (blink), nên giảm hồi chiêu hiệu ứng đòn đánh của Mirage Blade (15% hồi chiêu kỹ năng lướt/dịch chuyển) giúp bạn dịch chuyển lại gần như ngay lập tức. Ethereal Weapon hỗ trợ cùng lối lên Q hiệu ứng đòn đánh; tầm ngưng kích hoạt ở bản 7.3h là 25."
+    },
+    "R + Flash|||Trueshot Barrage (R) fires after a short cast. Flash right after releasing it to reposition out of danger while the wave travels across the map.": {
+      "titleVi": "R + Tốc Biến",
+      "bodyVi": "Trueshot Barrage (R) bắn ra sau một nhịp niệm ngắn. Hãy Tốc Biến ngay sau khi thả chiêu để tái định vị khỏi nguy hiểm trong khi làn sóng năng lượng bay ngang bản đồ."
+    },
+    "Q beam spam and Infernal Conduit|||Short AAA ARAM cooldowns let you recast Breath of Light continuously; each spell stacks Infernal Conduit's 5s burn (stronger past 10 and 20 stacks) and burns shorten basic cooldowns.": {
+      "titleVi": "Spam tia Q và Infernal Conduit",
+      "bodyVi": "Hồi chiêu ngắn trong AAA ARAM cho phép bạn niệm lại Breath of Light liên tục; mỗi kỹ năng tích cộng dồn thiêu đốt 5 giây của Infernal Conduit (mạnh hơn khi vượt 10 và 20 cộng dồn) và hiệu ứng thiêu đốt rút ngắn hồi chiêu kỹ năng cơ bản."
+    },
+    "Singularity pull setup|||Singularity pulls and detonates; time Q through the pulled group for a full beam channel.": {
+      "titleVi": "Thiết lập kéo bằng Singularity",
+      "bodyVi": "Singularity kéo gom kẻ địch rồi phát nổ; hãy căn thời gian quét tia Q xuyên qua nhóm bị kéo để giữ trọn kênh tia."
+    },
+    "Health is the resource|||Mundo's W burns his own health to damage nearby enemies, and R restores a large %max-HP. Heavy Hitter and Original Titanic Hydra both scale off bonus health, so grow it first.": {
+      "titleVi": "Máu là tài nguyên chính",
+      "bodyVi": "W của Mundo đốt máu bản thân để gây sát thương kẻ địch xung quanh, còn R hồi một lượng lớn % máu tối đa. Heavy Hitter và Original Titanic Hydra đều tăng tiến theo máu cộng thêm, nên hãy ưu tiên tích máu trước."
+    },
+    "Q cleaver|||Infected Bonesaw hits for %current-HP damage, so poke early; Goliath gives 30% more health and 10% adaptive force.": {
+      "titleVi": "Dao phay Q",
+      "bodyVi": "Infected Bonesaw gây sát thương theo % máu hiện tại nên hãy cấu rỉa sớm; Goliath cho thêm 30% máu và 10% sức mạnh thích ứng."
+    },
+    "Takedowns reset everything|||Katarina's takedowns fully reset her cooldowns, so Shunpo (E) chains from kill to kill; blink to a landed dagger to pick it up and deal its damage. Do not spend R (Death Lotus) on a lone target when a reset is near; wait for the cleanup.": {
+      "titleVi": "Hạ gục tái lập toàn bộ chiêu",
+      "bodyVi": "Tham gia hạ gục của Katarina đặt lại toàn bộ hồi chiêu, nên Shunpo (E) nối chuỗi từ mạng này sang mạng khác; dịch chuyển tới dao găm đã rơi để nhặt và gây sát thương. Đừng dùng R (Death Lotus) lên một mục tiêu đơn lẻ khi sắp có tái lập; hãy chờ để dọn giao tranh."
+    },
+    "Dash haste + on-hit hybrid|||Dash Mastery gives 120 ability haste on mobility abilities only, which makes Shunpo nearly spammable. Her hybrid on-hit damage also benefits from Hextech Shrapnel, which converts half of the damage to the other type.": {
+      "titleVi": "Điểm hồi chiêu lướt + hiệu ứng đòn đánh lai",
+      "bodyVi": "Dash Mastery cho 120 điểm hồi kỹ năng chỉ áp dụng cho kỹ năng cơ động, khiến Shunpo gần như spam được liên tục. Sát thương hiệu ứng đòn đánh lai của cô cũng hưởng lợi từ Hextech Shrapnel, chuyển đổi một nửa sát thương sang loại còn lại."
+    },
+    "Move during R channel|||On Wild Rift mobile you can keep steering Katarina with the joystick while Death Lotus (R) channels, so she follows targets and steps out of zones mid-spin; only crowd control interrupts it.": {
+      "titleVi": "Di chuyển khi vận R",
+      "bodyVi": "Trên Tốc Chiến di động bạn vẫn có thể điều khiển Katarina bằng cần gạt khi đang vận Death Lotus (R), giúp bám sát mục tiêu và né vùng nguy hiểm giữa lúc xoay; chỉ có khống chế cứng mới ngắt được chiêu."
+    },
+    "Blaze vs Darkin Beacon|||Q/W/E apply Blaze; the third stack detonates for a max-HP burst and the burn runs 4s. Blaze ticks are all magic damage, so repeated burn does not retrigger Darkin Beacon (it needs a different damage type): land one physical or true hit to proc it, and read its counter as the card's extra true damage only.": {
+      "titleVi": "Blaze so với Darkin Beacon",
+      "bodyVi": "Q/W/E gây Blaze; cộng dồn thứ ba phát nổ theo % máu tối đa và thiêu đốt kéo dài 4 giây. Mọi nhịp thiêu đốt của Blaze đều là sát thương phép, nên thiêu đốt lặp lại không tự kích hoạt lại Darkin Beacon (cần một loại sát thương khác): hãy tung 1 đòn vật lý hoặc sát thương chuẩn để kích hoạt, và đọc bộ đếm của thẻ chỉ tính phần sát thương chuẩn cộng thêm của thẻ."
+    },
+    "Pillar of Flame / R bounces|||Pyroclasm bounces between nearby enemies and can bounce on a lone target several times, stacking Blaze fast. Cast W/E first so the R bounces detonate stacks instead of starting them. Infernal Conduit adds more burn stacks per spell.": {
+      "titleVi": "Pillar of Flame / Nảy chiêu R",
+      "bodyVi": "Pyroclasm nảy qua lại giữa các kẻ địch ở gần và có thể nảy nhiều lần lên một mục tiêu đơn lẻ, tích Blaze rất nhanh. Hãy tung W/E trước để các nhịp nảy của R kích nổ cộng dồn thay vì chỉ bắt đầu tích. Infernal Conduit cộng thêm nhiều cộng dồn thiêu đốt mỗi kỹ năng."
+    },
+    "Drain and burn|||Swain's kit drains and burns; Infernal Conduit adds a 5s stacking burn on spells while Ravenous Flock sustains through the fight.": {
+      "titleVi": "Hút máu và thiêu đốt",
+      "bodyVi": "Bộ chiêu của Swain vừa hút máu vừa thiêu đốt; Infernal Conduit cộng thêm thiêu đốt cộng dồn 5 giây trên kỹ năng trong khi Ravenous Flock duy trì sinh tồn xuyên suốt giao tranh."
+    },
+    "E root timing|||Nevermove (E) roots after a delay, so cast it where the enemy is walking; follow with R (Demonic Ascension) to drain.": {
+      "titleVi": "Căn thời gian trói E",
+      "bodyVi": "Nevermove (E) trói chân sau một khoảng trễ, nên hãy tung vào hướng kẻ địch đang bước tới; nối tiếp bằng R (Demonic Ascension) để hút máu."
+    },
+    "Camouflage + Duet|||Ambush (Q) camouflages him and leaving it grants attack speed; Duet's activated camouflage adds true damage to the next hit, and Shadow Runner gives 200 movement speed when stealth ends.": {
+      "titleVi": "Ngụy trang + Duet",
+      "bodyVi": "Ambush (Q) giúp hắn ngụy trang và thoát khỏi ngụy trang sẽ tăng tốc độ đánh; hiệu ứng ngụy trang kích hoạt của Duet cộng thêm sát thương chuẩn cho đòn đánh tiếp theo, và Shadow Runner cho 200 tốc độ di chuyển khi hết tàng hình."
+    },
+    "Venom stacks and Contaminate|||Attacks stack Deadly Venom (piercing attacks via the ultimate hit everyone in line). Contaminate (E) pays out per stack, so more attacks per second means a bigger E.": {
+      "titleVi": "Cộng dồn Venom và Contaminate",
+      "bodyVi": "Đòn đánh tích cộng dồn Deadly Venom (đòn đánh xuyên thấu từ chiêu cuối trúng mọi kẻ địch trên đường thẳng). Contaminate (E) gây sát thương theo từng cộng dồn, nên càng nhiều đòn đánh mỗi giây thì E càng đau."
+    },
+    "Tumble reset + Silver Bolts|||Tumble (Q) resets the attack timer and empowers the next hit. The third attack on a target deals %max-HP true damage (Silver Bolts), so alternate attack → Tumble → attack to reach three hits sooner. Final Hour (R) plus Tumble gives a ~1s stealth tumble.": {
+      "titleVi": "Tái lập đòn đánh bằng Tumble + Silver Bolts",
+      "bodyVi": "Tumble (Q) đặt lại hoạt ảnh đánh thường và cường hóa đòn đánh kế tiếp. Đòn thứ ba lên mục tiêu gây sát thương chuẩn theo % máu tối đa (Silver Bolts), nên hãy xen kẽ đánh thường → Tumble → đánh thường để chạm mốc 3 đòn sớm hơn. Final Hour (R) kết hợp Tumble cho khoảng ~1 giây lộn tàng hình."
+    },
+    "Twice Thrice on bolts|||Twice Thrice's extra strikes are additional attacks, so they feed the on-hit chain; Origin: Lethal Tempo's six stacks maximise the third-hit true damage rate.": {
+      "titleVi": "Twice Thrice với mũi tên bạc",
+      "bodyVi": "Các đòn đánh thêm của Twice Thrice được tính là đòn đánh bổ sung, nên chúng nuôi chuỗi hiệu ứng đòn đánh; 6 cộng dồn của Origin: Lethal Tempo tối đa hóa tần suất kích hoạt sát thương chuẩn ở đòn thứ ba."
+    },
+    "W pool is untargetable|||Sanguine Pool makes him untargetable and slows/damages enemies around it, so cast it into the burst, then Q (Transfusion) to heal.": {
+      "titleVi": "Vũng máu W không thể bị chọn mục tiêu",
+      "bodyVi": "Sanguine Pool khiến hắn không thể bị chọn mục tiêu, đồng thời làm chậm/gây sát thương kẻ địch xung quanh, nên hãy dùng để né sốc sát thương rồi tung Q (Transfusion) hồi máu."
+    },
+    "E stacks, R amplifies|||Tides of Blood costs health and ramps up its damage, so lifesteal/heal augments pay for that health; Hemoplague (R) increases damage taken, so line it up before E and Q.": {
+      "titleVi": "E tích lực, R khuếch đại sát thương",
+      "bodyVi": "Tides of Blood tiêu hao máu và tăng dần sát thương, nên các thẻ hút máu/hồi máu giúp bù lại lượng máu đó; Hemoplague (R) làm tăng sát thương gánh chịu của địch, hãy tung trước E và Q."
+    },
+    "AA → W → Q rhythm|||Crippling Strike (W) resets your basic-attack timer, so weave AA → W → AA and then Q for the full burst. Land the Q blade edge (not the handle) for the bonus damage and heal, and hold W until the first auto of a trade.": {
+      "titleVi": "Nhịp AA → W → Q",
+      "bodyVi": "Crippling Strike (W) đặt lại hoạt ảnh đánh thường, nên hãy xen kẽ AA → W → AA rồi tung Q để dồn trọn sát thương. Đánh trúng rìa lưỡi rìu Q (không phải cán) để gây thêm sát thương và hồi máu, và giữ W đến sau đòn đánh thường đầu tiên khi trao đổi."
+    },
+    "Moonsilver and Moonflair|||Every third attack cleaves and speeds her up (Moonsilver Blade), and Moonflair Spellblade resets attacks on casting and gives +90% attack speed for three attacks, so cast-attack-attack triggers the cleave faster.": {
+      "titleVi": "Moonsilver và Moonflair",
+      "bodyVi": "Mỗi đòn đánh thứ ba quét lan và tăng tốc độ cho cô (Moonsilver Blade), còn Moonflair Spellblade đặt lại đòn đánh khi tung chiêu và cho +90% tốc độ đánh trong 3 đòn kế tiếp, nên chuỗi tung chiêu - đánh - đánh kích hoạt quét lan nhanh hơn."
+    },
+    "Q marks, E resets|||Crescent Strike marks enemies; dashing onto a marked target with Lunar Rush (E) resets its cooldown, so chain Q → E → E into the Moonfall pull.": {
+      "titleVi": "Q đánh dấu, E tái lập",
+      "bodyVi": "Crescent Strike đánh dấu kẻ địch; lướt tới mục tiêu bị đánh dấu bằng Lunar Rush (E) sẽ đặt lại hồi chiêu của nó, nên hãy nối chuỗi Q → E → E vào pha kéo Moonfall."
+    },
+    "Headshot range and nets|||Attacks build Headshot stacks; the empowered shot gains range and crit-scaled damage. Net (E) knocks you back and slows, so use it to space then land the Headshot. Scoped Weapons adds +100 range on top of her already long base range.": {
+      "titleVi": "Tầm bắn Headshot và lưới",
+      "bodyVi": "Đòn đánh tích cộng dồn Headshot; phát bắn cường hóa được tăng tầm và sát thương tăng tiến theo chí mạng. Net (E) đẩy bạn lùi về và làm chậm địch, nên hãy dùng để giữ khoảng cách rồi bắn Headshot. Scoped Weapons cộng thêm +100 tầm đánh lên tầm cơ bản vốn đã rất dài của cô."
+    },
+    "Crit and Pinnacle|||Pinnacle of Perfection caps crit chance at 44.44% and converts the excess into crit damage up to 444%, which suits Caitlyn's crit-scaling Headshot.": {
+      "titleVi": "Chí mạng và Pinnacle",
+      "bodyVi": "Pinnacle of Perfection giới hạn tỷ lệ chí mạng ở 44.44% và chuyển phần dư thành sát thương chí mạng lên tới 444%, cực kỳ hợp với Headshot tăng theo chí mạng của Caitlyn."
+    },
+    "E + Q back-to-back|||Cast 90 Caliber Net (E) and follow with Piltover Peacemaker (Q) immediately: the net's slow keeps the target inside the Q line, and weaving one basic attack between the casts cancels the recovery.": {
+      "titleVi": "E + Q liền mạch",
+      "bodyVi": "Tung 90 Caliber Net (E) rồi nối tiếp ngay bằng Piltover Peacemaker (Q): hiệu ứng làm chậm của lưới giữ mục tiêu nằm gọn trong đường đạn Q, và xen kẽ 1 đòn đánh thường giữa hai chiêu giúp hủy hoạt ảnh khựng."
+    },
+    "Shroud re-stealth|||Twilight Shroud is a native stealth zone; leaving it triggers Shadow Runner (200 movement speed for 2s). Dashes E and R have two casts each, so go in with E1, finish with R2.": {
+      "titleVi": "Tái tàng hình trong Bom Khói",
+      "bodyVi": "Twilight Shroud là vùng tàng hình gốc của tướng; rời khỏi nó kích hoạt Shadow Runner (200 tốc độ di chuyển trong 2 giây). Hai chiêu lướt E và R đều có 2 lần dùng, nên hãy mở bằng E1 và kết liễu bằng R2."
+    },
+    "Dash haste|||Dash Mastery (120 haste on mobility abilities) shortens both dashes; the shroud also resets on takedown.": {
+      "titleVi": "Điểm hồi chiêu lướt",
+      "bodyVi": "Dash Mastery (120 điểm hồi kỹ năng cho kỹ năng cơ động) rút ngắn cả hai chiêu lướt; bom khói cũng được đặt lại khi tham gia hạ gục."
+    },
+    "Evolved E stealth|||An evolved Supercharge gives brief invisibility; leaving stealth triggers Shadow Runner (200 movement speed for 2s), so reposition and re-engage.": {
+      "titleVi": "Tàng hình từ E tiến hóa",
+      "bodyVi": "Supercharge sau khi tiến hóa cho tàng hình ngắn; thoát khỏi tàng hình kích hoạt Shadow Runner (200 tốc độ di chuyển trong 2 giây), giúp tái định vị và mở lại giao tranh."
+    },
+    "Plasma stacks|||Five Plasma stacks detonate for %missing-HP magic damage; both attacks and abilities apply them, so Ethereal Weapon (ability on-hit) speeds the stack rate.": {
+      "titleVi": "Cộng dồn Plasma",
+      "bodyVi": "5 cộng dồn Plasma phát nổ gây sát thương phép theo % máu đã mất; cả đòn đánh thường lẫn kỹ năng đều tích được, nên Ethereal Weapon (kỹ năng gây hiệu ứng đòn đánh) đẩy nhanh tốc độ tích cộng dồn."
+    },
+    "Attack speed becomes damage|||Jhin's attack speed is fixed, with bonus attack speed converted into attack damage, so Lethal Tempo-style speed stacks raise his damage instead of his fire rate. The fourth shot of each reload always crits.": {
+      "titleVi": "Tốc độ đánh chuyển thành sát thương",
+      "bodyVi": "Tốc độ đánh của Jhin là cố định, tốc độ đánh cộng thêm sẽ chuyển thành sức mạnh công kích, nên các thẻ kiểu Lethal Tempo giúp tăng sát thương thay vì tốc độ bắn. Viên đạn thứ tư của mỗi băng đạn luôn chí mạng."
+    },
+    "R shots and Skilled Sniper|||Curtain Call fires four shots with a guaranteed crit on the last. Skilled Sniper trims ultimate cooldown by 0.5s each time a basic ability hits from outside the ring, so poke with Q/W from range.": {
+      "titleVi": "Các phát bắn R và Skilled Sniper",
+      "bodyVi": "Curtain Call bắn 4 phát với phát cuối chắc chắn chí mạng. Skilled Sniper giảm hồi chiêu cuối 0.5 giây mỗi khi kỹ năng cơ bản trúng từ ngoài vòng tròn, nên hãy cấu rỉa bằng Q/W từ xa."
+    },
+    "Body Slam + Flash|||Body Slam (E) can be extended with Flash for a surprise engage that stuns on the first enemy hit. Drop Q (Barrel Roll) first so the follow-up detonation lands on a target already stunned.": {
+      "titleVi": "Body Slam + Tốc Biến",
+      "bodyVi": "Body Slam (E) có thể kéo dài bằng Tốc Biến để mở giao tranh bất ngờ và làm choáng kẻ địch đầu tiên trúng phải. Đặt Q (Barrel Roll) trước để phát nổ nối tiếp trúng ngay mục tiêu đang bị choáng."
+    },
+    "W makes every auto an on-hit nuke|||Bio-Arcane Barrage adds bonus %max-HP magic damage and range to each attack for its duration, so attack-speed picks scale it directly. Origin: Lethal Tempo (six stacks, +25 range) and Scoped Weapons (+100 range) stack with the W range bonus; with the very short R cooldown in AAA ARAM alternate artillery shots with W autos.": {
+      "titleVi": "W biến mọi đòn đánh thành bom hiệu ứng đòn đánh",
+      "bodyVi": "Bio-Arcane Barrage cộng thêm sát thương phép theo % máu tối đa và tầm đánh cho mỗi đòn trong thời gian hiệu lực, nên các lựa chọn tốc độ đánh tăng tiến trực tiếp cho nó. Origin: Lethal Tempo (6 cộng dồn, +25 tầm đánh) và Scoped Weapons (+100 tầm đánh) cộng dồn với tầm đánh từ W; với hồi chiêu R rất ngắn trong AAA ARAM, hãy xen kẽ bắn pháo R với đánh thường W."
+    },
+    "Ability on-hit via Ethereal Weapon|||Ethereal Weapon lets abilities apply on-hit effects once per second per ability per target, so Kog'Maw's W-empowered on-hit damage can be applied by R and Q as well as by autos.": {
+      "titleVi": "Kỹ năng gây hiệu ứng đòn đánh qua Ethereal Weapon",
+      "bodyVi": "Ethereal Weapon cho phép kỹ năng áp dụng hiệu ứng đòn đánh mỗi giây một lần với từng kỹ năng trên từng mục tiêu, nên sát thương hiệu ứng đòn đánh cường hóa bởi W của Kog'Maw có thể kích hoạt qua cả R và Q lẫn đòn đánh thường."
+    },
+    "Every spell loads a double shot|||After each ability your next attack fires twice (Lightslinger), so the loop is ability → attack → ability. Use E first for the dash into the shot; Mystic Punch refunds cooldowns on each attack to keep the loop running.": {
+      "titleVi": "Mỗi kỹ năng nạp một phát bắn đôi",
+      "bodyVi": "Sau mỗi kỹ năng, đòn đánh kế tiếp bắn ra 2 lần (Lightslinger), nên vòng lặp chuẩn là kỹ năng → đánh thường → kỹ năng. Dùng E trước để lướt vào bắn; Mystic Punch hoàn trả hồi chiêu mỗi đòn đánh giúp duy trì vòng lặp."
+    },
+    "Mirage Blade infinite dashes|||Mirage Blade shortens dash cooldowns by 15% per on-hit (5% for ultimates), so E stays available every few attacks. Pair with Dash Mastery for the lowest possible E cooldown.": {
+      "titleVi": "Lướt vô hạn với Mirage Blade",
+      "bodyVi": "Mirage Blade rút ngắn hồi chiêu kỹ năng lướt 15% mỗi hiệu ứng đòn đánh (5% với chiêu cuối), nên E sẵn sàng trở lại chỉ sau vài đòn đánh. Kết hợp với Dash Mastery để đạt hồi chiêu E thấp nhất có thể."
+    },
+    "Q stuns on your next attack|||Shield of Daybreak empowers your next attack with a stun, so the attack is part of the ability: Mystic Punch refunds 0.8s for it. Mark with Sunlight (passive) before the E dash to burst allies' follow-up.": {
+      "titleVi": "Q làm choáng ở đòn đánh tiếp theo",
+      "bodyVi": "Shield of Daybreak cường hóa đòn đánh tiếp theo kèm làm choáng, nên đòn đánh đó là một phần của kỹ năng: Mystic Punch hoàn trả 0.8 giây cho nó. Đánh dấu bằng Sunlight (nội tại) trước khi lướt E để đồng đội dồn sát thương nối tiếp."
+    },
+    "R immunity window|||Can't Touch This grants 2s damage immunity when you cast R (8s cooldown); it does not grant CC immunity, so time it for when you are about to be burst, not for when you are already stunned.": {
+      "titleVi": "Khoảng thời gian miễn nhiễm khi dùng R",
+      "bodyVi": "Can't Touch This cho 2 giây miễn nhiễm sát thương khi bạn tung R (8 giây hồi chiêu); nó không miễn nhiễm khống chế, nên hãy căn dùng trước khi bị sốc sát thương chứ không phải khi đã bị choáng."
+    },
+    "W (Meditate) cancel|||AA → tap W → AA resets the basic-attack timer, giving an instant double hit that stacks Double Strike faster. The first 0.5s of Meditate grants 90% damage reduction, and that window lingers even when you cancel the channel immediately by attacking. While channeling, the timers on E (Wuju Style) and R (Highlander) are paused. Pair it with Mystic Punch + Twice Thrice to refund Q (Alpha Strike) cooldown almost instantly.": {
+      "titleVi": "Hủy hoạt ảnh W (Meditate)",
+      "bodyVi": "AA → nhấp W → AA đặt lại hoạt ảnh đánh thường, tạo ra cú đánh đôi tức thì giúp tích Double Strike nhanh hơn. 0.5 giây đầu của Meditate cho 90% giảm sát thương, và khoảng thời gian đó vẫn còn hiệu lực dù bạn hủy kênh ngay lập tức bằng đòn đánh. Khi đang vận chiêu, thời gian hiệu lực của E (Wuju Style) và R (Highlander) được tạm dừng. Kết hợp với Mystic Punch + Twice Thrice để hoàn trả hồi chiêu Q (Alpha Strike) gần như ngay lập tức."
+    },
+    "Q is your dodge button|||Alpha Strike makes you untargetable while it strikes, so hold it for CC or a chase. Every attack shortens its cooldown and takedowns reset it. Mirage Blade (Big Spender) trims dash-type cooldowns further on hit.": {
+      "titleVi": "Q là nút né chiêu của bạn",
+      "bodyVi": "Alpha Strike giúp bạn không thể bị chọn mục tiêu khi đang lướt chém, nên hãy giữ nó để né khống chế hoặc truy đuổi. Mỗi đòn đánh rút ngắn hồi chiêu Q và tham gia hạ gục sẽ đặt lại nó. Mirage Blade (Big Spender) rút ngắn thêm hồi chiêu dạng lướt khi đánh trúng."
+    },
+    "Melee-only effects|||Master Yi is melee: ranged-only effects such as Cyclone never apply to him, so this guide never routes it into his builds. Origin: Lethal Tempo and Scoped Weapons are the range/attack-speed picks that do work.": {
+      "titleVi": "Hiệu ứng chỉ dành cho cận chiến",
+      "bodyVi": "Master Yi là tướng cận chiến: các hiệu ứng chỉ dành cho đánh xa như Cyclone không bao giờ áp dụng cho hắn, nên hướng dẫn này không bao giờ đưa nó vào lối lên của hắn. Origin: Lethal Tempo và Scoped Weapons là các lựa chọn tầm đánh/tốc độ đánh thực sự hoạt động."
+    },
+    "Sap Magic and saplings|||Sap Magic heals frequently as a %max-HP passive; Sapling Toss (E) drops saplings that explode, and Twisted Advance (W) is untargetable while he dashes.": {
+      "titleVi": "Sap Magic và chồi non",
+      "bodyVi": "Sap Magic hồi máu thường xuyên như một nội tại theo % máu tối đa; Sapling Toss (E) thả chồi non phát nổ, và Twisted Advance (W) giúp không thể bị chọn mục tiêu khi lướt tới."
+    },
+    "Max-health scaling|||Heavy Hitter's +400 bonus health and Original Titanic Hydra's cleave scale with the bonus health he already stacks.": {
+      "titleVi": "Tăng tiến theo máu tối đa",
+      "bodyVi": "+400 máu cộng thêm của Heavy Hitter và đòn quét lan của Original Titanic Hydra tăng tiến cùng lượng máu cộng thêm mà hắn vốn đã tích rất nhiều."
+    },
+    "Four-ability CC chain|||Staggering Blow (passive) roots on the first attack, then Dredge Line (Q), Riptide (E) and the lock-on Depth Charge (R). Mountain Mover stacks damage-taken movement speed; at full stacks you gain CC immunity.": {
+      "titleVi": "Chuỗi khống chế 4 kỹ năng",
+      "bodyVi": "Staggering Blow (nội tại) trói chân ở đòn đánh đầu tiên, tiếp theo là Dredge Line (Q), Riptide (E) và chiêu khóa mục tiêu Depth Charge (R). Mountain Mover tích tốc độ di chuyển khi chịu sát thương; khi đầy cộng dồn bạn được miễn nhiễm khống chế."
+    },
+    "Immune R window|||Can't Touch This gives 2s immunity when you cast R; start the lock-on with it up and you survive the dive.": {
+      "titleVi": "Khoảng miễn nhiễm của R",
+      "bodyVi": "Can't Touch This cho 2 giây miễn nhiễm khi bạn tung R; kích hoạt khóa mục tiêu kèm theo nó để sống sót qua pha lao vào."
+    },
+    "Pillar + E knock-up|||Volcanic Rupture's pillars let Searing Charge (E) knock up when it hits one, and bonus health/armor/MR scaling plus Brittle %max-HP magic damage reward tanky builds.": {
+      "titleVi": "Cột đá + hất tung E",
+      "bodyVi": "Cột đá của Volcanic Rupture giúp Searing Charge (E) hất tung khi húc trúng, và tỷ lệ máu cộng thêm/giáp/kháng phép cùng sát thương phép % máu tối đa của Brittle rất ưu ái lối lên chống chịu."
+    },
+    "Stacking health|||Bigger and Bigger adds 20% size and 400 bonus health, with 30 more health and 0.8% size per takedown.": {
+      "titleVi": "Tích lũy máu",
+      "bodyVi": "Bigger and Bigger tăng 20% kích thước và 400 máu cộng thêm, kèm thêm 30 máu và 0.8% kích thước mỗi lần tham gia hạ gục."
+    },
+    "Dash resets and projectile wall|||Wild Rush (E) can dash through enemies and minions and resets on takedowns. Blade Whirl (W) blocks enemy projectiles in a ring, so use it against casters and marksmen, not melee.": {
+      "titleVi": "Tái lập lướt và tường chặn đường đạn",
+      "bodyVi": "Wild Rush (E) có thể lướt xuyên kẻ địch và lính và được đặt lại khi tham gia hạ gục. Blade Whirl (W) chặn đường đạn địch theo vòng tròn, nên hãy dùng nó chống lại pháp sư và xạ thủ chứ không phải tướng cận chiến."
+    },
+    "Crit lifesteal loop|||Her rapid-crit lifesteal gets Fast and Furious (25% movement and attack speed per crit) to keep her mobile in the dive.": {
+      "titleVi": "Vòng lặp hút máu chí mạng",
+      "bodyVi": "Khả năng hút máu chí mạng dồn dập của cô tận dụng tốt Fast and Furious (25% tốc độ di chuyển và tốc độ đánh mỗi đòn chí mạng) để giữ độ cơ động khi lao vào."
+    },
+    "Fast S-rank weave|||Alternate basic attacks with Q, W and E without repeating the same input: cancelling recovery with a different action climbs the style rank faster, so you reach S rank and unlock Inferno Trigger (R) sooner.": {
+      "titleVi": "Xen kẽ lên hạng S nhanh",
+      "bodyVi": "Xen kẽ đòn đánh thường với Q, W và E mà không lặp lại cùng một thao tác: hủy hoạt ảnh khựng bằng một hành động khác giúp tăng điểm phong cách nhanh hơn, sớm đạt hạng S và mở khóa Inferno Trigger (R)."
+    },
+    "W Haymaker converts grit|||Haymaker banks damage you take as grit and converts it into true damage in a cone, so tank hits first and fire W when the bar is large. Pair with Heavy Hitter: +400 bonus health and attacks add 1.5% bonus health as true damage.": {
+      "titleVi": "W Haymaker chuyển hóa Can Đảm (Grit)",
+      "bodyVi": "Haymaker tích sát thương bạn nhận vào thành Can Đảm (Grit) và chuyển hóa thành sát thương chuẩn theo hình nón, nên hãy hứng sát thương trước rồi tung W khi thanh đã đầy. Kết hợp với Heavy Hitter: +400 máu cộng thêm và đòn đánh thường gây thêm 1.5% máu cộng thêm dưới dạng sát thương chuẩn."
+    },
+    "E pull + Q punches|||Facebreaker (E) pulls enemies on both sides and stuns; Q empowers two attacks with %max-HP damage, so the punch alternation is also the best place for on-hit augments.": {
+      "titleVi": "Kéo E + đấm Q",
+      "bodyVi": "Facebreaker (E) kéo kẻ địch ở cả hai phía và làm choáng; Q cường hóa 2 đòn đánh với sát thương theo % máu tối đa, nên chuỗi đấm xen kẽ cũng là nơi tốt nhất cho các thẻ hiệu ứng đòn đánh."
+    },
+    "AA → AA → Q → Q|||Knuckle Down (Q) empowers your next two attacks. Alternate attacks with Q casts so both empowered hits land back to back with no dead time.": {
+      "titleVi": "AA → AA → Q → Q",
+      "bodyVi": "Knuckle Down (Q) cường hóa 2 đòn đánh kế tiếp. Xen kẽ đòn đánh thường với kích hoạt Q để cả hai cú đấm cường hóa đánh nối tiếp nhau không có thời gian chết."
+    },
+    "W + Flash|||Haymaker (W) is a cone aimed when you release it. Flash toward the target during the wind-up to reposition the cone, so the grit-converted true damage lands on enemies who thought they were out of reach.": {
+      "titleVi": "W + Tốc Biến",
+      "bodyVi": "Haymaker (W) định hướng hình nón ngay lúc bạn phóng chiêu. Hãy Tốc Biến về phía mục tiêu trong lúc gồng để đổi vị trí vùng nón, khiến sát thương chuẩn từ Can Đảm trúng những kẻ địch tưởng mình đã thoát tầm."
+    },
+    "Q + Flash gap close|||Vault Breaker (Q) keeps charging while you Flash, so Flashing near the end of the charge lands the dash on a target that thought they were out of range. Q also knocks back, so use it to peel into walls for extra damage.": {
+      "titleVi": "Thu hẹp khoảng cách bằng Q + Tốc Biến",
+      "bodyVi": "Vault Breaker (Q) vẫn tiếp tục tích lực khi bạn Tốc Biến, nên Tốc Biến gần cuối thời gian gồng giúp cú lướt trúng mục tiêu tưởng mình đang ngoài tầm. Q cũng đẩy lùi, hãy tận dụng để ép mục tiêu vào tường gây thêm sát thương."
+    },
+    "EQ circle and stacking Q|||Cast Q during the E dash for the circular AoE version, and keep stacking Steel Tempest with minions so your next Q is the tornado. Windwall (W) blocks enemy projectiles, so use it on the artillery, not on melee.": {
+      "titleVi": "Vòng EQ và tích Q",
+      "bodyVi": "Tung Q trong khi đang lướt E để tạo phiên bản xoay tròn diện rộng, và liên tục tích Steel Tempest lên lính để cú Q kế tiếp là lốc xoáy. Windwall (W) chặn đường đạn địch, nên hãy dùng trước các chiêu cấu rỉa tầm xa chứ không phải cận chiến."
+    },
+    "Crit procs and dash haste|||Fast and Furious turns every crit into 25% movement and attack speed for 2.5s; Dash Mastery gives 120 haste on mobility abilities only, so E is nearly always available.": {
+      "titleVi": "Kích hoạt chí mạng và điểm hồi chiêu lướt",
+      "bodyVi": "Fast and Furious biến mỗi đòn chí mạng thành 25% tốc độ di chuyển và tốc độ đánh trong 2.5 giây; Dash Mastery cho 120 điểm hồi kỹ năng chỉ trên kỹ năng cơ động, nên E gần như luôn sẵn sàng."
+    },
+    "E + Q + Flash|||Dash with Sweeping Blade (E), start Steel Tempest (Q) during the dash, then Flash while the circle winds up: the Q resolves from the new position and the AoE lands where the target thought it was safe.": {
+      "titleVi": "E + Q + Tốc Biến",
+      "bodyVi": "Lướt bằng Sweeping Blade (E), kích hoạt Steel Tempest (Q) giữa lúc lướt, rồi Tốc Biến khi vòng xoay đang lên: Q sẽ kích nổ tại vị trí mới và diện rộng trúng ngay nơi mục tiêu tưởng là an toàn."
+    },
+    "Second Q is true damage|||Precision Protocol's second Q deals bonus true damage if you wait for the window; Q1 resets the attack timer, so weave Q → attack → Q.": {
+      "titleVi": "Q lần hai gây sát thương chuẩn",
+      "bodyVi": "Đòn Q thứ hai của Precision Protocol gây thêm sát thương chuẩn nếu bạn chờ đúng khoảng thời gian; Q1 đặt lại hoạt ảnh đánh thường, nên hãy xen kẽ Q → đánh thường → Q."
+    },
+    "Wall hooks|||Hookshot (E) can pull to terrain, and Dash Mastery's haste makes its repeated use cheaper.": {
+      "titleVi": "Bám tường",
+      "bodyVi": "Hookshot (E) có thể bám vào địa hình, và điểm hồi kỹ năng của Dash Mastery giúp dùng lại kỹ năng này tiết kiệm hơn."
+    },
+    "W mist is untargetable|||Hallowed Mist blocks targeting from outside the mist; Power of Gwen adds a 4s ally-protecting mist after ranged damage (20s cooldown), but that card's mist is not stealth.": {
+      "titleVi": "Sương mù W không thể bị chọn mục tiêu",
+      "bodyVi": "Hallowed Mist chặn việc chọn mục tiêu từ bên ngoài màn sương; Power of Gwen thêm một màn sương 4 giây bảo vệ đồng minh sau khi gây sát thương tầm xa (20 giây hồi chiêu), nhưng màn sương của thẻ đó không phải tàng hình."
+    },
+    "E resets attacks for spellblades|||Skip 'n Slash resets her attack timer, so the next attack triggers Spellblade Combo's extra strike or Moonflair Spellblade's attack-speed window right away.": {
+      "titleVi": "E đặt lại đòn đánh cho kiếm phép",
+      "bodyVi": "Skip 'n Slash đặt lại hoạt ảnh đánh thường, nên đòn đánh tiếp theo kích hoạt ngay cú đánh thêm của Spellblade Combo hoặc khoảng tăng tốc độ đánh của Moonflair Spellblade."
+    },
+    "E dodges all auto-attacks|||Counter Strike makes Jax dodge every basic attack for 2s and re-activating it stuns nearby enemies, so pop it when their carries are attacking you, not on cooldown.": {
+      "titleVi": "E né toàn bộ đòn đánh thường",
+      "bodyVi": "Counter Strike giúp Jax né mọi đòn đánh thường trong 2 giây và tái kích hoạt sẽ làm choáng kẻ địch xung quanh, nên hãy bật khi chủ lực địch đang bắn bạn chứ không phải dùng ngay khi hồi chiêu."
+    },
+    "W is a spellblade reset|||Empower (W) deals bonus damage on the next attack, and the next attack within 10s of casting is also what Spellblade Combo and Piercing Spellblade key off. Cast W, attack, then weave Q.": {
+      "titleVi": "W là công cụ đặt lại cho kiếm phép",
+      "bodyVi": "Empower (W) gây thêm sát thương ở đòn đánh kế tiếp, và đòn đánh kế tiếp trong vòng 10 giây sau khi tung chiêu cũng là điều kiện kích hoạt của Spellblade Combo và Piercing Spellblade. Tung W, đánh thường, rồi xen kẽ Q."
+    },
+    "Shock Blast through the Acceleration Gate|||Fire Q through the E gate for a faster, longer shot. With Skilled Sniper, a Q that hits from outside the ring is set to a 0.5s cooldown, so cannon poke is nearly continuous.": {
+      "titleVi": "Bắn Shock Blast xuyên Cổng Gia Tốc",
+      "bodyVi": "Bắn Q xuyên qua cổng E để phát bắn nhanh hơn và xa hơn. Với Skilled Sniper, cú Q trúng từ ngoài vòng tròn được đặt về hồi chiêu 0.5 giây, nên pha cấu rỉa dạng Pháo gần như liên tục."
+    },
+    "Stance switches are cheap|||Transform has a very low cooldown, so open with hammer and finish with cannon, and Cannon W's triple attack-speed burst benefits on-hit augments.": {
+      "titleVi": "Đổi dạng rất rẻ",
+      "bodyVi": "Transform có hồi chiêu rất thấp, nên hãy mở giao tranh bằng Búa rồi kết thúc bằng Pháo, và 3 đòn đánh tốc độ cao của W dạng Pháo tận dụng rất tốt các thẻ hiệu ứng đòn đánh."
+    },
+    "Hop attacks and Rend|||Kalista hops when she attacks, so kiting is attack-move input. Spears stack from attacks and Rend (E) pays per spear; Origin: Lethal Tempo raises the number of attacks per fight.": {
+      "titleVi": "Nhảy khi đánh và Rend",
+      "bodyVi": "Kalista nhảy mỗi khi đánh thường, nên thả diều là thao tác vừa đánh vừa di chuyển. Giáo tích từ đòn đánh và Rend (E) gây sát thương theo số giáo; Origin: Lethal Tempo tăng số lượng đòn đánh mỗi giao tranh."
+    },
+    "Dash haste for hops|||Dash Mastery's mobility haste benefits her jump-based kit and Fate's Call (R).": {
+      "titleVi": "Điểm hồi chiêu lướt cho cú nhảy",
+      "bodyVi": "Điểm hồi kỹ năng cơ động của Dash Mastery mang lại lợi ích cho bộ chiêu dựa trên cú nhảy của cô và Fate's Call (R)."
+    },
+    "Riftwalk spam|||Riftwalk (R) has a ~1.5s cooldown in AAA ARAM; each stack of it raises the mana cost, so Unrivaled Dance (greatly reduced spell mana costs) is the natural fix, and Dash Mastery adds haste to the blink.": {
+      "titleVi": "Spam Riftwalk",
+      "bodyVi": "Riftwalk (R) có hồi chiêu khoảng ~1.5 giây trong AAA ARAM; mỗi cộng dồn làm tăng tiêu hao năng lượng, nên Unrivaled Dance (giảm mạnh năng lượng kỹ năng) là lời giải tự nhiên, và Dash Mastery cộng thêm điểm hồi chiêu cho pha dịch chuyển."
+    },
+    "W empowered AA|||Force Pulse's passive and W empowered attacks restore mana; take the Moonflair Spellblade (Big Spender) for the spell-attack reset window.": {
+      "titleVi": "Đòn đánh cường hóa W",
+      "bodyVi": "Nội tại Force Pulse và đòn đánh cường hóa W giúp hồi năng lượng; chọn Moonflair Spellblade (Big Spender) để tận dụng khoảng đặt lại đòn đánh khi tung chiêu."
+    },
+    "W empowered strike + R timing|||Cull the Meek (W) empowers your next attack and the stun scales with the strikes it lands, so cancel the attack animation by following up with Q. Pop R (Dominus) before a long fight to keep fury high and refresh stacks.": {
+      "titleVi": "Đòn cường hóa W + thời điểm R",
+      "bodyVi": "Cull the Meek (W) cường hóa đòn đánh kế tiếp và thời gian choáng tăng theo số nhịp đánh trúng, nên hãy hủy hoạt ảnh đánh thường bằng cách nối tiếp với Q. Bật R (Dominus) trước giao tranh dài để giữ nộ cao và làm mới cộng dồn."
+    },
+    "Animation-cancel the Qs|||Weave an attack or movement between Broken Wings casts to cancel the recovery; the third Q knocks up. Each attack in the cancel adds Mystic Punch refunds (0.8s), so Q3 comes sooner.": {
+      "titleVi": "Hủy hoạt ảnh cho chuỗi Q",
+      "bodyVi": "Xen kẽ một đòn đánh thường hoặc di chuyển giữa các lần tung Broken Wings để hủy hoạt ảnh khựng; Q lần ba sẽ hất tung. Mỗi đòn đánh trong lúc hủy hoạt ảnh cộng thêm hoàn trả của Mystic Punch (0.8 giây), nên Q3 đến sớm hơn."
+    },
+    "Four dashes on tap|||3×Q + E is four dashes per rotation. Dash Mastery's 120 ability haste applies to those mobility abilities, and Mirage Blade shortens their cooldowns again on hit.": {
+      "titleVi": "4 cú lướt trong tầm tay",
+      "bodyVi": "3×Q + E tạo thành 4 cú lướt mỗi vòng chiêu. 120 điểm hồi kỹ năng của Dash Mastery áp dụng cho các kỹ năng cơ động đó, và Mirage Blade rút ngắn hồi chiêu chúng lần nữa khi đánh trúng."
+    },
+    "E + Flash taunt extension|||Shadow Dash (E) can be chained with Flash mid-dash to change its landing point, so the taunt catches enemies who step back from the original line. Use it only when the target cannot answer with a dash of their own.": {
+      "titleVi": "Kéo dài khiêu khích bằng E + Tốc Biến",
+      "bodyVi": "Shadow Dash (E) có thể nối với Tốc Biến giữa cú lướt để đổi điểm đáp, giúp pha khiêu khích trúng kẻ địch đã lùi khỏi đường thẳng ban đầu. Chỉ dùng khi mục tiêu không có kỹ năng lướt để đáp trả."
+    },
+    "Q double-hit|||Twin Bite resets the attack and strikes twice (area damage in Dragon Form), so each hit carries on-hit effects. Twice Thrice's extra strike chance stacks on top.": {
+      "titleVi": "Đòn đánh đôi của Q",
+      "bodyVi": "Twin Bite đặt lại hoạt ảnh đánh thường và chém 2 lần (sát thương diện rộng ở Dạng Rồng), nên mỗi đòn đều mang hiệu ứng đòn đánh. Tỷ lệ đánh thêm của Twice Thrice cộng dồn lên trên đó."
+    },
+    "E mark with hybrid damage|||Burnout's %max-HP hybrid mark; Hextech Shrapnel converts half of the damage type and boosts the converted half by 50%.": {
+      "titleVi": "Dấu ấn E với sát thương lai",
+      "bodyVi": "Dấu ấn lai theo % máu tối đa của Burnout; Hextech Shrapnel chuyển đổi một nửa loại sát thương và tăng 50% phần được chuyển đổi."
+    },
+    "Three-hit Q|||Three Talon Strike's third hit knocks up and each hit shortens other cooldowns; the third basic attack heals (Courage). Mystic Punch refunds more on top.": {
+      "titleVi": "Q 3 đòn đánh",
+      "bodyVi": "Đòn thứ ba của Three Talon Strike hất tung và mỗi đòn rút ngắn hồi chiêu các kỹ năng khác; đòn đánh thường thứ ba hồi máu (Courage). Mystic Punch hoàn trả thêm lên trên đó."
+    },
+    "Spear charge|||Challenge (E) dashes and Crescent Guard (R) pushes enemies; Dash Mastery's haste makes E available more often.": {
+      "titleVi": "Xung phong giáo",
+      "bodyVi": "Challenge (E) lao tới còn Crescent Guard (R) đẩy lùi kẻ địch; điểm hồi kỹ năng của Dash Mastery giúp E sẵn sàng thường xuyên hơn."
+    },
+    "Vitals and Riposte|||Hitting a Vital deals %max-HP true damage and heals. Riposte (W) parries one CC or damage instance, so use it on the stun, not on poke.": {
+      "titleVi": "Điểm Yếu và Riposte",
+      "bodyVi": "Đánh trúng Điểm Yếu gây sát thương chuẩn theo % máu tối đa và hồi máu. Riposte (W) chặn một hiệu ứng khống chế hoặc sát thương, nên hãy dùng để chặn choáng chứ không phải chặn cấu rỉa."
+    },
+    "Lunge nearly spam|||Lunge has a ~2s cooldown in AAA ARAM; Dash Mastery's 120 mobility haste lets you reposition to the next Vital each time.": {
+      "titleVi": "Spam Lunge liên tục",
+      "bodyVi": "Lunge có hồi chiêu khoảng ~2 giây trong AAA ARAM; 120 điểm hồi kỹ năng cơ động của Dash Mastery giúp bạn tái định vị sang Điểm Yếu tiếp theo mỗi lần."
+    },
+    "Q + W parry-slide|||Lunge (Q) toward an enemy and cast Riposte (W) as the lunge ends: the parry window covers the landing, so you reposition and block one CC or damage spell in a single motion.": {
+      "titleVi": "Q + W lướt chặn đòn",
+      "bodyVi": "Lunge (Q) hướng về kẻ địch và tung Riposte (W) ngay khi cú lướt kết thúc: khoảng chặn đòn bao phủ luôn điểm đáp, giúp bạn vừa tái định vị vừa chặn một kỹ năng khống chế hoặc sát thương trong cùng một động tác."
+    },
+    "Flurry weave|||After a spell, the next two attacks gain attack speed and refund energy (Flurry), so weave attacks between abilities. Resonating Strike (Q2) executes more on missing health.": {
+      "titleVi": "Xen kẽ nội tại Flurry",
+      "bodyVi": "Sau khi tung chiêu, 2 đòn đánh tiếp theo tăng tốc độ đánh và hoàn trả nội năng (Flurry), nên hãy xen kẽ đánh thường giữa các kỹ năng. Resonating Strike (Q2) kết liễu mạnh hơn theo máu đã mất."
+    },
+    "W shield dash|||Safeguard (W) can dash to an ally and gives a shield and lifesteal; Dash Mastery makes it cheaper to chain with the Q follow-up.": {
+      "titleVi": "Lướt tạo lá chắn W",
+      "bodyVi": "Safeguard (W) có thể lướt tới đồng minh, tạo lá chắn và hút máu; Dash Mastery giúp nối chuỗi với Q tiếp theo dễ dàng hơn."
+    },
+    "R + Flash|||Flash to the far side of the target, then cast Dragon's Rage (R) so the kick knocks them back toward your team. Buffer both inputs quickly so the target cannot step away.": {
+      "titleVi": "R + Tốc Biến",
+      "bodyVi": "Tốc Biến ra phía sau mục tiêu, sau đó tung Dragon's Rage (R) để cú đá đẩy họ về phía đội bạn. Bấm nối nhanh cả hai thao tác để mục tiêu không kịp bước ra."
+    },
+    "Free-targeted wardless W dash|||On Wild Rift mobile, Safeguard (W) can be aimed freely at any ally, including minions and champions, without needing a ward, so escapes and gap-closes are far more flexible than the ward-hop habit from PC.": {
+      "titleVi": "Lướt W tự do không cần mắt",
+      "bodyVi": "Trên Tốc Chiến di động, Safeguard (W) có thể nhắm tự do tới bất kỳ đồng minh nào, kể cả lính và tướng, mà không cần mắt, nên việc rút lui và áp sát linh hoạt hơn nhiều so với thói quen cắm mắt nhảy tường trên PC."
+    },
+    "Permanent stealth|||Evelynn is stealthed out of combat; leaving it triggers Shadow Runner (200 movement speed for 2s). Allure (W) marks, then charms, and shreds magic resist.": {
+      "titleVi": "Tàng hình vĩnh viễn",
+      "bodyVi": "Evelynn tàng hình ngoài giao tranh; thoát khỏi tàng hình kích hoạt Shadow Runner (200 tốc độ di chuyển trong 2 giây). Allure (W) đánh dấu, sau đó mê hoặc và giảm kháng phép."
+    },
+    "%max-HP E|||Whiplash (E) deals %max-HP damage, so Dash Mastery's cooldown haste and Executioner (10% more below half) amplify the assassin loop.": {
+      "titleVi": "E theo % máu tối đa",
+      "bodyVi": "Whiplash (E) gây sát thương theo % máu tối đa, nên điểm hồi kỹ năng của Dash Mastery và Executioner (thêm 10% khi mục tiêu dưới nửa máu) khuếch đại vòng lặp sát thủ."
+    },
+    "Shadows copy Q and E|||W and R shadows copy Q and E, so place the shadow then cast to hit from multiple sources. Death Mark (R) pops after a delay; Executioner (10% more below half health, takedowns reduce cooldowns by 10s) fits his cleanup.": {
+      "titleVi": "Bóng sao chép Q và E",
+      "bodyVi": "Bóng từ W và R sao chép Q và E, nên hãy đặt bóng rồi tung chiêu để đánh trúng từ nhiều nguồn. Death Mark (R) phát nổ sau một khoảng trễ; Executioner (thêm 10% dưới nửa máu, tham gia hạ gục giảm 10 giây hồi chiêu) rất hợp khả năng dọn giao tranh của hắn."
+    },
+    "Energy economy|||Energy-based Zed benefits from cooldown refunds more than mana; Mystic Punch refunds 0.8s per attack and keeps his basic abilities cycling.": {
+      "titleVi": "Quản lý nội năng",
+      "bodyVi": "Zed dùng nội năng nên hưởng lợi từ hoàn trả hồi chiêu hơn là năng lượng; Mystic Punch hoàn trả 0.8 giây mỗi đòn đánh và giữ các kỹ năng cơ bản xoay vòng liên tục."
+    }
+  }
+}

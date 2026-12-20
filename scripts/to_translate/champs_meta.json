@@ -1,0 +1,608 @@
+{
+ "coreReasons": [
+  "Ranged champions get 100 extra range, making it safer to attack while waiting for Meeps.",
+  "Land Q outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "Poke for 15% of enemy max health per charge. Four charges drop bombs. Shrapnel is not required.",
+  "Ability hits fire three missiles that scale with travel distance. Keep space for better poke.",
+  "Abilities apply a 5s burn. Burn damage increases by 50% above 10 stacks and by 100% above 20.",
+  "Land W / E outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "Item and ability damage over time can crit. Prefer it when you already have a sustained damage source.",
+  "Constant auto-attacks feed Blue Sword: each hit also fires ability-hit effects.",
+  "Projectiles gain 50% speed and 20% damage. You still need to lead moving targets.",
+  "Attacks refund 0.8s of cooldown. The value depends on how often you can safely attack.",
+  "Frequent spell hits feed Red Sword: each one launches a crit-capable on-hit sword.",
+  "Land QQ / QW outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "Lower base HP makes a defensive shield more valuable against divers.",
+  "Land W outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "Use the mitigation and missiles during R while enemies are nearby.",
+  "Land W / Q outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "Land E / Q outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "Land Q / E outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "Basic attacks bring Q back sooner for the next last hit. The increase from 5 to 6 stacks comes from Q itself.",
+  "Trade empowered attacks against champions to build health. Q last hits build ability damage separately.",
+  "Land E outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "Faster Q attacks reward crit investment while kiting.",
+  "With lower HP scaling on E, AP benefits more of your kit.",
+  "Protection on R buys time to land Q3 now that you take more damage.",
+  "A late-game scaler: the Stat Anvil turns spare gold and level-up forges into lasting stats.",
+  "Damaging items trigger lightning and a slow. Items that only grant stats cannot trigger it.",
+  "E can share part of its shield, not add 40% to the primary target.",
+  "The extra starting range helps you stack attacks without jumping in.",
+  "A shorter W cooldown favors repeated spell-to-attack trades.",
+  "Land Q + E outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s.",
+  "The 2s damage immunity begins when you cast R. Check allied follow-up before you start it.",
+  "Q attack speed gives more opportunities to refund cooldowns with basic attacks.",
+  "Weave an attack after unburrowing, then start the Q sequence.",
+  "Q attacks build Resolve. Don’t rely on a full-stack revive during a short trade.",
+  "Use the speed after tunneling to line up the knock-up.",
+  "Focus a wounded target, then use the takedown refund to escape.",
+  "Check the CC block is ready before tunneling into a root.",
+  "Consider this for repeated burrow heals rather than burst.",
+  "Sustained attacks with Blade of the Ruined King help secure the first takedown.",
+  "Use the mitigation and missiles during E while enemies are nearby.",
+  "A CC block on the way in matters more than chasing one extra attack.",
+  "Alternate Duet’s camouflage with R. Let the true damage mark resolve before the next trade.",
+  "Front-load damage as you leave camouflage.",
+  "Faster Fury gains help you use crit movement speed to chase or retreat.",
+  "Land W + Q outside the ring to set that ability’s cooldown to 0.5s and cut R by 0.5s."
+ ],
+ "runeBuildLabels": [
+  "On-Hit Carry",
+  "Heal / Catch Support",
+  "Long-Range Poke",
+  "Burst / Takedown Snowball",
+  "Battle-Mage Sustain",
+  "On-Hit Reset",
+  "Drain-Tank Bruiser",
+  "Sustained Spell Carry",
+  "Poke & Snipe",
+  "Glacial CC Engage",
+  "Grasp HP Stacking",
+  "AP Hook One-Shot",
+  "Sustained DPS vs Tanks",
+  "Burst / Poke Reset",
+  "Dive Assassin",
+  "Harvest Snowball",
+  "Aery / Guardian Enchanter",
+  "Poke / AP Carry",
+  "Burst One-Shot",
+  "Poke & Reset",
+  "Conqueror Brawl",
+  "Grasp Frontline",
+  "Q-Stack Raid Boss",
+  "AP E-Poke Burn",
+  "AP Burn E-Max",
+  "AP Brawler",
+  "AP Burst Dive",
+  "Attack-Speed On-Hit",
+  "Venom Poke / Burn",
+  "Burn / Poke Hybrid",
+  "Grasp Sustain Frontline",
+  "Conqueror Bruiser",
+  "Hybrid Attack Speed",
+  "AP W-Snipe Poke",
+  "AP On-Hit Carry",
+  "Heal / Peel Utility",
+  "AP Cask Nuke",
+  "AP Ult One-Shot",
+  "Heartsteel Armor Tank",
+  "AD On-Hit Reset",
+  "AP Meditate Drain-Tank",
+  "Crit Brawler",
+  "Attack-Speed Raid",
+  "Lethal Tempo On-Hit",
+  "Lethality Poke",
+  "AP Blight One-Shot",
+  "Dash Burst",
+  "Duelist Bruiser",
+  "AP Nuke",
+  "AD Crit Flay One-Shot",
+  "AP Dragon Nuke"
+ ],
+ "runeBuildNotes": [
+  "Chimes feed Bard's on-hit autos; Lethal Tempo turns him into a ranged attack-speed carry.",
+  "Aery and Revitalize amplify Healing Shrines and shields while Cosmic Binding picks off targets.",
+  "Comet and Scorch turn every long-range spell into free damage while Manaflow keeps mana and haste flowing.",
+  "Electrocute plus Axiom Arcanist spikes your ult, and each takedown refunds cooldown for the next fight.",
+  "Conqueror stacks from spell weaving and heals you in long brawls, so you can stay inside the fight.",
+  "Lethal Tempo attack speed and Triumph heal let you reset on every takedown.",
+  "Grasp and Revitalize turn heal cards into a sustain engine that outlasts the enemy.",
+  "Conqueror stacks quickly from fast casts, and Legend: Haste keeps skills ready.",
+  "First Strike and Scorch punish anyone in range; Cut Down handles the tank at over 60% HP.",
+  "Ice Overlord locks the engage target down; Colossus gives a shield on entry.",
+  "Grasp makes the tank deal damage while healing from every trade.",
+  "Grasp and Overgrowth stack max HP, and every HP point adds Heartsteel and Grasp damage.",
+  "Rocket Grab drags a target into Electrocute and Gathering Storm, and Axiom Arcanist boosts the follow-up ult for a one-shot.",
+  "Ice Overlord slows everything you engage on; Colossus shields you for the entry.",
+  "Lethal Tempo scales attack speed and Cut Down removes the tank's HP advantage.",
+  "First Strike opens fights with extra damage and gold, and Coup de Grace finishes low-HP targets.",
+  "Dash in, Sudden Impact adds true damage, Electrocute pops the target, and Eyeball Collection snowballs takedowns.",
+  "Nonstop 5v5 fights feed Dark Harvest; Axiom Arcanist refunds your ult on each takedown.",
+  "Aery heals and shields allies on poke; Revitalize amplifies every heal and shield card.",
+  "Arcane Comet and Scorch let the support win lane by poke and finish with burst.",
+  "Electrocute and Gathering Storm make the first full combo kill squishies before they react.",
+  "First Strike rewards poking first; Scorch and Manaflow keep the pressure on until you can finish.",
+  "Conqueror stacks in extended trades while Cut Down shreds tanks.",
+  "Grasp's max-HP damage and heal pair well with HP-stacking cards for an unkillable front line.",
+  "Stack Siphoning Strike for huge HP and damage; Grasp turns every Q into permanent value.",
+  "Spirit Fire zones plus Scorch and Comet burn the whole team from a safe distance.",
+  "Make It Rain zones proc Arcane Comet and Scorch repeatedly, while Manaflow Band keeps mana up for the burn.",
+  "Conqueror gives AP bruisers staying power and Transcendence converts haste into damage.",
+  "Electrocute and Axiom Arcanist make your combo-plus-ult kill a priority carry in one go.",
+  "Stealth ambush then on-hit attack speed stacks Lethal Tempo; Cut Down handles tanks.",
+  "Venom stacks with First Strike and Scorch burn targets from the brush before the brawl.",
+  "On-hit procs refresh Lethal Tempo and Cut Down deals percent damage to tanks.",
+  "Ability poke with First Strike and Scorch lets you burn targets before the brawl starts.",
+  "Grasp's heal and bonus damage keep bruiser tanks standing in long fights.",
+  "Conqueror turns sustained melee into damage, healing and Cut Down burst on tanks.",
+  "Attack-speed spam with Lethal Tempo and Triumph evolves Q quickly and sustains fights.",
+  "Long-range W hits trigger First Strike and Scorch for map-wide poke.",
+  "Attack-speed spam with on-hit magic procs scales Lethal Tempo.",
+  "Grasp and Revitalize amplify ally heals and shields while you stay in the fight.",
+  "Explosive Cask plus Axiom Arcanist boosted burst snowballs Dark Harvest.",
+  "Axiom Arcanist boosts and refunds Unstoppable Force, and Electrocute finishes the carry it hits.",
+  "Grasp and Colossus stack bulk and shields for a pure engage frontline with Heartsteel cards.",
+  "Alpha-strike resets with on-hit cards: Lethal Tempo attack speed, Cut Down and Triumph heal.",
+  "Meditate plus Blooming Life: Revitalize boosts every heal into damage while Conqueror keeps you sustained.",
+  "Conqueror sustains the dive; Coup de Grace and Triumph finish and recover.",
+  "Lethal Tempo attack speed plus Cut Down melts tanks in sustained melee fights.",
+  "Stacked Blight detonations trigger Electrocute and Gathering Storm for a one-shot burst.",
+  "Sudden Impact and Electrocute delete squishies right after a dash; Triumph heals the takedown.",
+  "Conqueror gives sustained duel damage and healing; Cut Down cuts down tanks.",
+  "Absolute Zero is amplified by Axiom Arcanist, and Dark Harvest feeds on nonstop fights.",
+  "Crit-scaling Death Sentence and Flay open with First Strike, and Coup de Grace finishes the target.",
+  "Dragon-form burn with Axiom Arcanist boosted ultimate stacks Dark Harvest every fight."
+ ],
+ "hiddenMechanics": [
+  {
+   "key": "Q refunds your whole kit|||Mystic Shot applies on-hit effects and each hit shortens your other cooldowns, so landing Q repeatedly keeps W, E and R close to ready. Skilled Sniper makes a Q that hits from outside the ring return to a 0.5s cooldown (and trims ultimate cooldown by 0.5s), creating a long-range Q loop.",
+   "titleEn": "Q refunds your whole kit",
+   "bodyEn": "Mystic Shot applies on-hit effects and each hit shortens your other cooldowns, so landing Q repeatedly keeps W, E and R close to ready. Skilled Sniper makes a Q that hits from outside the ring return to a 0.5s cooldown (and trims ultimate cooldown by 0.5s), creating a long-range Q loop."
+  },
+  {
+   "key": "E blink + Mirage Blade|||Arcane Shift is a blink, so Mirage Blade's on-hit cooldown reduction (15% of dash/blink cooldowns) lets you blink again almost immediately. Ethereal Weapon supports the same on-hit Q build; its 7.3h deactivation range is 25.",
+   "titleEn": "E blink + Mirage Blade",
+   "bodyEn": "Arcane Shift is a blink, so Mirage Blade's on-hit cooldown reduction (15% of dash/blink cooldowns) lets you blink again almost immediately. Ethereal Weapon supports the same on-hit Q build; its 7.3h deactivation range is 25."
+  },
+  {
+   "key": "R + Flash|||Trueshot Barrage (R) fires after a short cast. Flash right after releasing it to reposition out of danger while the wave travels across the map.",
+   "titleEn": "R + Flash",
+   "bodyEn": "Trueshot Barrage (R) fires after a short cast. Flash right after releasing it to reposition out of danger while the wave travels across the map."
+  },
+  {
+   "key": "Q beam spam and Infernal Conduit|||Short AAA ARAM cooldowns let you recast Breath of Light continuously; each spell stacks Infernal Conduit's 5s burn (stronger past 10 and 20 stacks) and burns shorten basic cooldowns.",
+   "titleEn": "Q beam spam and Infernal Conduit",
+   "bodyEn": "Short AAA ARAM cooldowns let you recast Breath of Light continuously; each spell stacks Infernal Conduit's 5s burn (stronger past 10 and 20 stacks) and burns shorten basic cooldowns."
+  },
+  {
+   "key": "Singularity pull setup|||Singularity pulls and detonates; time Q through the pulled group for a full beam channel.",
+   "titleEn": "Singularity pull setup",
+   "bodyEn": "Singularity pulls and detonates; time Q through the pulled group for a full beam channel."
+  },
+  {
+   "key": "Health is the resource|||Mundo's W burns his own health to damage nearby enemies, and R restores a large %max-HP. Heavy Hitter and Original Titanic Hydra both scale off bonus health, so grow it first.",
+   "titleEn": "Health is the resource",
+   "bodyEn": "Mundo's W burns his own health to damage nearby enemies, and R restores a large %max-HP. Heavy Hitter and Original Titanic Hydra both scale off bonus health, so grow it first."
+  },
+  {
+   "key": "Q cleaver|||Infected Bonesaw hits for %current-HP damage, so poke early; Goliath gives 30% more health and 10% adaptive force.",
+   "titleEn": "Q cleaver",
+   "bodyEn": "Infected Bonesaw hits for %current-HP damage, so poke early; Goliath gives 30% more health and 10% adaptive force."
+  },
+  {
+   "key": "Takedowns reset everything|||Katarina's takedowns fully reset her cooldowns, so Shunpo (E) chains from kill to kill; blink to a landed dagger to pick it up and deal its damage. Do not spend R (Death Lotus) on a lone target when a reset is near; wait for the cleanup.",
+   "titleEn": "Takedowns reset everything",
+   "bodyEn": "Katarina's takedowns fully reset her cooldowns, so Shunpo (E) chains from kill to kill; blink to a landed dagger to pick it up and deal its damage. Do not spend R (Death Lotus) on a lone target when a reset is near; wait for the cleanup."
+  },
+  {
+   "key": "Dash haste + on-hit hybrid|||Dash Mastery gives 120 ability haste on mobility abilities only, which makes Shunpo nearly spammable. Her hybrid on-hit damage also benefits from Hextech Shrapnel, which converts half of the damage to the other type.",
+   "titleEn": "Dash haste + on-hit hybrid",
+   "bodyEn": "Dash Mastery gives 120 ability haste on mobility abilities only, which makes Shunpo nearly spammable. Her hybrid on-hit damage also benefits from Hextech Shrapnel, which converts half of the damage to the other type."
+  },
+  {
+   "key": "Move during R channel|||On Wild Rift mobile you can keep steering Katarina with the joystick while Death Lotus (R) channels, so she follows targets and steps out of zones mid-spin; only crowd control interrupts it.",
+   "titleEn": "Move during R channel",
+   "bodyEn": "On Wild Rift mobile you can keep steering Katarina with the joystick while Death Lotus (R) channels, so she follows targets and steps out of zones mid-spin; only crowd control interrupts it."
+  },
+  {
+   "key": "Blaze vs Darkin Beacon|||Q/W/E apply Blaze; the third stack detonates for a max-HP burst and the burn runs 4s. Blaze ticks are all magic damage, so repeated burn does not retrigger Darkin Beacon (it needs a different damage type): land one physical or true hit to proc it, and read its counter as the card's extra true damage only.",
+   "titleEn": "Blaze vs Darkin Beacon",
+   "bodyEn": "Q/W/E apply Blaze; the third stack detonates for a max-HP burst and the burn runs 4s. Blaze ticks are all magic damage, so repeated burn does not retrigger Darkin Beacon (it needs a different damage type): land one physical or true hit to proc it, and read its counter as the card's extra true damage only."
+  },
+  {
+   "key": "Pillar of Flame / R bounces|||Pyroclasm bounces between nearby enemies and can bounce on a lone target several times, stacking Blaze fast. Cast W/E first so the R bounces detonate stacks instead of starting them. Infernal Conduit adds more burn stacks per spell.",
+   "titleEn": "Pillar of Flame / R bounces",
+   "bodyEn": "Pyroclasm bounces between nearby enemies and can bounce on a lone target several times, stacking Blaze fast. Cast W/E first so the R bounces detonate stacks instead of starting them. Infernal Conduit adds more burn stacks per spell."
+  },
+  {
+   "key": "Drain and burn|||Swain's kit drains and burns; Infernal Conduit adds a 5s stacking burn on spells while Ravenous Flock sustains through the fight.",
+   "titleEn": "Drain and burn",
+   "bodyEn": "Swain's kit drains and burns; Infernal Conduit adds a 5s stacking burn on spells while Ravenous Flock sustains through the fight."
+  },
+  {
+   "key": "E root timing|||Nevermove (E) roots after a delay, so cast it where the enemy is walking; follow with R (Demonic Ascension) to drain.",
+   "titleEn": "E root timing",
+   "bodyEn": "Nevermove (E) roots after a delay, so cast it where the enemy is walking; follow with R (Demonic Ascension) to drain."
+  },
+  {
+   "key": "Camouflage + Duet|||Ambush (Q) camouflages him and leaving it grants attack speed; Duet's activated camouflage adds true damage to the next hit, and Shadow Runner gives 200 movement speed when stealth ends.",
+   "titleEn": "Camouflage + Duet",
+   "bodyEn": "Ambush (Q) camouflages him and leaving it grants attack speed; Duet's activated camouflage adds true damage to the next hit, and Shadow Runner gives 200 movement speed when stealth ends."
+  },
+  {
+   "key": "Venom stacks and Contaminate|||Attacks stack Deadly Venom (piercing attacks via the ultimate hit everyone in line). Contaminate (E) pays out per stack, so more attacks per second means a bigger E.",
+   "titleEn": "Venom stacks and Contaminate",
+   "bodyEn": "Attacks stack Deadly Venom (piercing attacks via the ultimate hit everyone in line). Contaminate (E) pays out per stack, so more attacks per second means a bigger E."
+  },
+  {
+   "key": "Tumble reset + Silver Bolts|||Tumble (Q) resets the attack timer and empowers the next hit. The third attack on a target deals %max-HP true damage (Silver Bolts), so alternate attack → Tumble → attack to reach three hits sooner. Final Hour (R) plus Tumble gives a ~1s stealth tumble.",
+   "titleEn": "Tumble reset + Silver Bolts",
+   "bodyEn": "Tumble (Q) resets the attack timer and empowers the next hit. The third attack on a target deals %max-HP true damage (Silver Bolts), so alternate attack → Tumble → attack to reach three hits sooner. Final Hour (R) plus Tumble gives a ~1s stealth tumble."
+  },
+  {
+   "key": "Twice Thrice on bolts|||Twice Thrice's extra strikes are additional attacks, so they feed the on-hit chain; Origin: Lethal Tempo's six stacks maximise the third-hit true damage rate.",
+   "titleEn": "Twice Thrice on bolts",
+   "bodyEn": "Twice Thrice's extra strikes are additional attacks, so they feed the on-hit chain; Origin: Lethal Tempo's six stacks maximise the third-hit true damage rate."
+  },
+  {
+   "key": "W pool is untargetable|||Sanguine Pool makes him untargetable and slows/damages enemies around it, so cast it into the burst, then Q (Transfusion) to heal.",
+   "titleEn": "W pool is untargetable",
+   "bodyEn": "Sanguine Pool makes him untargetable and slows/damages enemies around it, so cast it into the burst, then Q (Transfusion) to heal."
+  },
+  {
+   "key": "E stacks, R amplifies|||Tides of Blood costs health and ramps up its damage, so lifesteal/heal augments pay for that health; Hemoplague (R) increases damage taken, so line it up before E and Q.",
+   "titleEn": "E stacks, R amplifies",
+   "bodyEn": "Tides of Blood costs health and ramps up its damage, so lifesteal/heal augments pay for that health; Hemoplague (R) increases damage taken, so line it up before E and Q."
+  },
+  {
+   "key": "AA → W → Q rhythm|||Crippling Strike (W) resets your basic-attack timer, so weave AA → W → AA and then Q for the full burst. Land the Q blade edge (not the handle) for the bonus damage and heal, and hold W until the first auto of a trade.",
+   "titleEn": "AA → W → Q rhythm",
+   "bodyEn": "Crippling Strike (W) resets your basic-attack timer, so weave AA → W → AA and then Q for the full burst. Land the Q blade edge (not the handle) for the bonus damage and heal, and hold W until the first auto of a trade."
+  },
+  {
+   "key": "Moonsilver and Moonflair|||Every third attack cleaves and speeds her up (Moonsilver Blade), and Moonflair Spellblade resets attacks on casting and gives +90% attack speed for three attacks, so cast-attack-attack triggers the cleave faster.",
+   "titleEn": "Moonsilver and Moonflair",
+   "bodyEn": "Every third attack cleaves and speeds her up (Moonsilver Blade), and Moonflair Spellblade resets attacks on casting and gives +90% attack speed for three attacks, so cast-attack-attack triggers the cleave faster."
+  },
+  {
+   "key": "Q marks, E resets|||Crescent Strike marks enemies; dashing onto a marked target with Lunar Rush (E) resets its cooldown, so chain Q → E → E into the Moonfall pull.",
+   "titleEn": "Q marks, E resets",
+   "bodyEn": "Crescent Strike marks enemies; dashing onto a marked target with Lunar Rush (E) resets its cooldown, so chain Q → E → E into the Moonfall pull."
+  },
+  {
+   "key": "Headshot range and nets|||Attacks build Headshot stacks; the empowered shot gains range and crit-scaled damage. Net (E) knocks you back and slows, so use it to space then land the Headshot. Scoped Weapons adds +100 range on top of her already long base range.",
+   "titleEn": "Headshot range and nets",
+   "bodyEn": "Attacks build Headshot stacks; the empowered shot gains range and crit-scaled damage. Net (E) knocks you back and slows, so use it to space then land the Headshot. Scoped Weapons adds +100 range on top of her already long base range."
+  },
+  {
+   "key": "Crit and Pinnacle|||Pinnacle of Perfection caps crit chance at 44.44% and converts the excess into crit damage up to 444%, which suits Caitlyn's crit-scaling Headshot.",
+   "titleEn": "Crit and Pinnacle",
+   "bodyEn": "Pinnacle of Perfection caps crit chance at 44.44% and converts the excess into crit damage up to 444%, which suits Caitlyn's crit-scaling Headshot."
+  },
+  {
+   "key": "E + Q back-to-back|||Cast 90 Caliber Net (E) and follow with Piltover Peacemaker (Q) immediately: the net's slow keeps the target inside the Q line, and weaving one basic attack between the casts cancels the recovery.",
+   "titleEn": "E + Q back-to-back",
+   "bodyEn": "Cast 90 Caliber Net (E) and follow with Piltover Peacemaker (Q) immediately: the net's slow keeps the target inside the Q line, and weaving one basic attack between the casts cancels the recovery."
+  },
+  {
+   "key": "Shroud re-stealth|||Twilight Shroud is a native stealth zone; leaving it triggers Shadow Runner (200 movement speed for 2s). Dashes E and R have two casts each, so go in with E1, finish with R2.",
+   "titleEn": "Shroud re-stealth",
+   "bodyEn": "Twilight Shroud is a native stealth zone; leaving it triggers Shadow Runner (200 movement speed for 2s). Dashes E and R have two casts each, so go in with E1, finish with R2."
+  },
+  {
+   "key": "Dash haste|||Dash Mastery (120 haste on mobility abilities) shortens both dashes; the shroud also resets on takedown.",
+   "titleEn": "Dash haste",
+   "bodyEn": "Dash Mastery (120 haste on mobility abilities) shortens both dashes; the shroud also resets on takedown."
+  },
+  {
+   "key": "Evolved E stealth|||An evolved Supercharge gives brief invisibility; leaving stealth triggers Shadow Runner (200 movement speed for 2s), so reposition and re-engage.",
+   "titleEn": "Evolved E stealth",
+   "bodyEn": "An evolved Supercharge gives brief invisibility; leaving stealth triggers Shadow Runner (200 movement speed for 2s), so reposition and re-engage."
+  },
+  {
+   "key": "Plasma stacks|||Five Plasma stacks detonate for %missing-HP magic damage; both attacks and abilities apply them, so Ethereal Weapon (ability on-hit) speeds the stack rate.",
+   "titleEn": "Plasma stacks",
+   "bodyEn": "Five Plasma stacks detonate for %missing-HP magic damage; both attacks and abilities apply them, so Ethereal Weapon (ability on-hit) speeds the stack rate."
+  },
+  {
+   "key": "Attack speed becomes damage|||Jhin's attack speed is fixed, with bonus attack speed converted into attack damage, so Lethal Tempo-style speed stacks raise his damage instead of his fire rate. The fourth shot of each reload always crits.",
+   "titleEn": "Attack speed becomes damage",
+   "bodyEn": "Jhin's attack speed is fixed, with bonus attack speed converted into attack damage, so Lethal Tempo-style speed stacks raise his damage instead of his fire rate. The fourth shot of each reload always crits."
+  },
+  {
+   "key": "R shots and Skilled Sniper|||Curtain Call fires four shots with a guaranteed crit on the last. Skilled Sniper trims ultimate cooldown by 0.5s each time a basic ability hits from outside the ring, so poke with Q/W from range.",
+   "titleEn": "R shots and Skilled Sniper",
+   "bodyEn": "Curtain Call fires four shots with a guaranteed crit on the last. Skilled Sniper trims ultimate cooldown by 0.5s each time a basic ability hits from outside the ring, so poke with Q/W from range."
+  },
+  {
+   "key": "Body Slam + Flash|||Body Slam (E) can be extended with Flash for a surprise engage that stuns on the first enemy hit. Drop Q (Barrel Roll) first so the follow-up detonation lands on a target already stunned.",
+   "titleEn": "Body Slam + Flash",
+   "bodyEn": "Body Slam (E) can be extended with Flash for a surprise engage that stuns on the first enemy hit. Drop Q (Barrel Roll) first so the follow-up detonation lands on a target already stunned."
+  },
+  {
+   "key": "W makes every auto an on-hit nuke|||Bio-Arcane Barrage adds bonus %max-HP magic damage and range to each attack for its duration, so attack-speed picks scale it directly. Origin: Lethal Tempo (six stacks, +25 range) and Scoped Weapons (+100 range) stack with the W range bonus; with the very short R cooldown in AAA ARAM alternate artillery shots with W autos.",
+   "titleEn": "W makes every auto an on-hit nuke",
+   "bodyEn": "Bio-Arcane Barrage adds bonus %max-HP magic damage and range to each attack for its duration, so attack-speed picks scale it directly. Origin: Lethal Tempo (six stacks, +25 range) and Scoped Weapons (+100 range) stack with the W range bonus; with the very short R cooldown in AAA ARAM alternate artillery shots with W autos."
+  },
+  {
+   "key": "Ability on-hit via Ethereal Weapon|||Ethereal Weapon lets abilities apply on-hit effects once per second per ability per target, so Kog'Maw's W-empowered on-hit damage can be applied by R and Q as well as by autos.",
+   "titleEn": "Ability on-hit via Ethereal Weapon",
+   "bodyEn": "Ethereal Weapon lets abilities apply on-hit effects once per second per ability per target, so Kog'Maw's W-empowered on-hit damage can be applied by R and Q as well as by autos."
+  },
+  {
+   "key": "Every spell loads a double shot|||After each ability your next attack fires twice (Lightslinger), so the loop is ability → attack → ability. Use E first for the dash into the shot; Mystic Punch refunds cooldowns on each attack to keep the loop running.",
+   "titleEn": "Every spell loads a double shot",
+   "bodyEn": "After each ability your next attack fires twice (Lightslinger), so the loop is ability → attack → ability. Use E first for the dash into the shot; Mystic Punch refunds cooldowns on each attack to keep the loop running."
+  },
+  {
+   "key": "Mirage Blade infinite dashes|||Mirage Blade shortens dash cooldowns by 15% per on-hit (5% for ultimates), so E stays available every few attacks. Pair with Dash Mastery for the lowest possible E cooldown.",
+   "titleEn": "Mirage Blade infinite dashes",
+   "bodyEn": "Mirage Blade shortens dash cooldowns by 15% per on-hit (5% for ultimates), so E stays available every few attacks. Pair with Dash Mastery for the lowest possible E cooldown."
+  },
+  {
+   "key": "Q stuns on your next attack|||Shield of Daybreak empowers your next attack with a stun, so the attack is part of the ability: Mystic Punch refunds 0.8s for it. Mark with Sunlight (passive) before the E dash to burst allies' follow-up.",
+   "titleEn": "Q stuns on your next attack",
+   "bodyEn": "Shield of Daybreak empowers your next attack with a stun, so the attack is part of the ability: Mystic Punch refunds 0.8s for it. Mark with Sunlight (passive) before the E dash to burst allies' follow-up."
+  },
+  {
+   "key": "R immunity window|||Can't Touch This grants 2s damage immunity when you cast R (8s cooldown); it does not grant CC immunity, so time it for when you are about to be burst, not for when you are already stunned.",
+   "titleEn": "R immunity window",
+   "bodyEn": "Can't Touch This grants 2s damage immunity when you cast R (8s cooldown); it does not grant CC immunity, so time it for when you are about to be burst, not for when you are already stunned."
+  },
+  {
+   "key": "W (Meditate) cancel|||AA → tap W → AA resets the basic-attack timer, giving an instant double hit that stacks Double Strike faster. The first 0.5s of Meditate grants 90% damage reduction, and that window lingers even when you cancel the channel immediately by attacking. While channeling, the timers on E (Wuju Style) and R (Highlander) are paused. Pair it with Mystic Punch + Twice Thrice to refund Q (Alpha Strike) cooldown almost instantly.",
+   "titleEn": "W (Meditate) cancel",
+   "bodyEn": "AA → tap W → AA resets the basic-attack timer, giving an instant double hit that stacks Double Strike faster. The first 0.5s of Meditate grants 90% damage reduction, and that window lingers even when you cancel the channel immediately by attacking. While channeling, the timers on E (Wuju Style) and R (Highlander) are paused. Pair it with Mystic Punch + Twice Thrice to refund Q (Alpha Strike) cooldown almost instantly."
+  },
+  {
+   "key": "Q is your dodge button|||Alpha Strike makes you untargetable while it strikes, so hold it for CC or a chase. Every attack shortens its cooldown and takedowns reset it. Mirage Blade (Big Spender) trims dash-type cooldowns further on hit.",
+   "titleEn": "Q is your dodge button",
+   "bodyEn": "Alpha Strike makes you untargetable while it strikes, so hold it for CC or a chase. Every attack shortens its cooldown and takedowns reset it. Mirage Blade (Big Spender) trims dash-type cooldowns further on hit."
+  },
+  {
+   "key": "Melee-only effects|||Master Yi is melee: ranged-only effects such as Cyclone never apply to him, so this guide never routes it into his builds. Origin: Lethal Tempo and Scoped Weapons are the range/attack-speed picks that do work.",
+   "titleEn": "Melee-only effects",
+   "bodyEn": "Master Yi is melee: ranged-only effects such as Cyclone never apply to him, so this guide never routes it into his builds. Origin: Lethal Tempo and Scoped Weapons are the range/attack-speed picks that do work."
+  },
+  {
+   "key": "Sap Magic and saplings|||Sap Magic heals frequently as a %max-HP passive; Sapling Toss (E) drops saplings that explode, and Twisted Advance (W) is untargetable while he dashes.",
+   "titleEn": "Sap Magic and saplings",
+   "bodyEn": "Sap Magic heals frequently as a %max-HP passive; Sapling Toss (E) drops saplings that explode, and Twisted Advance (W) is untargetable while he dashes."
+  },
+  {
+   "key": "Max-health scaling|||Heavy Hitter's +400 bonus health and Original Titanic Hydra's cleave scale with the bonus health he already stacks.",
+   "titleEn": "Max-health scaling",
+   "bodyEn": "Heavy Hitter's +400 bonus health and Original Titanic Hydra's cleave scale with the bonus health he already stacks."
+  },
+  {
+   "key": "Four-ability CC chain|||Staggering Blow (passive) roots on the first attack, then Dredge Line (Q), Riptide (E) and the lock-on Depth Charge (R). Mountain Mover stacks damage-taken movement speed; at full stacks you gain CC immunity.",
+   "titleEn": "Four-ability CC chain",
+   "bodyEn": "Staggering Blow (passive) roots on the first attack, then Dredge Line (Q), Riptide (E) and the lock-on Depth Charge (R). Mountain Mover stacks damage-taken movement speed; at full stacks you gain CC immunity."
+  },
+  {
+   "key": "Immune R window|||Can't Touch This gives 2s immunity when you cast R; start the lock-on with it up and you survive the dive.",
+   "titleEn": "Immune R window",
+   "bodyEn": "Can't Touch This gives 2s immunity when you cast R; start the lock-on with it up and you survive the dive."
+  },
+  {
+   "key": "Pillar + E knock-up|||Volcanic Rupture's pillars let Searing Charge (E) knock up when it hits one, and bonus health/armor/MR scaling plus Brittle %max-HP magic damage reward tanky builds.",
+   "titleEn": "Pillar + E knock-up",
+   "bodyEn": "Volcanic Rupture's pillars let Searing Charge (E) knock up when it hits one, and bonus health/armor/MR scaling plus Brittle %max-HP magic damage reward tanky builds."
+  },
+  {
+   "key": "Stacking health|||Bigger and Bigger adds 20% size and 400 bonus health, with 30 more health and 0.8% size per takedown.",
+   "titleEn": "Stacking health",
+   "bodyEn": "Bigger and Bigger adds 20% size and 400 bonus health, with 30 more health and 0.8% size per takedown."
+  },
+  {
+   "key": "Dash resets and projectile wall|||Wild Rush (E) can dash through enemies and minions and resets on takedowns. Blade Whirl (W) blocks enemy projectiles in a ring, so use it against casters and marksmen, not melee.",
+   "titleEn": "Dash resets and projectile wall",
+   "bodyEn": "Wild Rush (E) can dash through enemies and minions and resets on takedowns. Blade Whirl (W) blocks enemy projectiles in a ring, so use it against casters and marksmen, not melee."
+  },
+  {
+   "key": "Crit lifesteal loop|||Her rapid-crit lifesteal gets Fast and Furious (25% movement and attack speed per crit) to keep her mobile in the dive.",
+   "titleEn": "Crit lifesteal loop",
+   "bodyEn": "Her rapid-crit lifesteal gets Fast and Furious (25% movement and attack speed per crit) to keep her mobile in the dive."
+  },
+  {
+   "key": "Fast S-rank weave|||Alternate basic attacks with Q, W and E without repeating the same input: cancelling recovery with a different action climbs the style rank faster, so you reach S rank and unlock Inferno Trigger (R) sooner.",
+   "titleEn": "Fast S-rank weave",
+   "bodyEn": "Alternate basic attacks with Q, W and E without repeating the same input: cancelling recovery with a different action climbs the style rank faster, so you reach S rank and unlock Inferno Trigger (R) sooner."
+  },
+  {
+   "key": "W Haymaker converts grit|||Haymaker banks damage you take as grit and converts it into true damage in a cone, so tank hits first and fire W when the bar is large. Pair with Heavy Hitter: +400 bonus health and attacks add 1.5% bonus health as true damage.",
+   "titleEn": "W Haymaker converts grit",
+   "bodyEn": "Haymaker banks damage you take as grit and converts it into true damage in a cone, so tank hits first and fire W when the bar is large. Pair with Heavy Hitter: +400 bonus health and attacks add 1.5% bonus health as true damage."
+  },
+  {
+   "key": "E pull + Q punches|||Facebreaker (E) pulls enemies on both sides and stuns; Q empowers two attacks with %max-HP damage, so the punch alternation is also the best place for on-hit augments.",
+   "titleEn": "E pull + Q punches",
+   "bodyEn": "Facebreaker (E) pulls enemies on both sides and stuns; Q empowers two attacks with %max-HP damage, so the punch alternation is also the best place for on-hit augments."
+  },
+  {
+   "key": "AA → AA → Q → Q|||Knuckle Down (Q) empowers your next two attacks. Alternate attacks with Q casts so both empowered hits land back to back with no dead time.",
+   "titleEn": "AA → AA → Q → Q",
+   "bodyEn": "Knuckle Down (Q) empowers your next two attacks. Alternate attacks with Q casts so both empowered hits land back to back with no dead time."
+  },
+  {
+   "key": "W + Flash|||Haymaker (W) is a cone aimed when you release it. Flash toward the target during the wind-up to reposition the cone, so the grit-converted true damage lands on enemies who thought they were out of reach.",
+   "titleEn": "W + Flash",
+   "bodyEn": "Haymaker (W) is a cone aimed when you release it. Flash toward the target during the wind-up to reposition the cone, so the grit-converted true damage lands on enemies who thought they were out of reach."
+  },
+  {
+   "key": "Q + Flash gap close|||Vault Breaker (Q) keeps charging while you Flash, so Flashing near the end of the charge lands the dash on a target that thought they were out of range. Q also knocks back, so use it to peel into walls for extra damage.",
+   "titleEn": "Q + Flash gap close",
+   "bodyEn": "Vault Breaker (Q) keeps charging while you Flash, so Flashing near the end of the charge lands the dash on a target that thought they were out of range. Q also knocks back, so use it to peel into walls for extra damage."
+  },
+  {
+   "key": "EQ circle and stacking Q|||Cast Q during the E dash for the circular AoE version, and keep stacking Steel Tempest with minions so your next Q is the tornado. Windwall (W) blocks enemy projectiles, so use it on the artillery, not on melee.",
+   "titleEn": "EQ circle and stacking Q",
+   "bodyEn": "Cast Q during the E dash for the circular AoE version, and keep stacking Steel Tempest with minions so your next Q is the tornado. Windwall (W) blocks enemy projectiles, so use it on the artillery, not on melee."
+  },
+  {
+   "key": "Crit procs and dash haste|||Fast and Furious turns every crit into 25% movement and attack speed for 2.5s; Dash Mastery gives 120 haste on mobility abilities only, so E is nearly always available.",
+   "titleEn": "Crit procs and dash haste",
+   "bodyEn": "Fast and Furious turns every crit into 25% movement and attack speed for 2.5s; Dash Mastery gives 120 haste on mobility abilities only, so E is nearly always available."
+  },
+  {
+   "key": "E + Q + Flash|||Dash with Sweeping Blade (E), start Steel Tempest (Q) during the dash, then Flash while the circle winds up: the Q resolves from the new position and the AoE lands where the target thought it was safe.",
+   "titleEn": "E + Q + Flash",
+   "bodyEn": "Dash with Sweeping Blade (E), start Steel Tempest (Q) during the dash, then Flash while the circle winds up: the Q resolves from the new position and the AoE lands where the target thought it was safe."
+  },
+  {
+   "key": "Second Q is true damage|||Precision Protocol's second Q deals bonus true damage if you wait for the window; Q1 resets the attack timer, so weave Q → attack → Q.",
+   "titleEn": "Second Q is true damage",
+   "bodyEn": "Precision Protocol's second Q deals bonus true damage if you wait for the window; Q1 resets the attack timer, so weave Q → attack → Q."
+  },
+  {
+   "key": "Wall hooks|||Hookshot (E) can pull to terrain, and Dash Mastery's haste makes its repeated use cheaper.",
+   "titleEn": "Wall hooks",
+   "bodyEn": "Hookshot (E) can pull to terrain, and Dash Mastery's haste makes its repeated use cheaper."
+  },
+  {
+   "key": "W mist is untargetable|||Hallowed Mist blocks targeting from outside the mist; Power of Gwen adds a 4s ally-protecting mist after ranged damage (20s cooldown), but that card's mist is not stealth.",
+   "titleEn": "W mist is untargetable",
+   "bodyEn": "Hallowed Mist blocks targeting from outside the mist; Power of Gwen adds a 4s ally-protecting mist after ranged damage (20s cooldown), but that card's mist is not stealth."
+  },
+  {
+   "key": "E resets attacks for spellblades|||Skip 'n Slash resets her attack timer, so the next attack triggers Spellblade Combo's extra strike or Moonflair Spellblade's attack-speed window right away.",
+   "titleEn": "E resets attacks for spellblades",
+   "bodyEn": "Skip 'n Slash resets her attack timer, so the next attack triggers Spellblade Combo's extra strike or Moonflair Spellblade's attack-speed window right away."
+  },
+  {
+   "key": "E dodges all auto-attacks|||Counter Strike makes Jax dodge every basic attack for 2s and re-activating it stuns nearby enemies, so pop it when their carries are attacking you, not on cooldown.",
+   "titleEn": "E dodges all auto-attacks",
+   "bodyEn": "Counter Strike makes Jax dodge every basic attack for 2s and re-activating it stuns nearby enemies, so pop it when their carries are attacking you, not on cooldown."
+  },
+  {
+   "key": "W is a spellblade reset|||Empower (W) deals bonus damage on the next attack, and the next attack within 10s of casting is also what Spellblade Combo and Piercing Spellblade key off. Cast W, attack, then weave Q.",
+   "titleEn": "W is a spellblade reset",
+   "bodyEn": "Empower (W) deals bonus damage on the next attack, and the next attack within 10s of casting is also what Spellblade Combo and Piercing Spellblade key off. Cast W, attack, then weave Q."
+  },
+  {
+   "key": "Shock Blast through the Acceleration Gate|||Fire Q through the E gate for a faster, longer shot. With Skilled Sniper, a Q that hits from outside the ring is set to a 0.5s cooldown, so cannon poke is nearly continuous.",
+   "titleEn": "Shock Blast through the Acceleration Gate",
+   "bodyEn": "Fire Q through the E gate for a faster, longer shot. With Skilled Sniper, a Q that hits from outside the ring is set to a 0.5s cooldown, so cannon poke is nearly continuous."
+  },
+  {
+   "key": "Stance switches are cheap|||Transform has a very low cooldown, so open with hammer and finish with cannon, and Cannon W's triple attack-speed burst benefits on-hit augments.",
+   "titleEn": "Stance switches are cheap",
+   "bodyEn": "Transform has a very low cooldown, so open with hammer and finish with cannon, and Cannon W's triple attack-speed burst benefits on-hit augments."
+  },
+  {
+   "key": "Hop attacks and Rend|||Kalista hops when she attacks, so kiting is attack-move input. Spears stack from attacks and Rend (E) pays per spear; Origin: Lethal Tempo raises the number of attacks per fight.",
+   "titleEn": "Hop attacks and Rend",
+   "bodyEn": "Kalista hops when she attacks, so kiting is attack-move input. Spears stack from attacks and Rend (E) pays per spear; Origin: Lethal Tempo raises the number of attacks per fight."
+  },
+  {
+   "key": "Dash haste for hops|||Dash Mastery's mobility haste benefits her jump-based kit and Fate's Call (R).",
+   "titleEn": "Dash haste for hops",
+   "bodyEn": "Dash Mastery's mobility haste benefits her jump-based kit and Fate's Call (R)."
+  },
+  {
+   "key": "Riftwalk spam|||Riftwalk (R) has a ~1.5s cooldown in AAA ARAM; each stack of it raises the mana cost, so Unrivaled Dance (greatly reduced spell mana costs) is the natural fix, and Dash Mastery adds haste to the blink.",
+   "titleEn": "Riftwalk spam",
+   "bodyEn": "Riftwalk (R) has a ~1.5s cooldown in AAA ARAM; each stack of it raises the mana cost, so Unrivaled Dance (greatly reduced spell mana costs) is the natural fix, and Dash Mastery adds haste to the blink."
+  },
+  {
+   "key": "W empowered AA|||Force Pulse's passive and W empowered attacks restore mana; take the Moonflair Spellblade (Big Spender) for the spell-attack reset window.",
+   "titleEn": "W empowered AA",
+   "bodyEn": "Force Pulse's passive and W empowered attacks restore mana; take the Moonflair Spellblade (Big Spender) for the spell-attack reset window."
+  },
+  {
+   "key": "W empowered strike + R timing|||Cull the Meek (W) empowers your next attack and the stun scales with the strikes it lands, so cancel the attack animation by following up with Q. Pop R (Dominus) before a long fight to keep fury high and refresh stacks.",
+   "titleEn": "W empowered strike + R timing",
+   "bodyEn": "Cull the Meek (W) empowers your next attack and the stun scales with the strikes it lands, so cancel the attack animation by following up with Q. Pop R (Dominus) before a long fight to keep fury high and refresh stacks."
+  },
+  {
+   "key": "Animation-cancel the Qs|||Weave an attack or movement between Broken Wings casts to cancel the recovery; the third Q knocks up. Each attack in the cancel adds Mystic Punch refunds (0.8s), so Q3 comes sooner.",
+   "titleEn": "Animation-cancel the Qs",
+   "bodyEn": "Weave an attack or movement between Broken Wings casts to cancel the recovery; the third Q knocks up. Each attack in the cancel adds Mystic Punch refunds (0.8s), so Q3 comes sooner."
+  },
+  {
+   "key": "Four dashes on tap|||3×Q + E is four dashes per rotation. Dash Mastery's 120 ability haste applies to those mobility abilities, and Mirage Blade shortens their cooldowns again on hit.",
+   "titleEn": "Four dashes on tap",
+   "bodyEn": "3×Q + E is four dashes per rotation. Dash Mastery's 120 ability haste applies to those mobility abilities, and Mirage Blade shortens their cooldowns again on hit."
+  },
+  {
+   "key": "E + Flash taunt extension|||Shadow Dash (E) can be chained with Flash mid-dash to change its landing point, so the taunt catches enemies who step back from the original line. Use it only when the target cannot answer with a dash of their own.",
+   "titleEn": "E + Flash taunt extension",
+   "bodyEn": "Shadow Dash (E) can be chained with Flash mid-dash to change its landing point, so the taunt catches enemies who step back from the original line. Use it only when the target cannot answer with a dash of their own."
+  },
+  {
+   "key": "Q double-hit|||Twin Bite resets the attack and strikes twice (area damage in Dragon Form), so each hit carries on-hit effects. Twice Thrice's extra strike chance stacks on top.",
+   "titleEn": "Q double-hit",
+   "bodyEn": "Twin Bite resets the attack and strikes twice (area damage in Dragon Form), so each hit carries on-hit effects. Twice Thrice's extra strike chance stacks on top."
+  },
+  {
+   "key": "E mark with hybrid damage|||Burnout's %max-HP hybrid mark; Hextech Shrapnel converts half of the damage type and boosts the converted half by 50%.",
+   "titleEn": "E mark with hybrid damage",
+   "bodyEn": "Burnout's %max-HP hybrid mark; Hextech Shrapnel converts half of the damage type and boosts the converted half by 50%."
+  },
+  {
+   "key": "Three-hit Q|||Three Talon Strike's third hit knocks up and each hit shortens other cooldowns; the third basic attack heals (Courage). Mystic Punch refunds more on top.",
+   "titleEn": "Three-hit Q",
+   "bodyEn": "Three Talon Strike's third hit knocks up and each hit shortens other cooldowns; the third basic attack heals (Courage). Mystic Punch refunds more on top."
+  },
+  {
+   "key": "Spear charge|||Challenge (E) dashes and Crescent Guard (R) pushes enemies; Dash Mastery's haste makes E available more often.",
+   "titleEn": "Spear charge",
+   "bodyEn": "Challenge (E) dashes and Crescent Guard (R) pushes enemies; Dash Mastery's haste makes E available more often."
+  },
+  {
+   "key": "Vitals and Riposte|||Hitting a Vital deals %max-HP true damage and heals. Riposte (W) parries one CC or damage instance, so use it on the stun, not on poke.",
+   "titleEn": "Vitals and Riposte",
+   "bodyEn": "Hitting a Vital deals %max-HP true damage and heals. Riposte (W) parries one CC or damage instance, so use it on the stun, not on poke."
+  },
+  {
+   "key": "Lunge nearly spam|||Lunge has a ~2s cooldown in AAA ARAM; Dash Mastery's 120 mobility haste lets you reposition to the next Vital each time.",
+   "titleEn": "Lunge nearly spam",
+   "bodyEn": "Lunge has a ~2s cooldown in AAA ARAM; Dash Mastery's 120 mobility haste lets you reposition to the next Vital each time."
+  },
+  {
+   "key": "Q + W parry-slide|||Lunge (Q) toward an enemy and cast Riposte (W) as the lunge ends: the parry window covers the landing, so you reposition and block one CC or damage spell in a single motion.",
+   "titleEn": "Q + W parry-slide",
+   "bodyEn": "Lunge (Q) toward an enemy and cast Riposte (W) as the lunge ends: the parry window covers the landing, so you reposition and block one CC or damage spell in a single motion."
+  },
+  {
+   "key": "Flurry weave|||After a spell, the next two attacks gain attack speed and refund energy (Flurry), so weave attacks between abilities. Resonating Strike (Q2) executes more on missing health.",
+   "titleEn": "Flurry weave",
+   "bodyEn": "After a spell, the next two attacks gain attack speed and refund energy (Flurry), so weave attacks between abilities. Resonating Strike (Q2) executes more on missing health."
+  },
+  {
+   "key": "W shield dash|||Safeguard (W) can dash to an ally and gives a shield and lifesteal; Dash Mastery makes it cheaper to chain with the Q follow-up.",
+   "titleEn": "W shield dash",
+   "bodyEn": "Safeguard (W) can dash to an ally and gives a shield and lifesteal; Dash Mastery makes it cheaper to chain with the Q follow-up."
+  },
+  {
+   "key": "R + Flash|||Flash to the far side of the target, then cast Dragon's Rage (R) so the kick knocks them back toward your team. Buffer both inputs quickly so the target cannot step away.",
+   "titleEn": "R + Flash",
+   "bodyEn": "Flash to the far side of the target, then cast Dragon's Rage (R) so the kick knocks them back toward your team. Buffer both inputs quickly so the target cannot step away."
+  },
+  {
+   "key": "Free-targeted wardless W dash|||On Wild Rift mobile, Safeguard (W) can be aimed freely at any ally, including minions and champions, without needing a ward, so escapes and gap-closes are far more flexible than the ward-hop habit from PC.",
+   "titleEn": "Free-targeted wardless W dash",
+   "bodyEn": "On Wild Rift mobile, Safeguard (W) can be aimed freely at any ally, including minions and champions, without needing a ward, so escapes and gap-closes are far more flexible than the ward-hop habit from PC."
+  },
+  {
+   "key": "Permanent stealth|||Evelynn is stealthed out of combat; leaving it triggers Shadow Runner (200 movement speed for 2s). Allure (W) marks, then charms, and shreds magic resist.",
+   "titleEn": "Permanent stealth",
+   "bodyEn": "Evelynn is stealthed out of combat; leaving it triggers Shadow Runner (200 movement speed for 2s). Allure (W) marks, then charms, and shreds magic resist."
+  },
+  {
+   "key": "%max-HP E|||Whiplash (E) deals %max-HP damage, so Dash Mastery's cooldown haste and Executioner (10% more below half) amplify the assassin loop.",
+   "titleEn": "%max-HP E",
+   "bodyEn": "Whiplash (E) deals %max-HP damage, so Dash Mastery's cooldown haste and Executioner (10% more below half) amplify the assassin loop."
+  },
+  {
+   "key": "Shadows copy Q and E|||W and R shadows copy Q and E, so place the shadow then cast to hit from multiple sources. Death Mark (R) pops after a delay; Executioner (10% more below half health, takedowns reduce cooldowns by 10s) fits his cleanup.",
+   "titleEn": "Shadows copy Q and E",
+   "bodyEn": "W and R shadows copy Q and E, so place the shadow then cast to hit from multiple sources. Death Mark (R) pops after a delay; Executioner (10% more below half health, takedowns reduce cooldowns by 10s) fits his cleanup."
+  },
+  {
+   "key": "Energy economy|||Energy-based Zed benefits from cooldown refunds more than mana; Mystic Punch refunds 0.8s per attack and keeps his basic abilities cycling.",
+   "titleEn": "Energy economy",
+   "bodyEn": "Energy-based Zed benefits from cooldown refunds more than mana; Mystic Punch refunds 0.8s per attack and keeps his basic abilities cycling."
+  }
+ ]
+}

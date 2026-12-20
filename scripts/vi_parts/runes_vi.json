@@ -1,0 +1,277 @@
+{
+ "572111001": {
+  "nameVi": "Quyền Năng Bất Diệt",
+  "descVi": "Mỗi 3s trong giao tranh, đòn đánh tiếp theo lên tướng địch gây thêm sát thương phép bằng 3% Máu tối đa của bạn, hồi cho bạn 1.3% Máu tối đa và tăng vĩnh viễn +8 Máu tối đa. Tướng đánh xa nhận ít hơn 60% hiệu quả.",
+  "aramNoteVi": "Giao tranh trên Vực Gió Hú diễn ra liên tục nên bộ đếm 3s gần như luôn sẵn sàng và lượng Máu vĩnh viễn cộng dồn rất nhanh. Phù hợp nhất cho tướng đỡ đòn cận chiến và lối lên đồ kiểu Trái Tim Khổng Thần; mọi nguồn tăng Máu tối đa (Goliath, Bigger and Bigger, Origin: Grasp) đều giúp ngọc này gây sát thương mạnh hơn."
+ },
+ "572112001": {
+  "nameVi": "Chinh Phục",
+  "descVi": "Mỗi đòn đánh hoặc kỹ năng riêng biệt trúng tướng địch cho 1 cộng dồn Sức Mạnh Thích Ứng (3-5 SMCK hoặc 5-8 SMPT) trong 6s, tối đa 6 cộng dồn. Khi đạt tối đa cộng dồn, nhận thêm Hút Máu Toàn Phần: 9% cận chiến / 5% đánh xa.",
+  "aramNoteVi": "Các pha giao tranh 5v5 kéo dài giúp giữ cộng dồn suốt cả trận đấu. Những tướng tung chiêu nhanh hoặc thiên về hiệu ứng đòn đánh có thể tích tối đa chỉ trong khoảng 1 giây; chỉ số Hút Máu Toàn Phần còn hưởng lợi từ sức mạnh hồi máu và lá chắn của các thẻ bài."
+ },
+ "572113001": {
+  "nameVi": "Sốc Điện",
+  "descVi": "Đánh trúng cùng một tướng địch bằng 3 đòn đánh hoặc kỹ năng riêng biệt trong 3s để gây 60-210 (theo cấp) + 10% SMCK cộng thêm + 5% SMPT sát thương thích ứng. Hồi chiêu 20-13s. Được tăng sức mạnh ở bản 7.3b.",
+  "aramNoteVi": "Đánh trúng 3 lần trong 3 giây cực kỳ dễ ở ARAM, và đợt tăng sức mạnh ở bản 7.3b giúp nó trở thành công cụ dồn sát thương mở giao tranh rất mạnh. Các thẻ thêm đòn đánh (Ethereal Weapon, Double Shot, Twice Thrice, Magic Missile) giúp kích hoạt đều đặn mỗi khi hết hồi chiêu."
+ },
+ "572114001": {
+  "nameVi": "Triệu Hồi Aery",
+  "descVi": "Đòn đánh và kỹ năng cử Aery đi gây sát thương lên tướng địch (15-70 + 10% SMCK cộng thêm + 5% SMPT thích ứng) hoặc tạo lá chắn cho đồng minh (20-100 + 10% SMCK cộng thêm + 5% SMPT). Aery không thể được cử đi lại cho đến khi quay về bên bạn.",
+  "aramNoteVi": "Cấu rỉa ổn định và tạo lá chắn miễn phí cho tướng hỗ trợ thuật sư và pháp sư. Các thẻ hồi máu hoặc tạo lá chắn sẽ kích hoạt phần lá chắn cho đồng minh, còn sát thương thích ứng sẽ tăng theo lượng SMPT hoặc SMCK bạn nhận từ thẻ bài."
+ },
+ "572115001": {
+  "nameVi": "Tăng Tốc Pha",
+  "descVi": "Đánh trúng tướng địch bằng 3 đòn đánh hoặc kỹ năng trong 4s để nhận 40-60% (cận chiến) hoặc 20-35% (đánh xa) Tốc Độ Di Chuyển trong 3s, 10 Điểm Hồi Kỹ Năng cơ bản và giảm 20% hồi chiêu hiện tại của các kỹ năng cơ bản. Kháng Làm Chậm 60%. Hồi chiêu 21-7s.",
+  "aramNoteVi": "Tốt cho các tướng đấu sĩ linh hoạt và pháp sư cần đổi vị trí sau khi dồn sát thương; lượng giảm hồi chiêu miễn phí kết hợp rất tốt với các thẻ Điểm Hồi Kỹ Năng. Ít hiệu quả hơn trên xạ thủ đứng yên bắn."
+ },
+ "572116001": {
+  "nameVi": "Bước Chân Thần Tốc",
+  "descVi": "Di chuyển, đánh thường và tung chiêu giúp tích Năng Lượng. Khi đạt 100, đòn đánh tiếp theo nhận 40% Tốc Độ Đánh, hồi 15-110 + 15% SMCK cộng thêm + 10% SMPT Máu và tăng 20% Tốc Độ Di Chuyển trong 1s; khi trúng tướng còn hồi 8% Năng Lượng hoặc Nội Năng đã mất. Hiệu quả hồi máu còn 35% (cận chiến) / 15% (đánh xa) trên lính và quái.",
+  "aramNoteVi": "Việc di chuyển cũng được tính là tích điểm nên các tướng thả diều và cấu rỉa sẽ nạp đầy giữa các pha trao đổi chiêu thức. Lượng hồi máu còn được khuếch đại thêm nhờ Tiếp Sức, các thẻ tăng sức mạnh hồi máu và Hút Máu Toàn Phần."
+ },
+ "572120001": {
+  "nameVi": "Nhịp Độ Chết Người",
+  "descVi": "Đánh trúng tướng địch giúp cộng dồn Tốc Độ Đánh tối đa 6 lần: mỗi cộng dồn tăng +6% (4.8% đánh xa) trong 6s. Khi đạt tối đa cộng dồn, các đòn đánh không nhắm vào trụ sẽ bắn thêm một phát đạn gây 9-30 sát thương thích ứng (6-20 đánh xa), tăng thêm 0.5% (0.33% đánh xa) với mỗi 1% Tốc Độ Đánh cộng thêm.",
+  "aramNoteVi": "Ngọc siêu cấp mặc định cho chủ lực lên đồ hiệu ứng đòn đánh và chí mạng. Các thẻ Tốc Độ Đánh, Origin: Lethal Tempo và Huyền Thoại: Tốc Độ Đánh đều hỗ trợ tốt, còn giao tranh 5v5 liên tục giúp giữ tối đa 6 cộng dồn."
+ },
+ "572122001": {
+  "nameVi": "Đòn Đánh Phủ Đầu",
+  "descVi": "Nếu bạn mở giao tranh với tướng địch hoặc gây sát thương lên họ trong vòng 0.25s kể từ khi giao tranh bắt đầu, nhận 10 vàng và hiệu ứng Đòn Đánh Phủ Đầu trong 3s: gây thêm +7% sát thương chuẩn lên mục tiêu đó, sau đó nhận vàng thưởng dựa trên lượng sát thương cộng thêm đã gây (60% cận chiến / 45% đánh xa). Hồi chiêu 20-13s.",
+  "aramNoteVi": "Tướng cấu rỉa và mở giao tranh hầu như luôn đánh trước trong mỗi pha combat, nên 7% sát thương chuẩn và vàng miễn phí được kích hoạt liên tục với hồi chiêu ngắn. Các thẻ kỹ năng tầm xa (Skilled Sniper, Magic Missile) là công cụ mở đầu lý tưởng."
+ },
+ "572123001": {
+  "nameVi": "Cường Hóa",
+  "descVi": "Đánh trúng cùng một tướng địch bằng 3 đòn đánh liên tiếp để gây thêm 40-165 (theo cấp) sát thương thích ứng và khuếch đại toàn bộ sát thương của bạn lên tướng thêm 8% cho đến khi rời giao tranh với tướng. Hồi chiêu 4s.",
+  "aramNoteVi": "Chỉ tính đòn đánh thường nên cực kỳ tỏa sáng trên tướng thiên về đánh tay và các thẻ thêm đòn đánh (Ethereal Weapon, Triple Helix, Twice Thrice). Hiệu ứng khuếch đại 8% duy trì suốt cả pha giao tranh."
+ },
+ "572124001": {
+  "nameVi": "Thiên Thạch Bí Ẩn",
+  "descVi": "Gây sát thương lên tướng địch bằng kỹ năng sẽ phóng một thiên thạch tới vị trí của họ. Mỗi thiên thạch trúng tướng sẽ tăng sức mạnh cho thiên thạch tiếp theo. Sát thương: 15-100 + 2 mỗi lần trúng trước đó + 10% SMCK cộng thêm + 5% SMPT thích ứng. Hồi chiêu 16-8s.",
+  "aramNoteVi": "Cấu rỉa miễn phí với hồi chiêu ngắn cho mọi pháp sư và tướng thiên về kỹ năng, lại còn cộng dồn vĩnh viễn. Rất hợp với các thẻ đạn đạo, sát thương theo thời gian và combo dồn kỹ năng trúng nhiều lần."
+ },
+ "572126001": {
+  "nameVi": "Thu Thập Hắc Ám",
+  "descVi": "Gây sát thương lên tướng địch dưới 50% Máu sẽ gây sát thương thích ứng và thu hoạch linh hồn của họ, tăng vĩnh viễn sát thương của Thu Thập Hắc Ám thêm 11. Sát thương: 35 + 11 mỗi linh hồn + 10% SMCK cộng thêm + 5% SMPT. Hồi chiêu 20s, đặt lại còn 1s khi tham gia hạ gục.",
+  "aramNoteVi": "Ngọc siêu cấp mạnh nhất trong AAA ARAM: các pha tham gia hạ gục 5v5 liên tục đặt lại hồi chiêu còn 1s và mỗi linh hồn đều tăng vĩnh viễn sát thương. Mục tiêu thấp máu xuất hiện khắp nơi nên ngọc này lăn cầu tuyết cực mạnh về cuối trận."
+ },
+ "572127001": {
+  "nameVi": "Chúa Tể Băng Giá",
+  "descVi": "Bất động một tướng địch tạo ra 3 tia băng và một vùng đóng băng trong 3s làm chậm kẻ địch (15% + 1% Máu cộng thêm của bạn), tồn tại thêm 1.5s sau khi chúng rời khỏi vùng. Bạn cũng nhận lớp vỏ băng (35 + 75% chống chịu cộng thêm trong 2.5s), sau đó phát nổ gây 15-100 + 5% Máu cộng thêm sát thương phép. Hồi chiêu 20s.",
+  "aramNoteVi": "Rất tuyệt trên tướng đỡ đòn và hỗ trợ mở giao tranh có khống chế ổn định. Các thẻ bất động và làm choáng (Dizzy Strikes, CC Master, Flame Thrust) giúp kích hoạt liên tục."
+ },
+ "572129001": {
+  "nameVi": "Hộ Vệ",
+  "descVi": "Bảo vệ đồng minh trong phạm vi 350 đơn vị và đồng minh bạn chọn làm mục tiêu kỹ năng trong 2.5s. Nếu bạn hoặc đồng minh được bảo vệ chịu đủ sát thương (70-240), cả hai nhận lá chắn bằng 40-165 + 6% Máu cộng thêm + 15% SMPT trong 1.5s. Hồi chiêu 55-25s.",
+  "aramNoteVi": "Hỗ trợ thuật sư và tướng đỡ đòn đứng cạnh đồng đội sẽ có lá chắn đôi miễn phí trong mỗi giao tranh. Ngọc tăng tiến theo Máu cộng thêm và SMPT, đồng thời được khuếch đại bởi các thẻ tăng sức mạnh lá chắn."
+ },
+ "572217001": {
+  "nameVi": "Tác Động Bất Chợt",
+  "descVi": "Sau khi thoát khỏi tàng hình hoặc sử dụng lướt, nhảy, dịch chuyển ngắn hay dịch chuyển, đòn gây sát thương tiếp theo lên tướng địch trong 4s sẽ gây thêm 10-65 sát thương chuẩn (+5 ở cấp 5, +5 và 10% Tốc Độ Di Chuyển trong 1.5s ở cấp 9). Hồi chiêu 15s.",
+  "aramNoteVi": "Sát thương chuẩn miễn phí cho sát thủ và tướng nhiều lướt, nhưng hồi chiêu 15s nghĩa là thường chỉ kích hoạt một lần mỗi pha giao tranh. Các thẻ lướt và tàng hình giúp kích hoạt rất dễ; yếu trên tướng ít cơ động."
+ },
+ "572514001": {
+  "nameVi": "Đòn Đánh Cường Hóa",
+  "descVi": "Mỗi 8s, đòn đánh tiếp theo được cường hóa, gây thêm 20-60 (theo cấp) sát thương thích ứng lên tướng địch. Tướng đánh xa gây 80% sát thương.",
+  "aramNoteVi": "Lựa chọn ô 1 ổn nhưng tác động không cao: một chút sát thương mỗi 8s. Hữu ích nhất cho tướng đánh thường và các thẻ biến đòn trúng kỹ năng thành đòn đánh cường hóa."
+ },
+ "572515001": {
+  "nameVi": "Phát Bắn Đơn Giản",
+  "descVi": "Gây thêm 10-45 sát thương chuẩn lên kẻ địch đang bị hạn chế di chuyển (làm chậm, trói, choáng, v.v.). Hồi chiêu 5s.",
+  "aramNoteVi": "Làm chậm và làm choáng có mặt khắp nơi trong AAA ARAM nên hồi chiêu 5s rất dễ duy trì liên tục. Đây là lựa chọn nhánh Áp Đảo ô 1 tốt nhất cho bất kỳ tướng nào có làm chậm hoặc khống chế."
+ },
+ "572523001": {
+  "nameVi": "Liên Hoàn Tấn Công",
+  "descVi": "Dùng kỹ năng chủ động đánh trúng tướng địch sẽ đánh dấu họ. 2 đòn đánh hoặc lần tung kỹ năng tiếp theo lên mục tiêu đó gây thêm 12-38 + 3% SMCK cộng thêm + 1.5% SMPT sát thương thích ứng. Hồi chiêu 15s.",
+  "aramNoteVi": "Các tướng đan xen đòn đánh với chiêu thức hoặc tung chiêu nhanh sẽ kích hoạt thêm 3 lần mỗi pha giao tranh. Mọi hiệu ứng thêm đòn đánh hoặc tung chiêu phụ sau khi trúng kỹ năng đều nhân đôi giá trị của ngọc này."
+ },
+ "572524001": {
+  "nameVi": "Bạo Chúa",
+  "descVi": "Gây sát thương lên tướng địch dưới 50% Máu sẽ gây thêm 20-70 (theo cấp) + 6% SMCK cộng thêm + 3% SMPT sát thương thích ứng. Hồi chiêu 10s.",
+  "aramNoteVi": "Đường đơn nhiều cấu rỉa luôn khiến có kẻ địch tụt xuống dưới 50% Máu mỗi pha giao tranh, giúp Bạo Chúa kích hoạt đều đặn. Công cụ kết liễu tuyệt vời cho sát thủ và pháp sư dồn sát thương."
+ },
+ "572527001": {
+  "nameVi": "Ngạo Mạn",
+  "descVi": "Khi một tướng địch bạn đã gây sát thương trong 3s gần nhất bị hạ gục, nhận (5 + 1 mỗi lần tham gia hạ gục tướng của bạn) Sức Mạnh Thích Ứng trong 30s.",
+  "aramNoteVi": "Tham gia hạ gục diễn ra liên tục ở ARAM nên lượng cộng thêm lăn cầu tuyết xuyên suốt trận đấu. Phù hợp nhất cho các tướng kết liễu ổn định (dồn sát thương, kết liễu, thẻ đặt lại hồi chiêu)."
+ },
+ "572516001": {
+  "nameVi": "Thu Thập Nhãn Cầu",
+  "descVi": "Mỗi lần tham gia hạ gục tướng hoặc quái khủng cho 1.5 SMCK hoặc 3 SMPT (thích ứng), cộng dồn tối đa 8 lần.",
+  "aramNoteVi": "8 cộng dồn đạt được rất nhanh trong chế độ nhiều điểm hạ gục và giữ nguyên cả trận. Nguồn sát thương an toàn, ổn định cho mọi chủ lực thường xuyên tham gia giao tranh."
+ },
+ "572518001": {
+  "nameVi": "Mắt Thây Ma",
+  "descVi": "Phá hủy (hoặc hỗ trợ phá) mắt địch sẽ tạo ra một Mắt Thây Ma tồn tại 120s và cho 3 SMCK hoặc 6 SMPT, cộng dồn tối đa 5 lần.",
+  "aramNoteVi": "Bị giới hạn bởi bản đồ. Vực Gió Hú không có mắt cắm hay tầm nhìn rừng để phá, nên ngọc gần như không thể kích hoạt và thực chất là một ô bỏ trống."
+ },
+ "572526001": {
+  "nameVi": "Thợ Săn Tàn Nhẫn",
+  "descVi": "Nhận 10 Tốc Độ Di Chuyển ngoài giao tranh, cộng thêm 2 với mỗi lần tham gia hạ gục tướng hoặc quái khủng, tối đa 5 cộng dồn.",
+  "aramNoteVi": "Lượng cộng thêm chỉ hoạt động ngoài giao tranh, trong khi ARAM có những pha combat kéo dài liên tục. Chỉ hữu ích khi chạy ra từ bệ đá cổ hoặc cho tướng thường xuyên đảo vị trí."
+ },
+ "572211001": {
+  "nameVi": "Tàn Bạo",
+  "descVi": "Các đòn đánh trúng tướng địch gây thêm sát thương thích ứng: 5 + 6% SMCK cộng thêm + 3% SMPT.",
+  "aramNoteVi": "Lượng sát thương hiệu ứng đòn đánh cố định, mạnh dần theo mỗi đòn đánh thêm. Tốt nhất cho lối lên đồ Tốc Độ Đánh và hiệu ứng đòn đánh, cũng như mọi thẻ giúp kỹ năng kích hoạt hiệu ứng đòn đánh."
+ },
+ "572225001": {
+  "nameVi": "Nhiệt Huyết Chiến Đấu",
+  "descVi": "Khi giao tranh với tướng địch, nhận 1 cộng dồn mỗi 1s tăng 1.4% sát thương kỹ năng cơ bản (chỉ lên tướng), tối đa 3 cộng dồn (4.2%).",
+  "aramNoteVi": "Giao tranh ARAM dài giúp duy trì đủ 3 cộng dồn, nhưng 4.2% là con số khá nhỏ. Ổn cho tướng tung kỹ năng cơ bản liên tục; nên bỏ qua nếu nguồn sát thương chính của bạn đến từ chiêu cuối."
+ },
+ "572414001": {
+  "nameVi": "Đắc Thắng",
+  "descVi": "Tham gia hạ gục tướng hồi 10% Máu đã mất và 10% Năng Lượng hoặc Nội Năng tối đa, đồng thời tăng +35 Tốc Độ Di Chuyển trong 2s.",
+  "aramNoteVi": "Các pha hạ gục 5v5 liên tục mang lại hồi máu, hồi năng lượng và tăng tốc sau mỗi vài giây. Có tính cả hỗ trợ nên tướng nào cũng dùng tốt, và lượng hồi máu còn được khuếch đại bởi Tiếp Sức cùng các thẻ sức mạnh hồi máu."
+ },
+ "572212001": {
+  "nameVi": "Đốn Hạ",
+  "descVi": "Các đòn đánh của bạn gây thêm 6.5% sát thương thích ứng lên tướng địch đang có trên 60% Máu.",
+  "aramNoteVi": "Khắc chế tốt nhất cho meta Trái Tim Khổng Thần, Goliath và toàn tướng đỡ đòn ở ARAM, vì tanker thường ở trên 60% Máu trong phần lớn giao tranh. Luôn hoạt động ở đầu giao tranh, sau đó Nhát Chém Ân Huệ sẽ tiếp quản."
+ },
+ "572220001": {
+  "nameVi": "Chốt Chặn Cuối Cùng",
+  "descVi": "Khi dưới 60% Máu, các đòn đánh lên tướng địch gây thêm 5-11% sát thương, đạt tối đa khi dưới 30% Máu.",
+  "aramNoteVi": "Phù hợp nhất cho đấu sĩ thường giao tranh ở mức Máu thấp, nhưng sát thương đi kèm rủi ro cho bản thân. Trong chế độ đầy cấu rỉa và hồi máu liên tục, ngọc này kém ổn định hơn Đốn Hạ hoặc Nhát Chém Ân Huệ."
+ },
+ "572224001": {
+  "nameVi": "Nhát Chém Ân Huệ",
+  "descVi": "Các đòn đánh của bạn gây thêm 8% sát thương thích ứng lên tướng địch dưới 40% Máu.",
+  "aramNoteVi": "Mục tiêu thấp máu xuất hiện trong mọi pha giao tranh, và Nhát Chém Ân Huệ giúp biến những tình huống đó thành điểm hạ gục. Kết hợp tốt với thẻ kết liễu, dồn sát thương và Thu Thập Hắc Ám."
+ },
+ "572221001": {
+  "nameVi": "Huyền Thoại: Tốc Độ Đánh",
+  "descVi": "Nhận 3% Tốc Độ Đánh. Tham gia hạ gục quái, tướng và lính giúp cộng dồn lên tới tổng cộng 18% Tốc Độ Đánh.",
+  "aramNoteVi": "Các đợt lính ra liên tục nên mốc 18% được lấp đầy rất nhanh. Lựa chọn hàng đầu cho chủ lực thiên về Tốc Độ Đánh và các thẻ tăng tiến theo chỉ số Tốc Độ Đánh."
+ },
+ "572226001": {
+  "nameVi": "Huyền Thoại: Gia Tốc",
+  "descVi": "Bắt đầu với 0 Điểm Hồi Kỹ Năng. Tham gia hạ gục quái, tướng và lính cho 1.5 Điểm Hồi Kỹ Năng mỗi cộng dồn, tối đa tổng cộng 15.",
+  "aramNoteVi": "Cung cấp +15 Điểm Hồi Kỹ Năng ổn định cho tướng pháp sư/kỹ năng. Nếu các thẻ giảm hồi chiêu đã cho bạn lượng gia tốc rất lớn (bị giảm hiệu quả dần), hãy ưu tiên dùng ngọc này cho những tướng thiếu nguồn Điểm Hồi Kỹ Năng."
+ },
+ "572223001": {
+  "nameVi": "Huyền Thoại: Hút Máu",
+  "descVi": "Nhận 1% Hút Máu Toàn Phần. Tham gia hạ gục quái, tướng và lính giúp cộng dồn lên tới tổng cộng 7% Hút Máu Toàn Phần.",
+  "aramNoteVi": "Hút Máu Toàn Phần từ các đợt lính giúp giữ lượng Máu ổn định giữa các pha giao tranh, đồng thời áp dụng cho mọi nguồn sát thương. Rất tốt cho lối chơi đấu sĩ hút máu, hiệu ứng đòn đánh và chuyển hóa hồi máu thành sát thương."
+ },
+ "572118001": {
+  "nameVi": "Suối Nguồn Sinh Mệnh",
+  "descVi": "Đòn đánh và kỹ năng trúng tướng địch sẽ hồi máu cho bạn và đồng minh thấp Máu nhất gần đó. Đồng minh: 1.5% Máu tối đa của bạn + 5% SMPT. Bản thân: 1% Máu tối đa của bạn + 5% SMPT. Hồi chiêu 20s; hiệu quả 130% trên tướng cận chiến.",
+  "aramNoteVi": "Tăng tiến theo Máu tối đa khiến nó tự nhiên phù hợp với tướng đỡ đòn cầm thẻ sức mạnh hồi máu, đồng thời được tính là hồi máu cho Tiếp Sức và Blooming Life. Cần có đồng minh ở gần và đánh trúng tướng địch."
+ },
+ "572323001": {
+  "nameVi": "Dũng Khí Khổng Lồ",
+  "descVi": "Bất động một tướng địch tạo lá chắn trong 3s hấp thụ 25-45 (theo cấp) + 1% Máu tối đa của bạn. Hồi chiêu 18s.",
+  "aramNoteVi": "Choáng, trói và hất tung có mặt rất nhiều nên lá chắn hầu như luôn sẵn sàng cho tướng đỡ đòn và mở giao tranh. Các thẻ tăng Máu tối đa (Goliath, Bigger and Bigger) giúp lá chắn dày hơn đáng kể."
+ },
+ "572326001": {
+  "nameVi": "Bất Khuất",
+  "descVi": "Nhận 3% Giáp và Kháng Phép, cộng thêm 2% cho mỗi tướng địch ở gần (tối đa 3). Khi có 3 tướng địch ở gần, bạn cũng nhận 20% Kháng Làm Chậm.",
+  "aramNoteVi": "ARAM luôn có ít nhất 3 kẻ địch xung quanh trong mỗi pha hỗn chiến, nên mức cộng tối đa gần như duy trì vĩnh viễn. Lựa chọn rất mạnh cho tướng đỡ đòn, với Kháng Làm Chậm giúp đối phó đội hình thả diều."
+ },
+ "572415001": {
+  "nameVi": "Tàn Phá Hủy Diệt",
+  "descVi": "Đòn đánh thứ 3 lên trụ gây thêm sát thương vật lý: 85 + 28% Máu tối đa (cận chiến) hoặc 50 + 20% Máu tối đa (đánh xa). Hồi chiêu 30s.",
+  "aramNoteVi": "Chỉ có tác dụng khi đẩy trụ. Giao tranh trên cầu Vực Gió Hú thường kết thúc trước khi trụ kịp quan trọng, nên đây là lựa chọn kén tướng cho đội hình đẩy đường có Máu tối đa cao."
+ },
+ "572318001": {
+  "nameVi": "Ngọn Gió Thứ Hai",
+  "descVi": "Hồi phục 5 Máu mỗi 5s. Sau khi nhận sát thương từ tướng địch, hồi phục thêm 3 + 1.5% Máu đã mất trong 5s tiếp theo. Gấp đôi hiệu quả cho tướng cận chiến.",
+  "aramNoteVi": "Cấu rỉa xuất hiện khắp nơi trên Vực Gió Hú và Ngọn Gió Thứ Hai khắc chế nó bằng khả năng hồi phục miễn phí. Ngoài ra còn được tính là hồi máu cho các hiệu ứng kiểu Blooming Life."
+ },
+ "572320001": {
+  "nameVi": "Quả Cầu Hư Không",
+  "descVi": "Khi sát thương từ tướng địch có nguy cơ đưa bạn xuống dưới 35% Máu, nhận lá chắn hấp thụ 60-180 (theo cấp) sát thương trong 4s. Hồi chiêu 60s.",
+  "aramNoteVi": "Lá chắn thoát hiểm ổn trước sát thương dồn của pháp sư. Hồi chiêu 60s giới hạn nó ở khoảng một lần dùng mỗi giao tranh, nhưng Tiếp Sức vẫn khuếch đại lượng lá chắn này."
+ },
+ "572312001": {
+  "nameVi": "Giáp Cốt",
+  "descVi": "Sau khi nhận sát thương từ tướng địch, đòn đó và 3 kỹ năng hoặc đòn đánh tiếp theo của tướng trong 1.5s gây ít hơn 30-60 (theo cấp) sát thương lên bạn. Hồi chiêu 40s.",
+  "aramNoteVi": "Tuyệt vời để chống lại combo dồn sát thương và kỹ năng nhiều đòn. Làm giảm mạnh pha mở giao tranh của sát thủ và pháp sư cấu rỉa, đồng thời cộng dồn tốt với các thẻ giảm sát thương phẳng khác."
+ },
+ "572324001": {
+  "nameVi": "Lan Tràn",
+  "descVi": "Cứ mỗi 3 lính địch hoặc 3 quái bị hạ gục gần bạn, nhận vĩnh viễn 3 Máu tối đa (không giới hạn), cộng thêm 3% Máu tối đa khi đạt 30 cộng dồn.",
+  "aramNoteVi": "Các đợt lính vẫn tiến lên ngay cả trong giao tranh nên cộng dồn tăng đều đặn. Ngọc đỡ đòn rất tốt cho trận đấu dài, hỗ trợ các nguồn tăng tiến theo Máu tối đa như Quyền Năng Bất Diệt và Dũng Khí Khổng Lồ."
+ },
+ "572322001": {
+  "nameVi": "Tiếp Sức",
+  "descVi": "Khả năng hồi máu và tạo lá chắn của bạn được khuếch đại thêm 5% (thêm 10% nữa nếu mục tiêu dưới 40% Máu), tối đa lên đến 15%.",
+  "aramNoteVi": "Khuếch đại mọi thẻ hồi máu và tạo lá chắn, đồng thời Blooming Life chuyển hóa lượng tăng thêm đó thành 50% sát thương cộng thêm. Lựa chọn nhánh Kiên Định tốt nhất cho mọi lối lên đồ hồi máu/lá chắn; cũng cường hóa Suối Nguồn Sinh Mệnh, lá chắn Aery và Đắc Thắng."
+ },
+ "572316001": {
+  "nameVi": "Kiên Cường",
+  "descVi": "Nhận 10% Kháng Hiệu Ứng. Khi bị bất động, nhận 10-15 (theo cấp) Giáp và Kháng Phép trong 1.5s, làm mới lại khi tiếp tục dính khống chế.",
+  "aramNoteVi": "Hữu ích cho chủ lực lo ngại bị nối khống chế liên tục, nhưng thông số khá nhỏ. Hãy lấy khi đội bạn thiếu thanh tẩy; nếu không, các lựa chọn ô 3 mạnh hơn thường vượt trội."
+ },
+ "572311001": {
+  "nameVi": "Vỏ Bọc Thích Ứng",
+  "descVi": "Nhận 50 Máu. Khi dưới 50% Máu, nhận 16 Giáp hoặc 16 Kháng Phép tùy theo loại sát thương bạn chịu nhiều hơn trong 60s gần nhất.",
+  "aramNoteVi": "Lợi ích nhỏ và cố định. Điều kiện kích hoạt ở mức Máu thấp khiến nó là lựa chọn phòng thủ kén tướng cho tuyến đầu; các ngọc Kiên Định mạnh hơn thường tốt hơn."
+ },
+ "572315001": {
+  "nameVi": "Kiểm Soát Điều Kiện",
+  "descVi": "Sau phút thứ 3, nhận thêm 5 Giáp và Kháng Phép, sau đó tăng thêm 2 mỗi 2 phút.",
+  "aramNoteVi": "Tăng tiến theo thời gian trận đấu vốn hợp với các ván ARAM kéo dài, nhưng giá trị khởi đầu rất nhỏ. Chỉ là lựa chọn an toàn để lấp ô cho tướng đỡ đòn, không phải ngọc đột phá."
+ },
+ "572319001": {
+  "nameVi": "Lá Chắn Tối Thượng",
+  "descVi": "Tung chiêu cuối tạo một lá chắn trong 3s bằng 75 + 15 mỗi cấp. Hồi chiêu 45s.",
+  "aramNoteVi": "Một lớp lá chắn vừa phải mỗi khi dùng chiêu cuối, ổn cho các tướng có thời gian hồi chiêu cuối ngắn (kết hợp thẻ Điểm Hồi Chiêu Cuối)."
+ },
+ "572424001": {
+  "nameVi": "Bậc Thầy Nguyên Tố",
+  "descVi": "Chiêu cuối của bạn gây thêm 10% sát thương, hồi máu và tạo lá chắn nhiều hơn 10% (sát thương diện rộng chỉ tăng +5%). Tham gia hạ gục tướng giảm 7% thời gian hồi chiêu còn lại của chiêu cuối.",
+  "aramNoteVi": "Khuếch đại sát thương, hồi máu và lá chắn của chiêu cuối, đồng thời hoàn hồi chiêu khi tham gia hạ gục — điều diễn ra liên tục ở ARAM. Lựa chọn nhánh Cảm Hứng tốt nhất cho mọi tướng định đoạt giao tranh bằng chiêu cuối."
+ },
+ "572412001": {
+  "nameVi": "Dải Băng Năng Lượng",
+  "descVi": "Đánh trúng tướng địch bằng kỹ năng hoặc đòn đánh cường hóa sẽ tăng vĩnh viễn 30 Năng Lượng tối đa (trong trận này), tối đa 300.",
+  "aramNoteVi": "Giải quyết triệt để vấn đề năng lượng cho tướng xả chiêu liên tục mà không tốn thẻ bài hay ô trang bị. Pháp sư cấu rỉa và tung chiêu nhanh sẽ chạm mốc 300 chỉ sau vài pha giao tranh."
+ },
+ "572416001": {
+  "nameVi": "Nhà Thực Vật Học",
+  "descVi": "Phá hủy một loài cây cho 10 vàng và cường hóa hiệu ứng của nó. Quả Hồi Phục hồi thêm 20% máu, tầm nhìn Hoa Soi Sáng kéo dài thêm 20%, và Hạt Thông Nổ tăng 40% Tốc Độ Di Chuyển trong 2.5s.",
+  "aramNoteVi": "Bị giới hạn bởi bản đồ: Vực Gió Hú chỉ có Quả Hồi Phục nên chỉ phần tăng hồi máu và 10 vàng là có tác dụng. Giá trị thấp; chỉ lấy nếu bạn phụ thuộc nhiều vào Quả Hồi Phục."
+ },
+ "572421001": {
+  "nameVi": "Tốc Biến Ma Thuật",
+  "descVi": "Khi Tốc Biến đang hồi chiêu, nó được thay thế bằng Tốc Biến Hextech: lướt đi một khoảng dựa theo thời gian gồng (tối đa 2s). Hồi chiêu 18s; bước vào giao tranh với tướng sẽ đưa nó về hồi chiêu 6s.",
+  "aramNoteVi": "Có thêm khả năng đổi vị trí trên một đường hẹp cũng hay, nhưng lại yêu cầu Tốc Biến phải đang hồi và chờ lâu khi giao tranh. Chỉ đáng dùng cho những tướng vốn hay Tốc Biến mở giao tranh chủ động."
+ },
+ "572418001": {
+  "nameVi": "Thăng Tiến Sức Mạnh",
+  "descVi": "Cấp 1: nhận 5 Điểm Hồi Kỹ Năng. Cấp 5: nhận thêm 5. Cấp 9: đánh trúng bằng kỹ năng cơ bản giảm 8% hồi chiêu của kỹ năng đó (hồi chiêu 8s).",
+  "aramNoteVi": "ARAM bắt đầu ở cấp cao hơn và giao tranh không ngừng nghỉ nên +10 Điểm Hồi Kỹ Năng cùng hiệu ứng giảm hồi chiêu hoạt động gần như ngay lập tức. Lựa chọn đáng tin cậy cho tướng dùng kỹ năng."
+ },
+ "572425001": {
+  "nameVi": "Mau Lẹ",
+  "descVi": "Nhận 2% Tốc Độ Di Chuyển, và mọi nguồn cộng Tốc Độ Di Chuyển trên bạn được khuếch đại thêm 7%.",
+  "aramNoteVi": "Tốc Độ Di Chuyển còn nuôi dưỡng các thẻ tăng tiến theo tốc độ: càng nhanh càng thêm nhiều sát thương, hồi máu và lá chắn trên Speed Empower cùng các thẻ tương tự. Rẻ, đa dụng và luôn kích hoạt."
+ },
+ "572427001": {
+  "nameVi": "Tập Trung Tuyệt Đối",
+  "descVi": "Khi trên 65% Máu, nhận 2-20 SMCK hoặc 4-40 SMPT (thích ứng, theo cấp).",
+  "aramNoteVi": "Tướng cấu rỉa, xạ thủ và tướng đỡ đòn có lượng Máu tối đa lớn thường duy trì trên 65% Máu trong hầu hết giao tranh. Sát thương thích ứng miễn phí không hồi chiêu; kết hợp rất tốt với các thẻ hồi máu và tạo lá chắn giúp giữ Máu cao."
+ },
+ "572213001": {
+  "nameVi": "Thiêu Rụi",
+  "descVi": "Gây sát thương lên tướng địch bằng kỹ năng sẽ thiêu đốt họ, gây thêm 21-49 (theo cấp) sát thương phép sau 1s. Hồi chiêu 8s.",
+  "aramNoteVi": "Cấu rỉa hồi chiêu ngắn cho pháp sư tầm xa; mốc 8s rất hợp với nhịp trao đổi chiêu thức liên tục của ARAM. Các thẻ giúp kỹ năng trúng thường xuyên hơn sẽ tận dụng tối đa ngọc này."
+ },
+ "572215001": {
+  "nameVi": "Cuồng Phong Tích Tụ",
+  "descVi": "Từ phút thứ 6, nhận thích ứng 2 SMCK hoặc 4 SMPT, tăng thêm mỗi 3 phút (tổng cộng 5/9/14... SMCK hoặc 10/18/28... SMPT).",
+  "aramNoteVi": "Các trận ARAM đủ dài để chạm tới giai đoạn hai và ba, lại không có hồi chiêu hay điều kiện kích hoạt cần canh. Mốc tăng tiến sức mạnh đáng tin cậy cho mọi nguồn sát thương."
+ },
+ "572417001": {
+  "nameVi": "Áo Choàng Mây",
+  "descVi": "Sau khi dùng Phép Bổ Trợ (Tốc Biến, Thiêu Đốt, v.v.), nhận 10-40% Tốc Độ Di Chuyển trong 3s. Mức tăng phụ thuộc vào thời gian hồi chiêu của phép đó.",
+  "aramNoteVi": "Các thẻ giảm hồi Phép Bổ Trợ (Spell Expert, All in Good Fun, Haste Fusion) cho phép dùng phép thường xuyên hơn nhiều, khiến tăng tốc di chuyển kích hoạt liên tục. Nó cũng bổ trợ tốt cho các thẻ tăng tiến theo tốc độ."
+ },
+ "572520001": {
+  "nameVi": "Hũ Hạt Ixtal",
+  "descVi": "Phá hủy một loài cây sẽ rơi ra hạt giống thay thế Phụ Kiện của bạn trong 60s. Trồng nó tại vị trí chỉ định và nó sẽ trưởng thành thành cây sau một lúc. Hạt mở khóa từ phút thứ 2; hồi chiêu 30s mỗi cây.",
+  "aramNoteVi": "Bị giới hạn bởi bản đồ và dễ gây hiểu nhầm: Vực Gió Hú chỉ có Quả Hồi Phục, không có Hoa Soi Sáng hay Hạt Thông Nổ để trồng lấy tầm nhìn hoặc cơ động, và cũng không có ô Phụ Kiện để dùng. Nên bỏ qua."
+ }
+}

@@ -1,0 +1,102 @@
+{
+  "diamond_spear": {
+    "nameVi": "Giáo Đầu Kim Cương",
+    "statsVi": "+75 Sức mạnh thích ứng · +40% Tốc độ đánh · +75 Tầm đánh",
+    "effectVi": "Mục tiêu càng ở xa, đòn đánh thường và kỹ năng của bạn càng được khuếch đại. Yếu đi nếu bạn liên tục giao tranh ở tầm cận chiến.\n\nHướng dẫn mua: Ưu tiên tướng cấu rỉa tầm xa có thể giữ khoảng cách. Tướng cận chiến nên ưu tiên lựa chọn khác."
+  },
+  "hextech_summoner": {
+    "nameVi": "Triệu Hồi Sư Hextech",
+    "statsVi": "+80 SMPT · +40% Tốc độ đánh · +300 Máu",
+    "effectVi": "Đòn đánh hoặc kỹ năng trúng địch triệu hồi một trụ súng tấn công mục tiêu. Trụ súng không được tính là bạn đang tấn công, nên đừng cho rằng nó kích hoạt độc vô hạn.\n\nHướng dẫn mua: Dùng kỹ năng hoặc đòn đánh trúng địch để triệu hồi trụ súng. Hoàn thành trang bị cốt lõi thường trước."
+  },
+  "pyromancer_cloak": {
+    "nameVi": "Áo Choàng Hỏa Thuật Sư",
+    "statsVi": "+85 Sức mạnh thích ứng · +400 Máu · +15 Điểm hồi kỹ năng",
+    "effectVi": "Đòn đánh hoặc kỹ năng gây thiêu đốt kẻ địch tạo một vòng lửa 5 giây dưới chân bạn, hồi máu và tăng tốc di chuyển khi bạn đứng trong đó; mỗi nguồn thiêu đốt bổ sung (Mặt Nạ Đọa Đầy Liandry, Đuốc Hắc Hỏa, Khiên Thái Dương) làm vòng lửa rộng và mạnh hơn.\n\nHướng dẫn mua: Cân nhắc khi có nguồn thiêu đốt ổn định và duy trì tiếp xúc với địch."
+  },
+  "kinkou_jitte": {
+    "nameVi": "Đoản Đao Kinkou",
+    "statsVi": "+85 Sức mạnh thích ứng · +400 Máu · +30 Điểm hồi kỹ năng",
+    "effectVi": "Vạch điểm yếu trên tướng địch ở gần; phá một điểm gây sát thương chuẩn bằng % Máu tối đa và tăng tốc di chuyển bùng nổ trong 1.5 giây. Phù hợp với gần như mọi lớp tướng, đặc biệt tốt trước tank nhiều Máu.\n\nHướng dẫn mua: Sát thương chuẩn % Máu tăng theo Xuyên giáp và Xuyên kháng phép cố định — công cụ tan chảy tank về cuối trận; đừng mua đầu tiên."
+  },
+  "hexbolt_companion": {
+    "nameVi": "Bạn Đồng Hành Hexbolt",
+    "statsVi": "+70 SMCK · +50% Tốc độ đánh · +6% Tốc độ di chuyển",
+    "effectVi": "Mỗi 10 giây bắn ra một tia áp dụng hiệu ứng đòn đánh; đòn đánh tích điện có thể kích hoạt nó sớm.\n\nHướng dẫn mua: Tốt nhất cho chủ lực đánh thường nhiều và kích hoạt tích điện thường xuyên. Phản Ứng Dây Chuyền không bắt buộc phải có."
+  },
+  "sword_of_divine": {
+    "nameVi": "Thánh Kiếm",
+    "statsVi": "+110 Sức mạnh thích ứng · +50% Tỉ lệ chí mạng",
+    "effectVi": "Một trang bị cho 50% tỉ lệ chí mạng và 110 sức mạnh thích ứng; mỗi đòn chí mạng cộng thêm một lượng sát thương chí mạng ngẫu nhiên, hưởng lợi từ tỉ lệ chí mạng của bạn. Xạ thủ chí mạng, Jhin, Tryndamere hay Yasuo có thể xóa sổ mục tiêu trong hai phát.\n\nHướng dẫn mua: +110 Sức mạnh thích ứng + 50% Tỉ lệ chí mạng + hệ số chí mạng cộng thêm; lựa chọn hàng đầu cho chủ lực chí mạng sốc sát thương."
+  },
+  "hamstringer": {
+    "nameVi": "Dao Cắt Gân",
+    "statsVi": "+45 SMCK · +40% Tốc độ đánh · +25% Tỉ lệ chí mạng",
+    "effectVi": "Đòn chí mạng gây một vết chảy máu vật lý trong 2 giây, cộng dồn không giới hạn (25% lượng đòn đánh cộng thêm sát thương vật lý) và làm chậm tối đa 35%. Chủ lực chí mạng đánh nhanh nhận sát thương duy trì.\n\nHướng dẫn mua: Ưu tiên chí mạng duy trì. Kiểm tra tỉ lệ chí mạng hiện tại trước khi dựa vào chảy máu và làm chậm."
+  },
+  "fulmination": {
+    "nameVi": "Lôi Kích",
+    "statsVi": "+55 SMCK · +45% Tốc độ đánh · +15% Tốc độ di chuyển",
+    "effectVi": "Đổi mục tiêu sẽ nạp đầy đòn đánh tích điện tiếp theo, gây thêm sát thương phép dựa trên Máu hiện tại của mục tiêu. Rất tốt với hiệu ứng xoáy, pháo và lối di chuyển linh hoạt.\n\nHướng dẫn mua: Ưu tiên đổi mục tiêu liên tục hơn là đánh liên tục cùng một kẻ địch."
+  },
+  "typhoon_force": {
+    "nameVi": "Cuồng Phong Chi Lực",
+    "statsVi": "+65 SMCK · +30% Tốc độ đánh · +25% Tỉ lệ chí mạng · +6% Tốc độ di chuyển",
+    "effectVi": "Chỉ số xạ thủ cao cùng một kỹ năng chủ động lướt/bắn loạt thực thi kẻ địch ít Máu bằng sát thương cộng thêm. Lựa chọn tốt cho chủ lực tầm xa không có kỹ năng lướt, cần cả an toàn lẫn khả năng kết liễu.\n\nHướng dẫn mua: Kỹ năng chủ động lướt + kết liễu kẻ địch ít Máu, dành cho xạ thủ chí mạng bất động cần được bảo kê."
+  },
+  "mirage_blade": {
+    "nameVi": "Ảo Ảnh Kiếm",
+    "statsVi": "+65 Sức mạnh thích ứng · +60% Tốc độ đánh · +6% Tốc độ di chuyển",
+    "effectVi": "Mỗi hiệu ứng đòn đánh rút ngắn hồi chiêu kỹ năng lướt/dịch chuyển 15% (5% với chiêu cuối). Lucian, Ezreal, Kai'Sa, Master Yi, Riven và Jax gần như có cơ động vô hạn.\n\nHướng dẫn mua: Đòn đánh hoàn lại 15% hồi chiêu kỹ năng lướt/dịch chuyển. Chỉ dành cho tướng xen đòn đánh giữa các lần lướt — tuyệt đối không dùng cho tướng không có lướt!"
+  },
+  "moonflair_spellblade": {
+    "nameVi": "Kiếm Phép Nguyệt Hoa",
+    "statsVi": "+85 SMPT · +400 Máu · +30% Kháng hiệu ứng",
+    "effectVi": "Dùng kỹ năng đặt lại đòn đánh kế tiếp và cho +90% tốc độ đánh trong 3 đòn kế tiếp; mỗi đòn rút ngắn hồi chiêu kỹ năng không phải lướt đi 0.3 giây. Trang bị lõi cho pháp sư cận chiến như Diana, Gwen, Sylas, Ekko và Kassadin.\n\nHướng dẫn mua: Dùng kỹ năng cho +90% tốc độ đánh trong 3 đòn đánh thường và đòn đánh giảm hồi chiêu kỹ năng không phải lướt; lựa chọn hàng đầu cho pháp sư xen kỹ năng với đòn đánh."
+  },
+  "runecarver": {
+    "nameVi": "Thợ Khắc Rune",
+    "statsVi": "+80 SMPT · +20 Điểm hồi kỹ năng · +4% Tốc độ di chuyển",
+    "effectVi": "Di chuyển, đánh thường và dùng kỹ năng nhanh chóng tích 30 điểm nạp và cộng dồn lớp rune, khi đầy nạp sẽ bắn nhiều đạn truy đuổi. Hợp với tướng cơ động nhịp nhanh; pháp sư đứng yên chậm chạp nên ưu tiên Giáo Đầu Kim Cương hoặc Áo Choàng Hỏa Thuật Sư.\n\nHướng dẫn mua: Bẫy đối với pháp sư chậm và xạ thủ! Chỉ dành cho pháp sư cực cơ động liên tục tích điện bằng kỹ năng và tốc độ di chuyển."
+  },
+  "cruelty": {
+    "nameVi": "Tàn Nhẫn",
+    "statsVi": "+80 SMPT · +30 Giáp · +30 Kháng phép",
+    "effectVi": "Mỗi lần làm cho kẻ địch bị trói chân hoặc bất động, một sao chổi diện rộng sát thương cao giáng xuống chúng. Nautilus, Leona, Maokai, Amumu, Galio và Morgana phát nổ mỗi khi khống chế của họ trúng đích.\n\nHướng dẫn mua: Thả sao chổi diện rộng cực đại mỗi lần gây bất động; lựa chọn hàng đầu cho tank mở giao tranh nhiều khống chế và pháp sư khống chế."
+  },
+  "reverberation": {
+    "nameVi": "Dư Chấn",
+    "statsVi": "+35 Giáp · +35 Kháng phép · +40% Tốc độ đánh",
+    "effectVi": "Mỗi 10% tốc độ đánh cộng thêm chuyển hóa thành +50 Máu tối đa, và việc làm bất động hoặc khiến tướng địch không thể dịch chuyển sẽ kích hoạt ba hiệu ứng đòn đánh ngay lập tức. Kết hợp với Trái Tim Khổng Thần Nguyên Bản, Gươm của Vua Vô Danh, Nanh Nashor hoặc Vũ Khí Huyền Ảo để bùng nổ sát thương lên mục tiêu.\n\nHướng dẫn mua: Tốc độ đánh → Máu tối đa + bất động kích hoạt hiệu ứng đòn đánh 3 lần! Lựa chọn hàng đầu cho tướng khống chế kết hợp hiệu ứng đòn đánh/Trái Tim Khổng Thần."
+  },
+  "force_of_entropy": {
+    "nameVi": "Lực Hỗn Mang",
+    "statsVi": "+900 Máu · +30 Điểm hồi kỹ năng · +25% Tỉ lệ chí mạng",
+    "effectVi": "Hiệu ứng bất động và choáng của bạn có thể chí mạng và kéo dài hơn (+0.25 giây và +33% thời gian). Khóa chặt tuyến trước nhờ Máu cao và nhiều điểm hồi kỹ năng.\n\nHướng dẫn mua: Cân nhắc cho tuyến đầu có nhiều kỹ năng khống chế cứng. Không đảm bảo kéo dài thời gian khống chế trong mọi trường hợp."
+  },
+  "sanguine_gift": {
+    "nameVi": "Món Quà Huyết Sắc",
+    "statsVi": "+80 SMPT · +20 Điểm hồi kỹ năng · +15% Sức mạnh hồi máu và lá chắn",
+    "effectVi": "Bảo Trợ: lưu giữ 15% sát thương sau giảm trừ gây lên kẻ địch; khi lượng lưu trữ vượt quá 333, nó được tiêu hao để hồi máu cho bạn và tướng đồng minh gần nhất bằng lượng đó.\n\nHướng dẫn mua: +80 SMPT và +15% Sức mạnh hồi máu và lá chắn; sát thương bạn gây ra hồi máu cho bạn và đồng minh gần nhất. Rất tốt cho hỗ trợ phép và pháp sư duy trì."
+  },
+  "molten_stone": {
+    "nameVi": "Khiên Đá Nóng Chảy",
+    "statsVi": "+300 Máu · +100 Giáp · +20% Tổng Giáp",
+    "effectVi": "Tổng Giáp tăng 20% và bạn nhận tối đa 50% cơ hội chặn đòn đánh thường dựa trên Giáp. Malphite, Rammus và Ornn có thể phớt lờ các xạ thủ đánh thường.\n\nHướng dẫn mua: Chọn khi đối đầu với đòn đánh thường vật lý, không phải sốc sát thương phép."
+  },
+  "cloak_starry_night": {
+    "nameVi": "Áo Choàng Đêm Sao",
+    "statsVi": "+300 Máu · +100 Kháng phép · +20% Tổng Kháng phép",
+    "effectVi": "Tổng Kháng phép tăng 20% và bạn nhận tối đa 50% giảm sát thương từ các nguồn không phải đòn đánh thường (kỹ năng và thiêu đốt) dựa trên Kháng phép. Phớt lờ sát thương cấu rỉa từ đội hình nhiều pháp sư.\n\nHướng dẫn mua: Cân nhắc khi đối đầu nhiều pháp sư hoặc sát thương phép duy trì."
+  },
+  "darksteel_talons": {
+    "nameVi": "Móng Vuốt Hắc Thiết",
+    "statsVi": "+50% Tốc độ đánh · +55 Giáp · +5% Tốc độ di chuyển",
+    "effectVi": "Đòn đánh gây thêm sát thương chuẩn tăng theo Giáp. Đấu sĩ và tank thiên Giáp (Rammus, Malphite, Ornn, Jax, Irelia) có thể trao đổi sát thương chuẩn mà vẫn chống chịu tốt.\n\nHướng dẫn mua: +50% Tốc độ đánh + 55 Giáp + sát thương chuẩn khi đánh thường tăng theo Giáp, dành cho đấu sĩ đánh thường thiên Giáp."
+  },
+  "eleisa_miracle": {
+    "nameVi": "Kỳ Tích Của Eleisa",
+    "statsVi": "+50 Giáp · +50 Kháng phép · +25 Điểm hồi kỹ năng",
+    "effectVi": "Cứ mỗi 100 Máu đã mất trao +2.5% sức mạnh hồi máu và lá chắn (tối đa +60%). Hỗ trợ và đấu sĩ hồi phục (Aatrox, Dr. Mundo, Vladimir, Soraka, Milio) mạnh hơn khi còn ít Máu.\n\nHướng dẫn mua: Tối đa +60% sức mạnh hồi máu và lá chắn khi Máu giảm, kèm 50 Giáp/Kháng phép; lựa chọn hàng đầu cho hỗ trợ và tank hút máu."
+  }
+}

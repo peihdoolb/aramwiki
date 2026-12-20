@@ -1,0 +1,277 @@
+{
+ "572111001": {
+  "en": "Grasp of the Undying",
+  "descEn": "Every 3s in combat, your next attack on an enemy champion deals bonus magic damage equal to 3% of your max Health, heals you for 1.3% max Health and permanently grants +8 max Health. Ranged champions get 60% less.",
+  "aramNoteEn": "Howling Abyss fights never stop, so the 3s timer is always ready and the permanent HP stacks fast. Best on melee tanks and Heartsteel-style builds; every extra max-HP source (Goliath, Bigger and Bigger, Origin: Grasp) makes it hit harder."
+ },
+ "572112001": {
+  "en": "Conqueror",
+  "descEn": "Each separate attack or ability that hits an enemy champion grants a stack of Adaptive Force (3-5 AD or 5-8 AP) for 6s, up to 6 stacks. At max stacks gain bonus omnivamp: 9% melee / 5% ranged.",
+  "aramNoteEn": "Long 5v5 skirmishes keep stacks up the whole fight. Rapid-cast and on-hit champions max it in about a second; the omnivamp scales with the heal and shield power from your cards."
+ },
+ "572113001": {
+  "en": "Electrocute",
+  "descEn": "Hit the same enemy champion with 3 separate attacks or abilities within 3s to deal 60-210 (by level) + 10% bonus AD + 5% AP adaptive damage. Cooldown 20-13s. Buffed in 7.3b.",
+  "aramNoteEn": "Three hits in three seconds is trivial in ARAM, and the 7.3b buff made it a strong burst opener. Cards that add extra hits (Ethereal Weapon, Double Shot, Twice Thrice, Magic Missile) help it fire every cooldown."
+ },
+ "572114001": {
+  "en": "Summon Aery",
+  "descEn": "Attacks and abilities send Aery to damage an enemy champion (15-70 + 10% bonus AD + 5% AP adaptive) or shield an ally (20-100 + 10% bonus AD + 5% AP). She cannot be sent again until she returns to you.",
+  "aramNoteEn": "Reliable poke and free shields for enchanters and mages. Heal or shield cards trigger the ally-shield half, and its adaptive scaling follows whatever AP or AD your cards add."
+ },
+ "572115001": {
+  "en": "Phase Rush",
+  "descEn": "Hit an enemy champion with 3 attacks or abilities within 4s to gain 40-60% (melee) or 20-35% (ranged) Movement Speed for 3s, 10 basic ability haste, and 20% off current basic ability cooldowns. 60% slow resist. Cooldown 21-7s.",
+  "aramNoteEn": "Good for skirmishers and mages who need to reposition after a burst; the free cooldown reduction pairs with ability-haste cards. Less impactful on stationary ranged carries."
+ },
+ "572116001": {
+  "en": "Fleet Footwork",
+  "descEn": "Moving, attacking and casting build Energy. At 100 your next attack gains 40% Attack Speed, heals 15-110 + 15% bonus AD + 10% AP and grants 20% Movement Speed for 1s; vs champions it also restores 8% missing mana or energy. Heal is 35% (melee) / 15% (ranged) on minions and monsters.",
+  "aramNoteEn": "Moving counts as charge, so kiting and poke champions fill it between trades. The heal gets Revitalize, heal power and omnivamp-style cards on top."
+ },
+ "572120001": {
+  "en": "Lethal Tempo",
+  "descEn": "Hitting an enemy champion with attacks stacks Attack Speed up to 6 times: +6% each (4.8% ranged) for 6s. At max stacks, non-turret attacks fire a bullet dealing 9-30 adaptive damage (6-20 ranged) that grows 0.5% (0.33% ranged) per 1% bonus Attack Speed.",
+  "aramNoteEn": "The default carry keystone for on-hit and crit builds. Attack-speed cards, Origin: Lethal Tempo and Legend: Alacrity all feed it, and constant 5v5 trading keeps it at six stacks."
+ },
+ "572122001": {
+  "en": "First Strike",
+  "descEn": "If you start combat with an enemy champion or damage them within 0.25s of the fight starting, gain 10 gold and First Strike for 3s: +7% bonus true damage to them, then bonus gold from the extra damage dealt (60% melee / 45% ranged). Cooldown 20-13s.",
+  "aramNoteEn": "Poke and engage champions open nearly every fight, so the 7% true damage and free gold trigger on a short cooldown. Long-range spell cards (Skilled Sniper, Magic Missile) are ideal openers."
+ },
+ "572123001": {
+  "en": "Empowerment",
+  "descEn": "Hit the same enemy champion with 3 consecutive attacks to deal 40-165 (by level) bonus adaptive damage and amplify all your damage to champions by 8% until you leave champion combat. Cooldown 4s.",
+  "aramNoteEn": "Only basic attacks count, so it shines on auto-attackers and cards that add extra strikes (Ethereal Weapon, Triple Helix, Twice Thrice). The 8% amp lasts the whole fight."
+ },
+ "572124001": {
+  "en": "Arcane Comet",
+  "descEn": "Damaging an enemy champion with an ability hurls a comet at their location. Each comet that hits a champion amplifies the next. Damage: 15-100 + 2 per prior hit + 10% bonus AD + 5% AP adaptive. Cooldown 16-8s.",
+  "aramNoteEn": "Free poke on a short cooldown for every mage and spell-heavy champion, and it stacks permanently. Perfect for projectile, DoT and burst-combo cards that land many ability hits."
+ },
+ "572126001": {
+  "en": "Dark Harvest",
+  "descEn": "Damaging a champion below 50% Health deals adaptive damage and harvests their soul, permanently raising Dark Harvest damage by 11. Damage: 35 + 11 per soul + 10% bonus AD + 5% AP. Cooldown 20s, reset to 1s on takedown.",
+  "aramNoteEn": "The strongest AAA ARAM keystone: nonstop 5v5 takedowns reset it to 1s and every soul permanently boosts it. Low-health targets are everywhere, so it snowballs hard in a long game."
+ },
+ "572127001": {
+  "en": "Ice Overlord",
+  "descEn": "Immobilizing an enemy champion creates three ice rays and a 3s frozen zone that slows enemies (15% + 1% of your bonus Health), lingering 1.5s after they leave. You also gain an ice shell (35 + 75% bonus resists for 2.5s) that then explodes for 15-100 + 5% bonus Health magic damage. Cooldown 20s.",
+  "aramNoteEn": "Great on tanks and engage supports with reliable CC. Immobilize and stun cards (Dizzy Strikes, CC Master, Flame Thrust) trigger it again and again."
+ },
+ "572129001": {
+  "en": "Guardian",
+  "descEn": "Guard allies within 350 units, and allies you target with abilities, for 2.5s. If you or the guarded ally take enough damage (70-240), both of you gain a shield of 40-165 + 6% bonus Health + 15% AP for 1.5s. Cooldown 55-25s.",
+  "aramNoteEn": "Enchanters and tanks who stand near allies get a free team shield every fight. It scales with bonus HP and AP, and shield power cards amplify it."
+ },
+ "572217001": {
+  "en": "Sudden Impact",
+  "descEn": "After leaving stealth or using a dash, leap, blink or teleport, your next damage to an enemy champion within 4s deals 10-65 bonus true damage (+5 at level 5, +5 and 10% Movement Speed for 1.5s at level 9). Cooldown 15s.",
+  "aramNoteEn": "Free true damage for assassins and dashers, but a 15s cooldown means it fires once per skirmish. Dash and stealth cards make the trigger effortless; it is weak on stationary champions."
+ },
+ "572514001": {
+  "en": "Empowered Attack",
+  "descEn": "Every 8s your next attack is empowered, dealing 20-60 (by level) bonus adaptive damage to enemy champions. Ranged champions deal 80%.",
+  "aramNoteEn": "A solid but low-impact slot-1 pick: a small burst every 8s. It matters most for attack-based champions and for cards that turn spell hits into empowered attacks."
+ },
+ "572515001": {
+  "en": "Cheap Shot",
+  "descEn": "Deal 10-45 bonus true damage to enemies whose movement is impaired (slowed, rooted, stunned and so on). Cooldown 5s.",
+  "aramNoteEn": "Slows and stuns are everywhere in AAA ARAM, so a 5s cooldown is easy to keep rolling. It is the best slot-1 Domination option for any champion with a slow or CC."
+ },
+ "572523001": {
+  "en": "Chain Assault",
+  "descEn": "Hitting an enemy champion with an active ability marks them. Your next 2 attacks or ability casts against them deal 12-38 + 3% bonus AD + 1.5% AP bonus adaptive damage. Cooldown 15s.",
+  "aramNoteEn": "Spell-weaving champions and rapid casters get 3 extra procs per skirmish. Anything that adds extra attacks or casts after an ability hit multiplies it."
+ },
+ "572524001": {
+  "en": "Tyrant",
+  "descEn": "Damaging an enemy champion below 50% Health deals 20-70 (by level) + 6% bonus AD + 3% AP bonus adaptive damage. Cooldown 10s.",
+  "aramNoteEn": "Poke-heavy lanes leave someone under 50% every fight, so Tyrant keeps cashing in. Great finisher for assassins and burst mages."
+ },
+ "572527001": {
+  "en": "Hubris",
+  "descEn": "When a champion you damaged in the last 3s dies, gain (5 + 1 per champion takedown you have scored) Adaptive Force for 30s.",
+  "aramNoteEn": "Takedowns are constant in ARAM, so the bonus snowballs through the whole match. Best on champions that secure kills reliably (burst, execute, reset cards)."
+ },
+ "572516001": {
+  "en": "Eyeball Collection",
+  "descEn": "Each champion or epic monster takedown grants 1.5 AD or 3 AP (adaptive), stacking up to 8 times.",
+  "aramNoteEn": "Eight stacks come quickly in a high-kill mode and stay for the whole game. Safe, reliable damage for any carry that participates in fights."
+ },
+ "572518001": {
+  "en": "Zombie Ward",
+  "descEn": "Taking down (or assisting on) an enemy ward spawns a Zombie Ward for 120s and grants 3 AD or 6 AP, stacking up to 5 times.",
+  "aramNoteEn": "Map-limited. Howling Abyss has no stealth wards or jungle vision to clear, so the rune has almost nothing to trigger on and is effectively a dead slot."
+ },
+ "572526001": {
+  "en": "Relentless Hunter",
+  "descEn": "Gain 10 out-of-combat Movement Speed, plus 2 for each champion or epic monster takedown, up to 5 stacks.",
+  "aramNoteEn": "The bonus only works out of combat, and ARAM has long stretches of constant fighting. Only useful for the walk back from fountain or for roaming-heavy picks."
+ },
+ "572211001": {
+  "en": "Brutal",
+  "descEn": "Attacks that hit enemy champions deal bonus adaptive damage: 5 + 6% bonus AD + 3% AP.",
+  "aramNoteEn": "A flat on-hit bonus that improves with every extra attack. Best for attack-speed and on-hit builds, and any card that makes abilities apply on-hit effects."
+ },
+ "572225001": {
+  "en": "Battle Zeal",
+  "descEn": "While fighting enemy champions, gain a stack every 1s of 1.4% basic ability damage amplification (champions only), up to 3 stacks (4.2%).",
+  "aramNoteEn": "Long ARAM fights keep the three stacks up, but 4.2% is a small number. Fine for rapid-cast champions that rely on basic abilities; skip it if your damage comes from the ultimate."
+ },
+ "572414001": {
+  "en": "Triumph",
+  "descEn": "Champion takedowns restore 10% of your missing Health and 10% of max Mana or Energy, and grant +35 Movement Speed for 2s.",
+  "aramNoteEn": "Nonstop 5v5 takedowns mean a heal, mana refill and sprint every few seconds. It also counts assists, so every champion can use it, and healing gets amplified by Revitalize and heal-power cards."
+ },
+ "572212001": {
+  "en": "Cut Down",
+  "descEn": "Your attacks deal 6.5% bonus adaptive damage to enemy champions above 60% Health.",
+  "aramNoteEn": "The best counter to the Heartsteel, Goliath and tank-heavy ARAM meta, because tanks spend most of every fight above 60% Health. Always on at the start of a fight, then Coup de Grace takes over."
+ },
+ "572220001": {
+  "en": "Last Stand",
+  "descEn": "While below 60% Health, your attacks against enemy champions deal 5-11% bonus damage, maximum below 30% Health.",
+  "aramNoteEn": "Works best for bruisers who fight at low Health, but the damage is gated behind your own risk. In a mode with constant poke and healing it is less dependable than Cut Down or Coup de Grace."
+ },
+ "572224001": {
+  "en": "Coup de Grace",
+  "descEn": "Your attacks deal 8% bonus adaptive damage to enemy champions below 40% Health.",
+  "aramNoteEn": "Low-Health targets appear in every skirmish, and Coup de Grace turns those fights into kills. Pairs with execute cards, burst and Dark Harvest."
+ },
+ "572221001": {
+  "en": "Legend: Alacrity",
+  "descEn": "Gain 3% Attack Speed. Takedowns on monsters, champions and minions grant up to 18% total Attack Speed.",
+  "aramNoteEn": "Minion waves keep coming, so the 18% fills quickly. Premium for attack-speed carries and for cards that scale off attack speed."
+ },
+ "572226001": {
+  "en": "Legend: Haste",
+  "descEn": "Start with 0 Ability Haste. Takedowns on monsters, champions and minions grant 1.5 Ability Haste per stack, up to 15 total.",
+  "aramNoteEn": "A reliable +15 Ability Haste for spellcasters. Cooldown cards that already give huge haste hit diminishing returns, so use it on champions that lack other sources."
+ },
+ "572223001": {
+  "en": "Legend: Bloodline",
+  "descEn": "Gain 1% omnivamp. Takedowns on monsters, champions and minions grant up to 7% total omnivamp.",
+  "aramNoteEn": "Omnivamp from minion waves keeps you healthy between fights, and it scales with every damage source. Great on drain-tank, on-hit and heal-to-damage builds."
+ },
+ "572118001": {
+  "en": "Font of Life",
+  "descEn": "Attacks and abilities that hit an enemy champion heal you and the lowest-Health nearby ally. Ally: 1.5% of your max Health + 5% AP. You: 1% of your max Health + 5% AP. Cooldown 20s; 130% effective on melee champions.",
+  "aramNoteEn": "Max-Health scaling makes it a natural fit for tanks with heal-power cards, and it counts as healing for Revitalize and Blooming Life. Needs an ally nearby and a hit on a champion."
+ },
+ "572323001": {
+  "en": "Courage of the Colossus",
+  "descEn": "Immobilizing an enemy champion grants a shield for 3s that absorbs 25-45 (by level) + 1% of your max Health. Cooldown 18s.",
+  "aramNoteEn": "Stuns, roots and knock-ups are plentiful, so the shield is almost always ready for tanks and engagers. Max-HP cards (Goliath, Bigger and Bigger) make it noticeably stronger."
+ },
+ "572326001": {
+  "en": "Unshakeable",
+  "descEn": "Gain 3% Armor and Magic Resist, plus 2% more for each nearby enemy champion (max 3). With 3 enemies nearby you also gain 20% slow resist.",
+  "aramNoteEn": "ARAM puts 3 enemies next to you in every brawl, so the full bonus is nearly permanent. A strong tank pick, with the slow resist helping against kiting comps."
+ },
+ "572415001": {
+  "en": "Demolish",
+  "descEn": "Your third attack against a turret deals bonus physical damage: 85 + 28% max Health (melee) or 50 + 20% max Health (ranged). Cooldown 30s.",
+  "aramNoteEn": "Only matters when sieging. A fight on the Abyss bridge often ends before towers matter, so it is a niche pick for push comps with high max Health."
+ },
+ "572318001": {
+  "en": "Second Wind",
+  "descEn": "Regenerate 5 Health every 5s. After taking damage from an enemy champion, regenerate 3 + 1.5% of your missing Health over the next 5s. Doubled for melee champions.",
+  "aramNoteEn": "Poke is everywhere in Howling Abyss, and Second Wind answers it with free regeneration. It also counts as a heal for Blooming Life style effects."
+ },
+ "572320001": {
+  "en": "Nullifying Orb",
+  "descEn": "When champion damage would take you below 35% Health, gain a shield absorbing 60-180 (by level) damage for 4s. Cooldown 60s.",
+  "aramNoteEn": "A decent escape shield against mage burst. its 60s cooldown limits it to roughly one use per fight, and Revitalize still amplifies the shield."
+ },
+ "572312001": {
+  "en": "Bone Plating",
+  "descEn": "After taking damage from an enemy champion, that hit and the next 3 champion abilities or attacks within 1.5s deal 30-60 (by level) less damage to you. Cooldown 40s.",
+  "aramNoteEn": "Great against burst combos and multi-hit abilities. It blunts the opener of enemy assassins and poke mages, and the flat reduction stacks well with other flat damage-reduction cards."
+ },
+ "572324001": {
+  "en": "Overgrowth",
+  "descEn": "For every 3 enemy minions or 3 monsters that die nearby, permanently gain 3 max Health (unlimited), plus 3% max Health at 30 stacks.",
+  "aramNoteEn": "Minion waves keep arriving even during fights, so the stacks climb steadily. A good long-game tank rune, feeding max-Health scaling such as Grasp and Colossus."
+ },
+ "572322001": {
+  "en": "Revitalize",
+  "descEn": "Your healing and shielding is amplified by 5% (an extra 10% if the target is below 40% Health), for up to 15%.",
+  "aramNoteEn": "Amplifies every heal and shield card, and Blooming Life converts that bonus into 50% extra damage. The best Resolve pick for any heal/shield build; it also boosts Font of Life, Aery shields and Triumph."
+ },
+ "572316001": {
+  "en": "Perseverance",
+  "descEn": "Gain 10% Tenacity. When immobilized, gain 10-15 (by level) Armor and Magic Resist for 1.5s, refreshed by repeated CC.",
+  "aramNoteEn": "Helpful for carries who expect to be chain-CC'd, but the numbers are small. Take it when your team lacks cleanse; otherwise a bigger slot-3 option usually wins."
+ },
+ "572311001": {
+  "en": "Adaptive Carapace",
+  "descEn": "Gain 50 Health. Below 50% Health, gain 16 Armor or 16 Magic Resist based on the damage type you took more of in the last 60s.",
+  "aramNoteEn": "Small, flat benefit. The low-Health trigger makes it a niche defensive pick for frontliners; stronger Resolve options usually beat it."
+ },
+ "572315001": {
+  "en": "Conditioning",
+  "descEn": "After 3 minutes, gain 5 bonus Armor and Magic Resist, then 2 more every 2 minutes.",
+  "aramNoteEn": "Scales with game time, which suits the long ARAM games, but the starting value is tiny. A safe tank filler, not a power pick."
+ },
+ "572319001": {
+  "en": "Ultimate Shield",
+  "descEn": "Casting your ultimate grants a shield for 3s equal to 75 + 15 per level. Cooldown 45s.",
+  "aramNoteEn": "A modest shield on every ultimate cast, fine for champions whose ultimate cooldown is short (ultimate haste cards)."
+ },
+ "572424001": {
+  "en": "Axiom Arcanist",
+  "descEn": "Your ultimate deals 10% more damage and heals and shields for 10% more (AoE damage gets +5% instead). Scoring a champion takedown cuts 7% off your ultimate's remaining cooldown.",
+  "aramNoteEn": "Amplifies ultimate damage, healing and shields, and refunds cooldown on takedowns, which are constant in ARAM. The best Inspiration pick for any champion whose fights are decided by their ultimate."
+ },
+ "572412001": {
+  "en": "Manaflow Band",
+  "descEn": "Hitting an enemy champion with an ability or empowered attack permanently grants 30 max Mana (this match), up to 300.",
+  "aramNoteEn": "Fixes mana problems for spell-spammers without spending a card or item slot. Poke and rapid-cast mages hit the 300 cap in a couple of fights."
+ },
+ "572416001": {
+  "en": "Botanist",
+  "descEn": "Destroying a plant grants 10 gold and empowers its effect. Honeyfruit heals 20% more, Scryer's Bloom vision lasts 20% longer, and Blast Cone grants 40% Movement Speed for 2.5s.",
+  "aramNoteEn": "Map-limited: Howling Abyss has only the Honeyfruit plants, so only the heal bonus and 10 gold matter. Low value; take it only if you rely on honeyfruit."
+ },
+ "572421001": {
+  "en": "Hextech Flashtraption",
+  "descEn": "While Flash is on cooldown, it is replaced by Hexflash: dash a distance based on charge time (up to 2s). Cooldown 18s; entering champion combat puts it on a 6s cooldown.",
+  "aramNoteEn": "Extra repositioning on a narrow lane is nice, but it needs Flash on cooldown and has a long wait in combat. Only worth it on champions that already use Flash aggressively."
+ },
+ "572418001": {
+  "en": "Transcendence",
+  "descEn": "Level 1: gain 5 Ability Haste. Level 5: gain 5 more. Level 9: hitting with a basic ability reduces that ability's cooldown by 8% (8s cooldown).",
+  "aramNoteEn": "ARAM starts at a higher level and fights nonstop, so the +10 haste and cooldown refunds are active almost immediately. A reliable pick for casters."
+ },
+ "572425001": {
+  "en": "Celerity",
+  "descEn": "Gain 2% Movement Speed, and all Movement Speed bonuses on you are amplified by 7%.",
+  "aramNoteEn": "Movement Speed that also feeds speed-scaling cards: more speed means more bonus damage, heal and shield power on Speed Empower and similar cards. Cheap, universal and always on."
+ },
+ "572427001": {
+  "en": "Absolute Focus",
+  "descEn": "While above 65% Health, gain 2-20 AD or 4-40 AP (adaptive, by level).",
+  "aramNoteEn": "Poke champions, ranged carries and tanks with heavy max Health stay above 65% for most fights. Free adaptive damage with no cooldown; pairs well with healing and shield cards that keep you healthy."
+ },
+ "572213001": {
+  "en": "Scorch",
+  "descEn": "Damaging an enemy champion with an ability burns them for 21-49 (by level) bonus magic damage after 1s. Cooldown 8s.",
+  "aramNoteEn": "Short-cooldown poke for long-range spell casters; the 8s timer fits ARAM's constant-trade rhythm. Cards that make abilities hit more often get more out of it."
+ },
+ "572215001": {
+  "en": "Gathering Storm",
+  "descEn": "From minute 6, gain adaptive 2 AD or 4 AP, increasing every 3 minutes (total 5/9/14... AD or 10/18/28... AP).",
+  "aramNoteEn": "ARAM games last long enough to reach the second and third stage, and there is no cooldown or trigger to manage. A dependable power-spike for any damage dealer."
+ },
+ "572417001": {
+  "en": "Nimbus Cloak",
+  "descEn": "After casting a Summoner Spell (Flash, Ignite and so on), gain 10-40% Movement Speed for 3s. The bonus depends on that spell's cooldown.",
+  "aramNoteEn": "Summoner-spell haste cards (Spell Expert, All in Good Fun, Haste Fusion) let you cast spells far more often, so the Movement Speed burst procs constantly. It also feeds speed-scaling cards."
+ },
+ "572520001": {
+  "en": "Ixtali Seedjar",
+  "descEn": "Destroying a plant drops a seed that replaces your trinket for 60s. Plant it at a target location and it matures into a plant after a short time. Seeds unlock 2 minutes in; 30s cooldown per plant.",
+  "aramNoteEn": "Map-limited and a trap: the Abyss only has Honeyfruit, with no Scryer's Bloom or Blast Cone to plant for vision or mobility, and there is no trinket slot to use. Skip it."
+ }
+}

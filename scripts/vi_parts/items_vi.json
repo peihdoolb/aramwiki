@@ -1,0 +1,567 @@
+{
+ "botrk": {
+  "nameVi": "Gươm của Vua Vô Danh",
+  "statsVi": "+40 SMCK · +30% Tốc độ đánh",
+  "effectVi": "Suy Vong: Đòn đánh thường gây thêm sát thương vật lý bằng 5% Máu hiện tại của mục tiêu Khi đánh trúng (tối đa 60 lên Lính và Quái). Kích hoạt 90s: Gây 15% Máu tối đa lên tướng mục tiêu (tối thiểu 100 sát thương) và đánh cắp 30% Tốc độ di chuyển của chúng trong 3 giây."
+ },
+ "eclipse": {
+  "nameVi": "Nguyệt Đao",
+  "statsVi": "+65 SMCK · +20 Điểm hồi kỹ năng",
+  "effectVi": "Trăng Khuyết Liên Hồi: Đánh trúng một tướng bằng 2 Đòn đánh hoặc Kỹ năng riêng biệt trong vòng 2 giây sẽ tạo cho bạn một Lá chắn trong 2 giây."
+ },
+ "trinity": {
+  "nameVi": "Tam Hợp Kiếm",
+  "statsVi": "+333 Máu · +36 SMCK · +30% Tốc độ đánh · +15 Điểm hồi kỹ năng",
+  "effectVi": "Cuồng Nộ: Đòn đánh thường tăng 20 Tốc độ di chuyển trong 2 giây Khi đánh trúng. Hạ gục tăng 60 Tốc độ di chuyển trong 2 giây. Kiếm Phép Hủy Diệt: Sau khi dùng kỹ năng, Đòn đánh thường kế tiếp gây thêm sát thương vật lý bằng 200% SMCK cơ bản Khi đánh trúng (hồi chiêu 2 giây)."
+ },
+ "bloodthirster": {
+  "nameVi": "Huyết Kiếm",
+  "statsVi": "+75 SMCK",
+  "effectVi": "Tăng SMCK, Hút máu và lượng Hút máu giờ đây có thể hồi máu vượt mức."
+ },
+ "death_dance": {
+  "nameVi": "Vũ Điệu Tử Thần",
+  "statsVi": "+50 SMCK · +45 Giáp · +15 Điểm hồi kỹ năng",
+  "effectVi": "Phớt Lờ Đau Đớn: Một phần sát thương phải nhận sẽ được gây dần lên bạn trong 3 giây. Bất Khuất: Khi một tướng mà bạn đã gây sát thương trong vòng 3 giây bị hạ gục, hóa giải phần sát thương còn lại của Phớt Lờ Đau Đớn và hồi Máu trong 2 giây."
+ },
+ "guinsoo": {
+  "nameVi": "Cuồng Đao Guinsoo",
+  "statsVi": "+35 SMCK · +25% Tốc độ đánh · +30 SMPT",
+  "effectVi": "Cuồng Nộ Tăng Tiến: Đòn đánh thường (khi tấn công) và tung chiêu tăng 4% Tốc độ đánh và 4 SMPT trong 8 giây (cộng dồn tối đa 8 lần). Nổi Điên: Khi tụt xuống dưới 50% Máu, nhận 20% Tốc độ đánh, 10% Hút máu và 10% Hút máu phép cho đến khi rời giao tranh (hồi chiêu 30 giây)."
+ },
+ "infinity_edge": {
+  "nameVi": "Vô Cực Kiếm",
+  "statsVi": "+75 SMCK · +25% Tỉ lệ chí mạng",
+  "effectVi": "Chính Xác Vô Cực: Đòn chí mạng gây 250% sát thương thay vì 200%."
+ },
+ "kraken": {
+  "nameVi": "Móc Diệt Thủy Quái",
+  "statsVi": "+45 SMCK · +35% Tốc độ đánh · +4% Tốc độ di chuyển",
+  "effectVi": "Hạ Gục Nó: Mỗi Đòn đánh thứ ba gây thêm sát thương vật lý Khi đánh trúng, tăng dựa trên lượng Máu đã mất của mục tiêu."
+ },
+ "mortal_reminder": {
+  "nameVi": "Lời Nhắc Tử Vong",
+  "statsVi": "+35 SMCK · +30% Xuyên giáp · +25% Tỉ lệ chí mạng",
+  "effectVi": "Nhiễm Khuẩn: Gây sát thương vật lý sẽ áp dụng 40% Vết Thương Sâu lên tướng địch trong 3 giây. Nếu kẻ địch hồi hơn 60% Máu tối đa khi đang chịu ảnh hưởng liên tục của Vết Thương Sâu, hiệu ứng tăng lên 80% Vết Thương Sâu. Vết Thương Sâu làm giảm hiệu quả của các hiệu ứng Hồi máu và Hồi phục."
+ },
+ "serylda": {
+  "nameVi": "Thương Phục Hận Serylda",
+  "statsVi": "+50 SMCK · +35% Xuyên giáp · +15 Điểm hồi kỹ năng",
+  "effectVi": "Băng Giá Cay Đắng: Kỹ năng gây sát thương Làm chậm kẻ địch dưới 50% Máu đi 30% trong 1 giây."
+ },
+ "sundered_sky": {
+  "nameVi": "Giáo Thiên Ly",
+  "statsVi": "+350 Máu · +40 SMCK · +15 Điểm hồi kỹ năng",
+  "effectVi": "Đòn Đánh Khiên Ánh Sáng: Đòn đánh đầu tiên của bạn lên một tướng sẽ Chí mạng và hồi Máu."
+ },
+ "collector": {
+  "nameVi": "Súng Hải Tặc",
+  "statsVi": "+50 SMCK · +10 Xuyên giáp · +25% Tỉ lệ chí mạng",
+  "effectVi": "Tử Thần: Sát thương của bạn kết liễu các tướng có dưới 5% Máu. Thu Thuế: Hạ gục tướng thưởng thêm 125 vàng."
+ },
+ "atma": {
+  "nameVi": "Phán Quyết của Atma",
+  "statsVi": "+500 Máu · +25% Tỉ lệ chí mạng",
+  "effectVi": "+500 Máu và +25% Tỉ lệ chí mạng. Mỗi 100 Máu cộng thêm tăng 1.5% Tỉ lệ chí mạng, tối đa 45%: trang bị tăng sức mạnh cho tướng đỡ đòn cộng dồn."
+ },
+ "black_cleaver": {
+  "nameVi": "Rìu Đen",
+  "statsVi": "+400 Máu · +40 SMCK · +20 Điểm hồi kỹ năng",
+  "effectVi": "Gây sát thương vật lý lên tướng địch sẽ làm giảm Giáp của chúng."
+ },
+ "chempunk": {
+  "nameVi": "Cưa Xích Hóa Kỹ",
+  "statsVi": "+400 Máu · +45 SMCK · +15 Điểm hồi kỹ năng",
+  "effectVi": "Cưa Xích: Gây sát thương vật lý sẽ áp dụng 40% Vết Thương Sâu lên tướng địch trong 3 giây. Nếu kẻ địch hồi hơn 60% Máu tối đa khi đang chịu ảnh hưởng liên tục của Vết Thương Sâu, hiệu ứng tăng lên 80% Vết Thương Sâu. Vết Thương Sâu làm giảm hiệu quả của các hiệu ứng Hồi máu và Hồi phục."
+ },
+ "edge_of_night": {
+  "nameVi": "Áo Choàng Bóng Tối",
+  "statsVi": "+250 Máu · +50 SMCK · +12 Xuyên giáp",
+  "effectVi": "Hóa Giải: Nhận một Khiên Phép chặn Kỹ năng kế tiếp của kẻ địch. Thời gian hồi của trang bị sẽ đặt lại nếu bạn chịu sát thương trước khi hoàn tất."
+ },
+ "shieldbow": {
+  "nameVi": "Nỏ Tử Thủ",
+  "statsVi": "+55 SMCK · +25% Tỉ lệ chí mạng",
+  "effectVi": "Bảo Hiểm Ma Pháp: Chịu sát thương khiến Máu của bạn tụt xuống dưới 30% sẽ tạo ra một Lá chắn trong 3 giây."
+ },
+ "ldr": {
+  "nameVi": "Nỏ Thần Dominik",
+  "statsVi": "+35 SMCK · +35% Xuyên giáp · +25% Tỉ lệ chí mạng",
+  "effectVi": "Khắc chế kẻ địch có Máu và Giáp cao."
+ },
+ "mercurial": {
+  "nameVi": "Đao Thủy Ngân",
+  "statsVi": "+45 SMCK · +40 Kháng phép",
+  "effectVi": "Kích hoạt để loại bỏ mọi hiệu ứng khống chế và nhận lượng lớn Tốc độ di chuyển."
+ },
+ "manamune": {
+  "nameVi": "Thần Kiếm Muramana",
+  "statsVi": "+40 SMCK · +1200 Năng lượng · +15 Điểm hồi kỹ năng",
+  "effectVi": "Sợ Hãi: Tăng SMCK cộng thêm bằng 2% Năng lượng tối đa. Bật/Tắt DUY NHẤT: Kỹ năng đơn mục tiêu và Đòn đánh (Khi đánh trúng) tiêu hao 3% Năng lượng hiện tại để gây thêm sát thương vật lý bằng gấp đôi lượng Năng lượng tiêu hao."
+ },
+ "navori": {
+  "nameVi": "Đoản Đao Navori",
+  "statsVi": "+25% Tỉ lệ chí mạng · +40% Tốc độ đánh · +4% Tốc độ di chuyển",
+  "effectVi": "+25% Tỉ lệ chí mạng, +40% Tốc độ đánh, +4% Tốc độ di chuyển. Đòn đánh thường giảm thời gian hồi các kỹ năng không phải chiêu cuối đi 15%."
+ },
+ "runaan": {
+  "nameVi": "Cuồng Cung Runaan",
+  "statsVi": "+25% Tỉ lệ chí mạng · +40% Tốc độ đánh · +4% Tốc độ di chuyển",
+  "effectVi": "Đòn đánh tầm xa bắn ra hai tia phụ vào các kẻ địch gần đó."
+ },
+ "soul_weep": {
+  "nameVi": "Lệ Hồn",
+  "statsVi": "+40 SMCK · +25% Tỉ lệ chí mạng · +25% Tốc độ đánh",
+  "effectVi": "+40 SMCK, +25% Tỉ lệ chí mạng, +25% Tốc độ đánh. Đòn đánh thường lên tướng có 25% tỉ lệ chuyển hóa một phần sát thương thành sát thương chuẩn; đòn đánh đầu tiên khi rời giao tranh nhận +100% Tốc độ đánh."
+ },
+ "shojin": {
+  "nameVi": "Ngọn Giáo Shojin",
+  "statsVi": "+450 Máu · +40 SMCK",
+  "effectVi": "Giảm sát thương nhận vào từ tướng một lượng cố định. Tấn công khi ở gần nhiều tướng địch để tăng lượng giảm sát thương này trong một thời gian ngắn."
+ },
+ "statikk": {
+  "nameVi": "Dao Điện Statikk",
+  "statsVi": "+40 SMCK · +30% Tốc độ đánh · +40 SMPT · +4% Tốc độ di chuyển",
+  "effectVi": "Di chuyển tích trữ điểm nạp, phóng ra sét lan trên đòn đánh thường."
+ },
+ "terminus": {
+  "nameVi": "Cung Chạng Vạng",
+  "statsVi": "+35 SMCK · +35% Tốc độ đánh",
+  "effectVi": "Định kỳ tiêu diệt lính để hồi máu và tặng vàng cho một đồng minh ở gần."
+ },
+ "wits_end": {
+  "nameVi": "Đao Tím",
+  "statsVi": "+50% Tốc độ đánh · +45 Kháng phép · +20% Kháng hiệu ứng",
+  "effectVi": "Vòng Lặp Phản Hồi: Đòn đánh thường gây thêm 42 sát thương phép Khi đánh trúng và tăng Kháng phép thêm 5 trong 5 giây (cộng dồn tối đa 4 lần)."
+ },
+ "axiom_arc": {
+  "nameVi": "Nguyên Tố Luân",
+  "statsVi": "+55 SMCK · +18 Xuyên giáp · +20 Điểm hồi kỹ năng",
+  "effectVi": "+55 SMCK, +18 Sát lực, +20 Điểm hồi kỹ năng. Nếu một tướng địch bị hạ gục trong vòng 3s sau khi nhận sát thương từ bạn, hoàn trả một phần tổng thời gian hồi của chiêu cuối."
+ },
+ "duskblade": {
+  "nameVi": "Dạ Kiếm Draktharr",
+  "statsVi": "+55 SMCK · +18 Xuyên giáp · +10 Điểm hồi kỹ năng",
+  "effectVi": "Thợ Săn Đêm: Kỹ năng của bạn gây thêm tối đa 16% sát thương dựa trên Máu đã mất của mục tiêu. Khi một tướng bạn đã gây sát thương trong 3 giây qua bị hạ gục, bạn trở nên Không thể bị chỉ định bởi các nguồn không phải công trình trong 1.5 giây (30) cho đến hành động tiếp theo. Nội tại Thần Thoại: Tăng cho tất cả trang bị Huyền Thoại khác 5 Điểm hồi kỹ năng."
+ },
+ "edge_of_durand": {
+  "nameVi": "Lưỡi Kiếm Durand",
+  "statsVi": "+40 SMCK · +25% Tỉ lệ chí mạng · +25% Tốc độ đánh",
+  "effectVi": "+40 SMCK, +25% Tỉ lệ chí mạng, +25% Tốc độ đánh. Đòn đánh và kỹ năng lên tướng có lá chắn gây thêm sát thương vật lý (có thể chí mạng) và tạo lá chắn cho bạn bằng 50% lượng sát thương đó."
+ },
+ "essence_reaver": {
+  "nameVi": "Lưỡi Hái Linh Hồn",
+  "statsVi": "+55 SMCK · +25% Tỉ lệ chí mạng · +20 Điểm hồi kỹ năng",
+  "effectVi": "Kiếm Phép: Sau khi sử dụng Kỹ năng, Đòn đánh kế tiếp của bạn gây thêm sát thương vật lý và hồi Năng lượng Khi đánh trúng."
+ },
+ "hexplate": {
+  "nameVi": "Khiên Hextech Thử Nghiệm",
+  "statsVi": "+400 Máu · +35 SMCK · +20% Tốc độ đánh",
+  "effectVi": "Tăng Năng lượng tối đa khi tiêu hao Năng lượng."
+ },
+ "fiendhunter": {
+  "nameVi": "Nỏ Diệt Ma",
+  "statsVi": "+25% Tỉ lệ chí mạng · +45% Tốc độ đánh · +4% Tốc độ di chuyển",
+  "effectVi": "Cảnh Giới Đêm: Nhận 30 Điểm hồi kỹ năng chiêu cuối. Loạt Bắn Mở Màn: Sau khi tung Chiêu cuối, 3 đòn đánh thường kế tiếp trong 8 giây nhận 50% Tốc độ đánh và Chí mạng bằng 75% sát thương Chí mạng bình thường của bạn. Nếu đòn đánh vốn đã Chí mạng, nó sẽ gây sát thương Chí mạng bình thường và..."
+ },
+ "rfc": {
+  "nameVi": "Đại Bác Liên Thanh",
+  "statsVi": "+25% Tỉ lệ chí mạng · +40% Tốc độ đánh · +4% Tốc độ di chuyển",
+  "effectVi": "Tích Điện: Di chuyển và Tấn công tạo ra một Đòn đánh Tích Điện. Thiện Xạ: Đòn đánh Tích Điện gây thêm 200 sát thương phép. Ngoài ra, đòn đánh Tích Điện được tăng tối đa 35% Tầm đánh cộng thêm."
+ },
+ "rite_of_ruin": {
+  "nameVi": "Nghi Thức Hủy Diệt",
+  "statsVi": "+60 SMPT · +25% Tỉ lệ chí mạng · +20 Điểm hồi kỹ năng",
+  "effectVi": "+60 SMPT, +25% Tỉ lệ chí mạng, +20 Điểm hồi kỹ năng. Tung kỹ năng cộng dồn Tỉ lệ chí mạng (tối đa +20%), và kỹ năng có thể tạo lá chắn cho bạn và đồng minh gần nhất; rất mạnh khi kết hợp với nâng cấp kỹ năng chí mạng."
+ },
+ "serpents_fang": {
+  "nameVi": "Kiếm Ác Xà",
+  "statsVi": "+50 SMCK · +15 Xuyên giáp · +10 Điểm hồi kỹ năng",
+  "effectVi": "Phá Khiên: Gây sát thương lên tướng địch làm giảm mọi lá chắn chúng nhận được. Khi bạn gây sát thương lên kẻ địch chưa chịu ảnh hưởng của Phá Khiên, giảm toàn bộ lá chắn trên người chúng. Hiệu quả trang bị khác nhau giữa tướng cận chiến và đánh xa."
+ },
+ "stridebreaker": {
+  "nameVi": "Chùy Phản Kích",
+  "statsVi": "+400 Máu · +40 SMCK · +25% Tốc độ đánh",
+  "effectVi": "Đánh Lan: Đòn đánh gây sát thương vật lý lên kẻ địch gần đó. Sóng Chấn Động: Gây sát thương vật lý và Làm chậm kẻ địch gần đó đi 35%. Nhận 35% Tốc độ di chuyển giảm dần với mỗi tướng trúng phải trong 3 giây."
+ },
+ "youmuu": {
+  "nameVi": "Kiếm Ma Youmuu",
+  "statsVi": "+55 SMCK · +15 Xuyên giáp · +15 Điểm hồi kỹ năng · +4% Tốc độ di chuyển",
+  "effectVi": "Lưỡi Đao Linh Hồn: 20 Sát lực. Kích hoạt 45s: Tăng 20% Tốc độ di chuyển và 40% Tốc độ đánh (kéo dài 6 giây với tướng cận chiến, 4 giây với tướng đánh xa)."
+ },
+ "yuntal": {
+  "nameVi": "Mũi Tên Yun Tal",
+  "statsVi": "+50 SMCK · +35% Tốc độ đánh",
+  "effectVi": "Khổ Luyện Thành Chí Mạng: Khi tấn công, nhận vĩnh viễn Tỉ lệ chí mạng tối đa 25%. Liên Hoàn: Khi tấn công một tướng địch, nhận 30% Tốc độ đánh trong 6 giây (hồi chiêu 30 giây). Đòn đánh giảm thời gian hồi này đi 1 giây, tăng lên 2 giây đối với Đòn chí mạng."
+ },
+ "divine_sunderer": {
+  "nameVi": "Búa Rìu Sát Thần",
+  "statsVi": "+425 Máu · +25 SMCK · +25 Điểm hồi kỹ năng",
+  "effectVi": "Kiếm Phép: Sau khi sử dụng Kỹ năng, Đòn đánh kế tiếp của bạn được cường hóa gây thêm + sát thương vật lý theo Máu tối đa của mục tiêu. Nếu mục tiêu là tướng, hồi máu bằng 55% sát thương trước giảm trừ. 3% Xuyên giáp và 3% Xuyên kháng phép."
+ },
+ "galeforce": {
+  "nameVi": "Cung Phong Linh",
+  "statsVi": "+60 SMCK · +25% Tỉ lệ chí mạng · +4% Tốc độ di chuyển",
+  "effectVi": "Nội tại Thần Thoại: Tăng cho tất cả trang bị Huyền Thoại khác 5 SMCK. Sát thương tên lửa tối đa khi Máu kẻ địch dưới 25%. Cú lướt của Mưa Bão không thể vượt địa hình. Kích hoạt - Mưa Bão: Lướt về hướng chỉ định, bắn ba tên lửa vào kẻ địch thấp Máu nhất gần điểm đến. Gây sát thương vật lý, tăng..."
+ },
+ "goredrinker": {
+  "nameVi": "Chùy Hấp Huyết",
+  "statsVi": "+350 Máu · +40 SMCK · +15 Điểm hồi kỹ năng",
+  "effectVi": "Nội tại Thần Thoại: Tăng cho tất cả trang bị Huyền Thoại khác 75 Máu và 3 Điểm hồi kỹ năng. Kích hoạt - Nhát Chém Khát Máu: Gây sát thương lên kẻ địch xung quanh. Hồi Máu với mỗi tướng trúng phải."
+ },
+ "hextech_c44": {
+  "nameVi": "Kính Ngắm Hextech C44",
+  "statsVi": "+55 SMCK · +25% Tỉ lệ chí mạng",
+  "effectVi": "+55 SMCK và +25% Tỉ lệ chí mạng. Đòn đánh gây thêm tối đa 10% sát thương theo khoảng cách (tối đa ở tầm 550) và hạ gục tướng vừa bị gây sát thương sẽ tăng +100 tầm đánh trong 8s."
+ },
+ "hubris": {
+  "nameVi": "Nguyệt Quế Cao Ngạo",
+  "statsVi": "+65 SMCK · +18 Xuyên giáp · +15 Điểm hồi kỹ năng",
+  "effectVi": "+65 SMCK, +18 Sát lực, +15 Điểm hồi kỹ năng. Tham gia hạ gục tăng SMCK cộng thêm trong 70s, tăng dần theo số lần tham gia hạ gục của bạn: trang bị chủ lực lăn cầu tuyết giao tranh."
+ },
+ "maw": {
+  "nameVi": "Chùy Gai Malmortius",
+  "statsVi": "+55 SMCK · +45 Kháng phép · +10 Điểm hồi kỹ năng",
+  "effectVi": "Cơn Điên Kiếm Máu: Tăng 1 SMCK cho mỗi 2% Máu đã mất, tối đa 35 SMCK. Bảo Hiểm Ma Pháp: Khi chịu sát thương phép khiến Máu tụt xuống dưới 30%, tạo ra một Lá chắn hấp thụ 400 sát thương phép trong 5 giây (hồi chiêu 90 giây)."
+ },
+ "spectral_cutlass": {
+  "nameVi": "Mã Tấu Hồn Ma",
+  "statsVi": "+55 SMCK · +20 Xuyên giáp",
+  "effectVi": "+55 SMCK, +20 Sát lực. Kích hoạt: đánh dấu vị trí của bạn và lướt tới trước, sau đó quay lại dấu ấn sau 4s hoặc khi tái kích hoạt: công cụ lao vào an toàn cho sát thủ cận chiến."
+ },
+ "blackfire_torch": {
+  "nameVi": "Đuốc Hắc Hỏa",
+  "statsVi": "+80 SMPT · +500 Năng lượng · +20 Điểm hồi kỹ năng",
+  "effectVi": "+80 SMPT, +500 Năng lượng, +20 Điểm hồi kỹ năng, kèm xuyên kháng phép trong AAA ARAM. Sát thương kỹ năng thiêu đốt kẻ địch trong 3s, và mỗi tướng địch bị thiêu đốt tăng thêm SMPT cho bạn."
+ },
+ "liandry": {
+  "nameVi": "Mặt Nạ Đọa Đầy Liandry",
+  "statsVi": "+300 Máu · +70 SMPT",
+  "effectVi": "Đôi Mắt Đau Đớn: 15 Xuyên kháng phép. Đốt Cháy Năng Lượng: Gây sát thương kỹ năng áp dụng hiệu ứng sát thương theo thời gian trong 3 giây, gây thêm sát thương phép bằng 2% Máu hiện tại của mục tiêu mỗi giây. Sát thương cộng thêm này được nhân đôi lên đơn vị bị hạn chế di chuyển và tối đa 100 sát thương mỗi giây lên quái."
+ },
+ "lich_bane": {
+  "nameVi": "Song Kiếm Tai Ương",
+  "statsVi": "+100 SMPT · +10 Điểm hồi kỹ năng · +5% Tốc độ di chuyển",
+  "effectVi": "Cường hóa đòn đánh kế tiếp sau khi tung kỹ năng."
+ },
+ "rabadon": {
+  "nameVi": "Mũ Phù Thủy Rabadon",
+  "statsVi": "+130 SMPT",
+  "effectVi": "Tăng mạnh SMPT."
+ },
+ "horizon_focus": {
+  "nameVi": "Kính Nhắm Ma Pháp",
+  "statsVi": "+80 SMPT · +25 Điểm hồi kỹ năng",
+  "effectVi": "Làm bất động một tướng sẽ gọi sét đánh xuống chúng."
+ },
+ "infinity_orb": {
+  "nameVi": "Ngọc Vô Cực",
+  "statsVi": "+110 SMPT · +15 Xuyên kháng phép",
+  "effectVi": "+110 SMPT và +15 Xuyên kháng phép. Kỹ năng và đòn đánh cường hóa chí mạng lên kẻ địch dưới 40% Máu, gây thêm 20% sát thương."
+ },
+ "luden": {
+  "nameVi": "Vọng Âm Luden",
+  "statsVi": "+100 SMPT · +500 Năng lượng · +10 Điểm hồi kỹ năng",
+  "effectVi": "Vọng Âm: Kỹ năng gây sát thương tiêu thụ toàn bộ tích trữ để gây thêm sát thương phép lên mục tiêu và một mục tiêu gần đó cho mỗi điểm tích trữ. Nếu không đủ mục tiêu trong tầm, với mỗi phát bắn còn lại sẽ lặp lại sát thương lên mục tiêu chính."
+ },
+ "rylai": {
+  "nameVi": "Trượng Pha Lê Rylai",
+  "statsVi": "+350 Máu · +65 SMPT",
+  "effectVi": "Pha Lê Băng: Gây sát thương kỹ năng Làm chậm Tốc độ di chuyển của mục tiêu đi 35% trong 1.5 giây (15% đối với kỹ năng đa mục tiêu và sát thương theo thời gian)."
+ },
+ "stormsurge": {
+  "nameVi": "Quyền Trượng Bão Tố",
+  "statsVi": "+90 SMPT · +15 Xuyên kháng phép · +6% Tốc độ di chuyển",
+  "effectVi": "+90 SMPT, +15 Xuyên kháng phép, +6% Tốc độ di chuyển. Gây sát thương bằng 25% Máu tối đa của một tướng trong 2.5s sẽ đánh dấu chúng bằng một tia sét giáng xuống chậm và cho bạn 25% Tốc độ di chuyển."
+ },
+ "void_staff": {
+  "nameVi": "Trượng Hư Vô",
+  "statsVi": "+95 SMPT · +40% Xuyên kháng phép",
+  "effectVi": "+95 SMPT và +40% Xuyên kháng phép: trang bị kết liễu chống kháng phép dành cho pháp sư."
+ },
+ "zhonya": {
+  "nameVi": "Đồng Hồ Cát Zhonya",
+  "statsVi": "+40 Giáp · +110 SMPT",
+  "effectVi": "Kích hoạt 90s: Tướng trở nên Bất tử và Không thể bị chỉ định trong 2.5 giây, nhưng không thể di chuyển, tấn công, tung chiêu hay sử dụng trang bị trong thời gian này."
+ },
+ "cosmic_drive": {
+  "nameVi": "Động Cơ Vũ Trụ",
+  "statsVi": "+300 Máu · +70 SMPT · +25 Điểm hồi kỹ năng · +4% Tốc độ di chuyển",
+  "effectVi": "Cung cấp lượng lớn Giảm hồi chiêu."
+ },
+ "dawncore": {
+  "nameVi": "Lõi Bình Minh",
+  "statsVi": "+60 SMPT · +400 Năng lượng · +15 Điểm hồi kỹ năng",
+  "effectVi": "+60 SMPT, +400 Năng lượng, +15 Điểm hồi kỹ năng. Mỗi 100 Năng lượng tối đa tăng +1% Sức mạnh hồi máu và tạo lá chắn và +1 SMPT: trang bị hoàn thiện cộng dồn năng lượng cho tướng hỗ trợ buff."
+ },
+ "harmonic_echo": {
+  "nameVi": "Vọng Âm Hài Hòa",
+  "statsVi": "+200 Máu · +25 SMPT · +20 Điểm hồi kỹ năng",
+  "effectVi": "+200 Máu, +25 SMPT, +50% Hồi năng lượng, +20 Điểm hồi kỹ năng. Hồi máu hoặc tạo lá chắn cho đồng minh sẽ nảy thêm lượng hồi máu sang các đồng minh gần đó."
+ },
+ "malignance": {
+  "nameVi": "Hỏa Khuẩn",
+  "statsVi": "+90 SMPT · +500 Năng lượng · +15 Điểm hồi kỹ năng",
+  "effectVi": "Liên kết với một đồng minh để bảo vệ lẫn nhau."
+ },
+ "morello": {
+  "nameVi": "Quỷ Thư Morello",
+  "statsVi": "+300 Máu · +75 SMPT · +15 Điểm hồi kỹ năng",
+  "effectVi": "Tà Ác: Gây sát thương phép sẽ áp dụng 40% Vết Thương Sâu lên tướng địch trong 3 giây. Nếu kẻ địch hồi hơn 60% Máu tối đa khi đang chịu ảnh hưởng liên tục của Vết Thương Sâu, hiệu ứng tăng lên 80% Vết Thương Sâu. Vết Thương Sâu làm giảm hiệu quả của các hiệu ứng Hồi máu và Hồi phục."
+ },
+ "nashor": {
+  "nameVi": "Nanh Nashor",
+  "statsVi": "+50% Tốc độ đánh · +80 SMPT · +15 Điểm hồi kỹ năng",
+  "effectVi": "Tăng Tốc độ đánh, SMPT và Giảm hồi chiêu."
+ },
+ "oceanids_trident": {
+  "nameVi": "Đinh Ba Đại Dương",
+  "statsVi": "+200 Máu · +80 SMPT · +10 Điểm hồi kỹ năng",
+  "effectVi": "+200 Máu, +80 SMPT, +10 Điểm hồi kỹ năng. Sát thương kỹ năng lên tướng làm giảm lá chắn của chúng trong 3s, khắc chế đội hình nhiều khiên và hỗ trợ buff."
+ },
+ "perplexity": {
+  "nameVi": "Bối Rối",
+  "statsVi": "+85 SMPT · +7% Xuyên kháng phép · +5% Tốc độ di chuyển",
+  "effectVi": "+85 SMPT, +7% Xuyên kháng phép, +5% Tốc độ di chuyển. Gây thêm tối đa +30% sát thương dựa trên Máu cộng thêm của kẻ địch (tối đa ở 3000): lời giải của pháp sư trước tướng đỡ đòn lên Trái Tim Khổng Thần và Áo Giáp Đại Gia."
+ },
+ "riftmaker": {
+  "nameVi": "Quyền Trượng Ác Thần",
+  "statsVi": "+350 Máu · +70 SMPT · +15 Điểm hồi kỹ năng",
+  "effectVi": "Hư Không Xói Mòn: Mỗi giây giao tranh với tướng địch, gây thêm 2% sát thương, tối đa 8%. Khi đạt cộng dồn tối đa, nhận Hút máu toàn phần. Truyền Dẫn Hư Không: Nhận SMPT bằng 2% Máu cộng thêm của bạn."
+ },
+ "seraph": {
+  "nameVi": "Quyền Trượng Đại Thiên Sứ",
+  "statsVi": "+60 SMPT · +1200 Năng lượng · +25 Điểm hồi kỹ năng",
+  "effectVi": "Minh Mẫn: Tăng SMPT bằng 3% Năng lượng tối đa. Kích hoạt 120s: Tiêu hao 20% Năng lượng hiện tại để tạo Lá chắn trong 3 giây hấp thụ sát thương bằng 150 cộng lượng Năng lượng tiêu hao (hồi chiêu 120 giây)."
+ },
+ "ardent": {
+  "nameVi": "Lư Hương Sôi Sục",
+  "statsVi": "+50 SMPT",
+  "effectVi": "Hiệu ứng hồi máu và tạo lá chắn lên đơn vị khác tăng Tốc độ đánh cho cả hai và đòn đánh của chúng gây thêm sát thương phép khi đánh trúng."
+ },
+ "bloodletter": {
+  "nameVi": "Lời Nguyền của Kẻ Đổ Máu",
+  "statsVi": "+350 Máu · +65 SMPT · +15 Điểm hồi kỹ năng",
+  "effectVi": "Tạo Khiên Phép sau khi gây sát thương lên kẻ địch bằng kỹ năng."
+ },
+ "dusk_dawn": {
+  "nameVi": "Hoàng Hôn và Bình Minh",
+  "statsVi": "+300 Máu · +20% Tốc độ đánh · +60 SMPT · +20 Điểm hồi kỹ năng",
+  "effectVi": "Kiếm Phép: Sau khi sử dụng Kỹ năng, Đòn đánh kế tiếp của bạn gây thêm sát thương phép và hồi máu cho bạn Khi đánh trúng, sau đó áp dụng thêm một lần hiệu ứng Khi đánh trúng."
+ },
+ "echoes_helia": {
+  "nameVi": "Vọng Âm của Helia",
+  "statsVi": "+200 Máu · +40 SMPT · +50% SMPT · +50% Hồi năng lượng cơ bản · +20 Điểm hồi kỹ năng",
+  "effectVi": "Gây sát thương lên kẻ địch thấp máu để kích hoạt vụ nổ nguyền rủa, gây sát thương và làm chậm các kẻ địch gần đó."
+ },
+ "redemption": {
+  "nameVi": "Dây Chuyền Chuộc Tội",
+  "statsVi": "+40 SMPT · +50% Hồi năng lượng cơ bản · +10 Điểm hồi kỹ năng",
+  "effectVi": "Kích hoạt để hồi máu đồng minh và gây sát thương kẻ địch trong một khu vực."
+ },
+ "rod_of_ages": {
+  "nameVi": "Trượng Trường Sinh",
+  "statsVi": "+350 Máu · +50 SMPT · +400 Năng lượng",
+  "effectVi": "Vĩnh Hằng: Sau 2 vòng giao tranh, trang bị này nhận thêm 50 SMPT, 300 Máu và 400 Năng lượng, đồng thời bạn tăng thêm một cấp. Trường Tồn: Chịu sát thương từ tướng hồi lại Năng lượng bằng 7% sát thương trước giảm trừ. Tung kỹ năng hồi Máu bằng 25% Năng lượng tiêu hao, tối đa 20 Máu mỗi lần tung chiêu, mỗi giây."
+ },
+ "shurelya": {
+  "nameVi": "Vương Miện Shurelya",
+  "statsVi": "+55 SMPT · +50% SMPT · +50% Hồi năng lượng cơ bản · +20 Điểm hồi kỹ năng · +4% Tốc độ di chuyển",
+  "effectVi": "Kích hoạt để tăng tốc cho đồng minh gần đó."
+ },
+ "staff_water": {
+  "nameVi": "Trượng Lưu Thủy",
+  "statsVi": "+50 SMPT · +50% SMPT · +50% Hồi năng lượng cơ bản · +10 Điểm hồi kỹ năng",
+  "effectVi": "Các hiệu ứng hồi máu và tạo lá chắn của bạn giúp giảm khống chế và tăng Tốc độ di chuyển."
+ },
+ "blossoming_dawn": {
+  "nameVi": "Kiếm Bình Minh Nở Rộ",
+  "statsVi": "+45 SMPT · +200 Máu · +15 Điểm hồi kỹ năng",
+  "effectVi": "+45 SMPT, +200 Máu, +15 Điểm hồi kỹ năng và Tốc độ đánh cao. Mỗi đòn đánh thường hồi máu cho đồng minh thấp máu nhất ở gần; trang bị cốt lõi của nâng cấp Nâng Cấp: Kiếm Bình Minh Nở Rộ."
+ },
+ "actualizer": {
+  "nameVi": "Bộ Hiện Thực Hóa",
+  "statsVi": "+80 SMPT · +7% Xuyên kháng phép · +400 Năng lượng · +10 Điểm hồi kỹ năng",
+  "effectVi": "+80 SMPT, +7% Xuyên kháng phép, +400 Năng lượng, +10 Điểm hồi kỹ năng. Kích hoạt (8s, hồi chiêu 60s): nhân đôi năng lượng tiêu hao nhưng tăng sát thương kỹ năng, hồi máu và tạo lá chắn, đồng thời tăng tốc hồi chiêu kỹ năng cơ bản thêm 30%."
+ },
+ "banshee": {
+  "nameVi": "Dây Chuyền Chữ Thập",
+  "statsVi": "+105 SMPT · +40 Kháng phép",
+  "effectVi": "Vô Hình: Tạo một Khiên Phép chặn kỹ năng kế tiếp của kẻ địch. Khiên này làm mới sau khi không chịu sát thương từ tướng địch trong 25 giây. Hồi Phục Trong Bóng Tối: Nhận 45 Hồi máu mỗi 5 giây trong tối đa 10 giây sau khi chịu sát thương từ tướng địch hoặc khi Khiên Phép vỡ."
+ },
+ "cryptbloom": {
+  "nameVi": "Hoa Tử Linh",
+  "statsVi": "+75 SMPT · +30% Xuyên kháng phép · +20 Điểm hồi kỹ năng",
+  "effectVi": "Kích hoạt để loại bỏ mọi hiệu ứng bất lợi và nhận lượng lớn Tốc độ di chuyển."
+ },
+ "rocketbelt": {
+  "nameVi": "Đai Lưng Hextech",
+  "statsVi": "+250 Máu · +70 SMPT · +20 Điểm hồi kỹ năng",
+  "effectVi": "Kích hoạt để lướt về phía trước và tung ra một vụ nổ rực lửa."
+ },
+ "imperial_mandate": {
+  "nameVi": "Trát Lệnh Đế Vương",
+  "statsVi": "+60 SMPT · +50% SMPT · +50% Hồi năng lượng cơ bản · +20 Điểm hồi kỹ năng",
+  "effectVi": "Trì hoãn sát thương sang sau."
+ },
+ "heartsteel": {
+  "nameVi": "Trái Tim Khổng Thần Nguyên Bản",
+  "statsVi": "+700 Máu · +150% Hồi máu cơ bản · +20 Điểm hồi kỹ năng",
+  "effectVi": "+700 Máu, +150% Hồi máu cơ bản, +20 Điểm hồi kỹ năng. Đòn đánh tụ lực 2.5s gây 140 + 5% Máu tối đa của bạn thành sát thương vật lý và tăng vĩnh viễn Máu tối đa."
+ },
+ "amaranth": {
+  "nameVi": "Giáp Song Sinh Amaranth",
+  "statsVi": "+300 Máu · +50 Giáp · +50 Kháng phép",
+  "effectVi": "+300 Máu, +50 Giáp, +50 Kháng phép. Giao tranh với tướng tích lũy tối đa 5 cộng dồn Bảo Hộ; khi đủ cộng dồn bạn lớn thêm 20%, nhận 20% Kháng hiệu ứng cùng 30% Giáp và Kháng phép cộng thêm."
+ },
+ "sterak": {
+  "nameVi": "Móng Vuốt Sterak",
+  "statsVi": "+400 Máu · +20% Kháng hiệu ứng",
+  "effectVi": "Tạo lá chắn chống lại lượng lớn sát thương dồn."
+ },
+ "titanic": {
+  "nameVi": "Rìu Đại Mãng Xà",
+  "statsVi": "+450 Máu · +40 SMCK",
+  "effectVi": "Khổng Lồ: Nhận SMCK cộng thêm dựa trên Máu cộng thêm. Đánh Lan: Đòn đánh gây thêm sát thương Khi đánh trúng, tạo ra sóng chấn động gây sát thương lên kẻ địch phía sau mục tiêu. Lưỡi Liềm Khổng Lồ: Cường hóa lần Đánh Lan kế tiếp để gây thêm sát thương vật lý Khi đánh trúng và gây thêm sát thương vật lý lên kẻ địch phía sau mục tiêu."
+ },
+ "unending_despair": {
+  "nameVi": "Tuyệt Vọng Vô Cùng",
+  "statsVi": "+300 Máu · +40 Giáp · +40 Kháng phép · +10 Điểm hồi kỹ năng",
+  "effectVi": "Thống Khổ: Mỗi 4 giây khi giao tranh với tướng, gây sát thương phép lên tướng địch gần đó và hồi máu bằng 250% sát thương gây ra."
+ },
+ "fimbulwinter": {
+  "nameVi": "Băng Giáp Vĩnh Cửu",
+  "statsVi": "+500 Máu · +1200 Năng lượng · +15 Điểm hồi kỹ năng",
+  "effectVi": "Sợ Hãi: Tăng Máu. Vĩnh Cửu: Làm bất động hoặc Làm chậm (chỉ Cận chiến) tướng địch sẽ tạo Lá chắn trong 3 giây. Lá chắn tăng thêm 80% nếu có nhiều hơn một kẻ địch ở gần."
+ },
+ "gargoyle": {
+  "nameVi": "Thú Tượng Thạch Giáp",
+  "statsVi": "+200 Máu · +45 Giáp · +45 Kháng phép · +10 Điểm hồi kỹ năng",
+  "effectVi": "Tăng mạnh khả năng phòng thủ khi ở gần nhiều kẻ địch."
+ },
+ "kaenic": {
+  "nameVi": "Vòng Sắt Cổ Tự",
+  "statsVi": "+350 Máu · +100% Máu · +100% Hồi máu cơ bản · +80 Kháng phép",
+  "effectVi": "Khắc Tinh Pháp Sư: Sau khi không chịu sát thương phép trong 15 giây, nhận một lá chắn phép."
+ },
+ "sunfire": {
+  "nameVi": "Khiên Thái Dương",
+  "statsVi": "+350 Máu · +40 Giáp · +15 Điểm hồi kỹ năng",
+  "effectVi": "Giáp cao. Liên tục gây sát thương lên kẻ địch gần đó. Làm bất động kẻ địch để tung ra một đợt sóng lửa gây sát thương."
+ },
+ "thornmail": {
+  "nameVi": "Giáp Gai",
+  "statsVi": "+200 Máu · +75 Giáp",
+  "effectVi": "Gai Nhọn: Khi bị trúng Đòn đánh thường, gây sát thương lên kẻ tấn công và áp dụng 40% Vết Thương Sâu nếu chúng là tướng. Vết Thương Sâu làm giảm hiệu quả của các hiệu ứng Hồi máu và Hồi phục."
+ },
+ "warmog": {
+  "nameVi": "Giáp Máu Warmog",
+  "statsVi": "+1200 Máu · +100% Hồi máu cơ bản · +20 Điểm hồi kỹ năng",
+  "effectVi": "+1200 Máu, +100% Hồi máu cơ bản, +20 Điểm hồi kỹ năng. Tăng +30% lượng hồi máu và lá chắn nhận vào, và hồi Máu nhanh chóng sau 10s rời giao tranh."
+ },
+ "abyssal_mask": {
+  "nameVi": "Mặt Nạ Vực Thẳm",
+  "statsVi": "+350 Máu · +45 Kháng phép · +10 Điểm hồi kỹ năng",
+  "effectVi": "Phá Vỡ: Tướng địch ở gần chịu thêm 12% sát thương phép."
+ },
+ "dawnshroud": {
+  "nameVi": "Áo Choàng Rạng Đông",
+  "statsVi": "+250 Máu · +50 Giáp · +30 Kháng phép",
+  "effectVi": "+250 Máu, +50 Giáp, +30 Kháng phép. Làm bất động tướng địch (hoặc bị làm bất động) gần kẻ địch sẽ làm lộ diện chúng trong 3s, gây sát thương phép và tăng sức chống chịu của bạn."
+ },
+ "deadmans": {
+  "nameVi": "Giáp Liệt Sĩ",
+  "statsVi": "+350 Máu · +70 Giáp · +4% Tốc độ di chuyển",
+  "effectVi": "Đắm Tàu: Khi di chuyển, tích lũy Tốc độ di chuyển. Đòn đánh kế tiếp của bạn giải phóng Tốc độ di chuyển đã tích lũy để gây sát thương. Nếu thực hiện bởi tướng Cận chiến ở tốc độ tối đa, Đòn đánh còn Làm chậm mục tiêu. Bất Khả Chiến Bại: Độ mạnh của các hiệu ứng làm chậm di chuyển bị giảm."
+ },
+ "diadem": {
+  "nameVi": "Vương Miện Ca Khúc",
+  "statsVi": "+200 Máu · +1200 Năng lượng",
+  "effectVi": "Hài Hòa: Nhận % Sức mạnh hồi máu và tạo lá chắn. Đồng Điệu: Khi bạn hoặc bất kỳ đồng minh nào bạn đã hồi máu hay tạo lá chắn trong 3 giây qua đang giao tranh với tướng, mỗi giây hồi máu cho tướng đồng minh thấp máu nhất ở gần."
+ },
+ "force_of_nature": {
+  "nameVi": "Giáp Thiên Nhiên",
+  "statsVi": "+400 Máu · +60 Kháng phép · +4% Tốc độ di chuyển",
+  "effectVi": "Hấp Thụ: Chịu sát thương phép từ tướng địch tạo một cộng dồn Kiên Định (tối đa 10) trong 7 giây. Hiệu ứng Bất động từ kẻ địch tạo thêm 2 cộng dồn. Tiêu Tán: Khi đạt 10 cộng dồn Kiên Định, nhận 50 Kháng phép và tăng 14% Tốc độ di chuyển. Một kỹ năng có thể cộng thêm 1 điểm Kiên Định mỗi 1 giây."
+ },
+ "frozen_heart": {
+  "nameVi": "Tim Băng",
+  "statsVi": "+80 Giáp · +400 Năng lượng · +20 Điểm hồi kỹ năng",
+  "effectVi": "Tăng mạnh Giáp và làm chậm đòn đánh thường của kẻ địch."
+ },
+ "iceborn": {
+  "nameVi": "Găng Tay Băng Giá",
+  "statsVi": "+300 Máu · +50 Giáp · +250 Năng lượng · +30 Điểm hồi kỹ năng",
+  "effectVi": "Kiếm Phép Băng Chân Thực: Sau khi dùng kỹ năng, Đòn đánh thường kế tiếp (Khi đánh trúng) gây thêm sát thương vật lý bằng 125% SMCK cơ bản lên kẻ địch gần mục tiêu, và tạo ra một vùng băng quanh mục tiêu trong 2 giây Làm chậm Tốc độ di chuyển của kẻ địch đi 30% (hồi chiêu 2 giây, kích thước vùng bằng một nửa nếu đánh xa)."
+ },
+ "locket": {
+  "nameVi": "Dây Chuyền Iron Solari",
+  "statsVi": "+300 Máu · +30 Giáp · +30 Kháng phép · +10 Điểm hồi kỹ năng",
+  "effectVi": "Kiên Cường Solari: Tăng cho tướng đồng minh gần đó 15 Hồi máu mỗi 5 giây. Kích hoạt 60s: Tạo một Lá chắn cho đồng minh gần đó trong 5 giây hấp thụ tối đa sát thương."
+ },
+ "mikael": {
+  "nameVi": "Chuông Bảo Hộ Mikael",
+  "statsVi": "+300 Máu · +50% Máu · +50% Hồi năng lượng cơ bản · +15 Điểm hồi kỹ năng",
+  "effectVi": "Kích hoạt để loại bỏ mọi hiệu ứng bất lợi khống chế khỏi một tướng đồng minh."
+ },
+ "moguls_mail": {
+  "nameVi": "Áo Giáp Đại Gia",
+  "statsVi": "+400 Máu · +40 Giáp · +100% Hồi máu cơ bản",
+  "effectVi": "+400 Máu, +40 Giáp, +100% Hồi máu cơ bản. Tích trữ vàng khi tướng hoặc trụ gây sát thương lên bạn, quy đổi thành hồi máu khi rời giao tranh, và chuyển hóa 120% tổng lượng vàng kiếm được thành Máu tối đa: trang bị đỡ đòn hàng đầu trong AAA ARAM."
+ },
+ "overlord_bloodmail": {
+  "nameVi": "Huyết Giáp Chúa Tể",
+  "statsVi": "+450 Máu · +30 SMCK",
+  "effectVi": "Bạo Chúa: Nhận SMCK bằng 2.5% Máu cộng thêm của bạn. Trừng Phạt: Nhận tối đa 10% SMCK tăng thêm dựa trên phần trăm Máu đã mất của bạn."
+ },
+ "radiant_virtue": {
+  "nameVi": "Ngọn Đuốc Thánh Quang",
+  "statsVi": "+300 Máu · +30 Giáp · +30 Kháng phép · +10 Điểm hồi kỹ năng",
+  "effectVi": "Ánh Sáng Dẫn Đường: Khi tung Chiêu cuối bạn sẽ Thăng Hoa, tăng Máu tối đa lên 12.5% trong 9s. Khi đang Thăng Hoa, bạn và đồng minh trong phạm vi 1200 quanh bạn được hồi 10% Máu tối đa của bạn trong suốt thời gian hiệu lực (90). Nội tại Thần Thoại: Tăng cho tất cả trang bị Huyền Thoại khác 75 Máu."
+ },
+ "hollow_radiance": {
+  "nameVi": "Áo Choàng Hắc Quang",
+  "statsVi": "+400 Máu · +40 Kháng phép · +15 Điểm hồi kỹ năng",
+  "effectVi": "Làm bất động kẻ địch để nhận một lá chắn. Kích hoạt để chạy nhanh hơn về phía đối thủ."
+ },
+ "randuin": {
+  "nameVi": "Khiên Băng Randuin",
+  "statsVi": "+400 Máu · +75 Giáp",
+  "effectVi": "Thép Lạnh: Khi trúng Đòn đánh thường, giảm Tốc độ đánh của kẻ tấn công đi 15% và Tốc độ di chuyển đi 10% trong 1 giây. Kích hoạt 60s: Làm chậm kẻ địch gần đó đi 35% trong vài giây."
+ },
+ "boots_berserk": {
+  "nameVi": "Giày Cuồng Sắt",
+  "statsVi": "+45% Tốc độ đánh · +45 Tốc độ di chuyển",
+  "effectVi": "Giày bậc 3 chuyên biệt cho tướng: +45% Tốc độ đánh và +45 Tốc độ di chuyển. Đòn đánh thường hồi 5 Máu, và đánh trúng tướng tăng Tốc độ di chuyển giảm dần."
+ },
+ "boots_ionian": {
+  "nameVi": "Giày Khai Sáng Đỏ",
+  "statsVi": "+25 Điểm hồi kỹ năng · +75% Hồi năng lượng cơ bản · +45 Tốc độ di chuyển",
+  "effectVi": "+25 Điểm hồi kỹ năng, +75% Hồi năng lượng cơ bản, +45 Tốc độ di chuyển và giảm 20% thời gian hồi phép bổ trợ. Hồi máu, tạo lá chắn hoặc tung kỹ năng trúng đích tăng Tốc độ di chuyển."
+ },
+ "boots_mana": {
+  "nameVi": "Giày Pháp Sư Thượng Hạng",
+  "statsVi": "+35 SMPT · +18 Xuyên kháng phép · +8% Xuyên kháng phép · +100% Hồi năng lượng cơ bản · +45 Tốc độ di chuyển",
+  "effectVi": "+35 SMPT, +18 Xuyên kháng phép, +8% Xuyên kháng phép, +100% Hồi năng lượng cơ bản, +45 Tốc độ di chuyển."
+ },
+ "boots_dynamism": {
+  "nameVi": "Giày Nghiền Giáp",
+  "statsVi": "+20 SMCK · +10 Sát lực · +6% Xuyên giáp · +45 Tốc độ di chuyển",
+  "effectVi": "+20 SMCK, +10 Sát lực, +6% Xuyên giáp, +45 Tốc độ di chuyển, cộng thêm +20 Tốc độ di chuyển khi rời giao tranh."
+ },
+ "boots_steel": {
+  "nameVi": "Giày Thép Tiến Công",
+  "statsVi": "+150 Máu · +30 Giáp · +45 Tốc độ di chuyển",
+  "effectVi": "+150 Máu, +30 Giáp, +45 Tốc độ di chuyển. Giảm sát thương từ đòn đánh thường của tướng và tạo một lá chắn vật lý sau khi chịu sát thương vật lý từ tướng."
+ },
+ "boots_mercury": {
+  "nameVi": "Giày Nghiền Xích",
+  "statsVi": "+150 Máu · +30 Kháng phép · +30% Kháng hiệu ứng · +45 Tốc độ di chuyển",
+  "effectVi": "+150 Máu, +30 Kháng phép, +30% Kháng hiệu ứng, +45 Tốc độ di chuyển. Sau khi chịu sát thương phép từ tướng, bạn định kỳ nhận một lá chắn phép."
+ },
+ "boots_glutt": {
+  "nameVi": "Giày Bất Tử",
+  "statsVi": "+45 Tốc độ di chuyển",
+  "effectVi": "+45 Tốc độ di chuyển, SMCK/SMPT thích ứng và Hút máu toàn phần cao. Tham gia hạ gục liên tục cộng dồn thêm Hút máu toàn phần."
+ }
+}

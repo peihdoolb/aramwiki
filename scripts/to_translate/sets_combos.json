@@ -1,0 +1,470 @@
+{
+ "sets": {
+  "kda": {
+   "en": "K/DA Series",
+   "summaryEn": "Generate Prisms through spells, buffs, attacks, movement or stealth. Riot 7.3e confirms Minion bonuses apply."
+  },
+  "minion": {
+   "en": "Minion Series",
+   "summaryEn": "Minion Strike allows summon crits. Minion Rescue refunds remaining cooldown on summon attack hits."
+  },
+  "starguardian": {
+   "en": "Star Guardian Series",
+   "summaryEn": "Allies in the field receive a passive benefit. Incoming damage charges an eight-second bonus; do not take unnecessary hits."
+  },
+  "heartsteel": {
+   "en": "HEARTSTEEL Series",
+   "summaryEn": "Every 100 Steelbuff stacks open a chest. The shop item is not required for this series."
+  },
+  "truedamage": {
+   "en": "True Damage Series",
+   "summaryEn": "Duet grants camouflage. Dual Harmony can trigger Duststorm, but movement alone is not stealth."
+  },
+  "pentakill": {
+   "en": "Rock 'n' Pentakill",
+   "summaryEn": "Darkin Beacon needs a damage-type change. Metal Crown grants stats on ultimate cast. Beacon itself does not heal."
+  },
+  "chromacrash": {
+   "en": "Chromacrash Series",
+   "summaryEn": "Paint triggers vary by card. The zones damage enemies and heal allies. Violet Toxin needs an existing DoT."
+  },
+  "arcade": {
+   "en": "Arcade Pros Series",
+   "summaryEn": "Cards earn Arcade Coins from hits, movement or casting. These are not standard shop gold."
+  },
+  "special": {
+   "en": "Special Mechanics",
+   "summaryEn": "Wild rule-bending cards like Arcane Shadow (80% shadow power in 7.3f!), All in Good Fun (90s CD), Mimicking Sands, and Banana & Microwave."
+  },
+  "sonic_core": {
+   "en": "Sonic Waves 7.3 Core",
+   "summaryEn": "Sonic Waves core augments include Ethereal Weapon, Mystic Punch, Pinnacle of Perfection and the Origin series."
+  },
+  "echo_gale": {
+   "en": "Gale Echo",
+   "summaryEn": "Wild Rift Elemental Echo set focused on attack speed, rapid auto chains, movement charges, and gale bursts."
+  },
+  "echo_mist": {
+   "en": "Mist Echo",
+   "summaryEn": "Distinguish movement triggers from stealth. Neither Disappearing Act nor Veiled Counter grants stealth."
+  },
+  "echo_flame": {
+   "en": "Flame Echo",
+   "summaryEn": "Wild Rift Elemental Echo set rewarding tenacity, shields, multi-target empowered attacks, and CC dives."
+  },
+  "echo_thunder": {
+   "en": "Thunder Echo",
+   "summaryEn": "Wild Rift Elemental Echo set empowering spell chains, lightning marks, mana-burn auras, and ult resets."
+  },
+  "echo_water": {
+   "en": "Water Echo",
+   "summaryEn": "Wild Rift Elemental Echo set scaling healing, shielding, skill CDR on heal, and heal-triggered damage waves."
+  },
+  "echo_earth": {
+   "en": "Earth Echo",
+   "summaryEn": "Wild Rift Elemental Echo set for frontline tanks: massive ult shields, rock walls, knockbacks, and slows."
+  },
+  "blood_pact": {
+   "en": "Blood Pact",
+   "summaryEn": "Low-HP berserker set: burn nearby foes, gain up to +80 AD / +180 AP, +60 resistances, and 60% omnivamp at 3 cards."
+  },
+  "hero_power": {
+   "en": "Champion Power",
+   "summaryEn": "Signature powers borrowed from iconic champions: Bel'Veth voidlings, Gwen mist, Zaahen revive, Senna range, Illaoi tentacles."
+  },
+  "wr_skill": {
+   "en": "Spell & Poke",
+   "summaryEn": "Choose for basic ability range, projectile type and damage-over-time sources."
+  },
+  "wr_attack": {
+   "en": "Attack & Crit",
+   "summaryEn": "Core Wild Rift marksman & on-hit augments: Scoped Weapons, Twice Thrice, Firebrand, Plague Brand, Feather Barrage, Crit Empower."
+  },
+  "wr_defense": {
+   "en": "Tank & CC",
+   "summaryEn": "Core Wild Rift frontline & size augments: Original Heartsteel, Original Titanic, Iron Might, Heavy Hitter, CC Chains, Unbreakable Shield."
+  },
+  "wr_support": {
+   "en": "Heal & Shield",
+   "summaryEn": "Separate healing, shielding and attack-based healing. Check what your kit can actually trigger."
+  },
+  "wr_utility": {
+   "en": "Solo & Utility",
+   "summaryEn": "Check ultimate, item cooldown and size requirements. Use the exact values in your match."
+  }
+ },
+ "combos": {
+  "solo_upgrade_blossoming_dawn": {
+   "en": "Upgrade: Sword of Blossoming Dawn",
+   "descEn": "Attack only when safe. Prefer spell-based healing if you cannot attack or stay attached."
+  },
+  "solo_rhythm_hunter_heartsteel": {
+   "en": "Rhythm Hunter",
+   "descEn": "Collect several marks with one attack. Steelbuff chests do not require the shop item."
+  },
+  "solo_hextech_shrapnel": {
+   "en": "Hextech Shrapnel",
+   "descEn": "Use your normal rotation and check the Shrapnel counter. The additional Pengka Meow interaction is player-reported."
+  },
+  "solo_minion_strike": {
+   "en": "Minion Strike",
+   "descEn": "Keep summons in attack range. Strike enables crits but cannot guarantee them."
+  },
+  "solo_ethereal_weapon": {
+   "en": "Ethereal Weapon",
+   "descEn": "Each ability has a 1s cooldown per target. Repeated ticks of the same spell do not all apply on-hits."
+  },
+  "solo_arcane_shadow": {
+   "en": "Arcane Shadow",
+   "descEn": "Land basic spells often. Treat the repeat as a bonus, not a condition for your next cast."
+  },
+  "solo_darkin_beacon": {
+   "en": "Darkin Beacon",
+   "descEn": "For example, attack as Jax and follow with an empowered W hit. Repeated burns of one type aren’t enough."
+  },
+  "solo_pinnacle_444": {
+   "en": "Pinnacle of Perfection",
+   "descEn": "Check current crit chance before building more. 444% is the damage ceiling."
+  },
+  "solo_mystic_punch": {
+   "en": "Mystic Punch",
+   "descEn": "After your first rotation, attack and check key cooldowns before chasing or retreating."
+  },
+  "solo_kejin_dalao": {
+   "en": "Big Spender",
+   "descEn": "Stay useful in the next fight, then choose a Prismatic that suits your champion and the enemy team."
+  },
+  "solo_chain_reaction": {
+   "en": "Chain Reaction",
+   "descEn": "Hold targets inside the ring for one second after R. A missed lock refunds only half the cooldown."
+  },
+  "solo_back_to_basics": {
+   "en": "Back to Basics",
+   "descEn": "Check whether your team needs your ultimate. Once it’s disabled, skip augments that require casting R."
+  },
+  "solo_origin_lethal_tempo": {
+   "en": "Origin: Lethal Tempo",
+   "descEn": "Stack on the nearest safe target. The ranged triple shot applies on-hits only once."
+  },
+  "solo_duet_stealth": {
+   "en": "Duet",
+   "descEn": "Activate camouflage, find an angle and concentrate true damage during the mark. Native stealth is optional."
+  },
+  "hextech_pengka_bug": {
+   "en": "Hextech Shrapnel × Pengka Meow · Reported, unconfirmed",
+   "descEn": "Pengka charges from poke alone. The extra Shrapnel chain is unconfirmed. Do not reroll for it; check the two counters separately."
+  },
+  "kejin_duet_toxin": {
+   "en": "Big Spender × Violet Toxin",
+   "descEn": "Apply a kit or item DoT before the spell hit. Big Spender alone does not apply a burn."
+  },
+  "duet_dual_harmony": {
+   "en": "Duet × Dual Harmony",
+   "descEn": "Duet and Dual Harmony are both True Damage cards, so holding the pair raises Duet's 2s true-damage repeat mark from 10% to 20% (2s cooldown per target). Since 7.3c, Duet's post-stealth bonus true damage is 60–150 + 50% bonus AD + 20% AP. Dual Harmony (8s cooldown per target) launches two true-damage shuriken on ability or attack hits, triggers movement augments like Duststorm, and feeds true damage into the 2s mark."
+  },
+  "kejin_duet_true_burn": {
+   "en": "Big Spender × Duet",
+   "descEn": "Community loop verified in 7.3h (r/wildrift 1yl6lvo): Big Spender unlocks Diamond-Tipped Spear, whose bonus damage procs off Blaze + Liandry's Torment (3s burn) to feed Duet's 2s true-damage mark (10% → 20% with Dual Harmony, 2s cooldown per target). The 2s detonation then refreshes the 3s burn (3s > 2s per-target cooldown), closing the loop."
+  },
+  "kejin_pyro_burn": {
+   "en": "Big Spender × Battle Arsenal",
+   "descEn": "Check for a damaging item before choosing Battle Arsenal. Unlocking the Big Spender shop alone cannot trigger extra damage."
+  },
+  "kejin_chain_hexbolt": {
+   "en": "Big Spender × Chain Reaction",
+   "descEn": "Keep enemies inside the ring and continue attacking normally. Do not pivot to on-hit items solely for 20 reduced attacks."
+  },
+  "chain_reaction_debris": {
+   "en": "Chain Reaction × Shifting Debris",
+   "descEn": "Use displacement to trigger rocks, then hold enemies in the lock-on ring. Twenty attacks do not imply twenty displacements."
+  },
+  "darkin_premitigation_bug": {
+   "en": "Darkin Beacon × On the Sly",
+   "descEn": "Weave attacks and spells after stealth, landing both physical and magic damage on one target."
+  },
+  "dual_harmony_duststorm_bug": {
+   "en": "Dual Harmony × Duststorm",
+   "descEn": "Trigger shuriken with a spell or attack, then trade during Duststorm’s resist and penetration buff. It is not area damage."
+  },
+  "chaos_morph_mimic_bug": {
+   "en": "Mimicking Sands × Arcane Shadow · Reported, unconfirmed",
+   "descEn": "Take damage to charge the avatar and cast basic spells for Shadow. Copies making more copies are unconfirmed; do not reroll for it."
+  },
+  "kda_minion_prism": {
+   "en": "Main Melody × Minion Strike · Confirmed summon synergy",
+   "descEn": "Land abilities to create Prisms. Riot 7.3e confirms Minion bonuses apply. Strike enables crits, not a guaranteed proc on every hit."
+  },
+  "ethereal_mystic_loop": {
+   "en": "Ethereal Weapon × Mystic Punch",
+   "descEn": "Have an on-hit source before taking Ethereal Weapon. Weave actual attacks for Mystic Punch rather than counting each spell tick."
+  },
+  "bard_73g_meep_gatling": {
+   "en": "Bard · Origin: Lethal Tempo × Ethereal Weapon",
+   "descEn": "Attack from safety → line up Q after a Meep slow → back away when out of Meeps."
+  },
+  "irelia_73g_hybrid_crit": {
+   "en": "Irelia · Pinnacle of Perfection × Mystic Punch",
+   "descEn": "Close on a low minion → mark the target → Q and attack → save a reset to escape."
+  },
+  "heartsteel_atma_juggernaut": {
+   "en": "Rhythm Hunter × Bigger and Bigger",
+   "descEn": "Collect marks during frontline trades and earn health from takedowns. Track Steelbuff and the shop item separately."
+  },
+  "pinnacle_444_crit": {
+   "en": "Pinnacle of Perfection × Fast and Furious",
+   "descEn": "Convert excess crit, then kite with speed after a crit. Neither crits nor maximum damage are guaranteed."
+  },
+  "truedamage_stealth_assassin": {
+   "en": "Duet × On the Sly",
+   "descEn": "Camouflage with Duet, burst within 0.5s of leaving stealth and let the true-damage mark resolve."
+  },
+  "dot_missile_printer": {
+   "en": "Arcane Shadow × Accelerating Sorcery",
+   "descEn": "Stack haste through basic ability hits. Count an extra Arcane Shadow cast only when it triggers."
+  },
+  "pentakill_zero_cd_beacon": {
+   "en": "Darkin Beacon × Crimson Burst",
+   "descEn": "Build stacks with spells and weave physical attacks. Don’t chase through the 4s lockout on the same target."
+  },
+  "back_to_basics_hyper": {
+   "en": "Back to Basics × Stack One Up",
+   "descEn": "Only give up R if your team can afford it. Last-hit minions with Q; hits alone do not stack."
+  },
+  "item_proc_arsenal": {
+   "en": "Battle Arsenal × Hextech Shrapnel",
+   "descEn": "Check item and card counters separately. Pengka Meow is optional; the extra chain is unconfirmed."
+  },
+  "immortal_drain_shield": {
+   "en": "Radiant Vow × Transmissible Agents",
+   "descEn": "Keep allies in the field and cast heals or shields. Sharing reaches one ally; this is not team immunity."
+  },
+  "nasus_73g_q_stack": {
+   "en": "Nasus · Origin: Grasp of the Undying × Bigger and Bigger",
+   "descEn": "Last-hit with Q. When the frontline approaches, slow with W and attack to trigger Grasp. Save R for extended fights."
+  },
+  "shadow_clone_doublecast": {
+   "en": "Arcane Shadow × Main Melody",
+   "descEn": "Land a basic spell for a Prism. Shadow may repeat the spell; do not assume an additional Prism."
+  },
+  "adc_range_kiting_god": {
+   "en": "Origin: Lethal Tempo × Fast and Furious",
+   "descEn": "Stack attacks safely and kite after crits. Ranged triple shots only apply on-hits once."
+  },
+  "arcade_coin_hyperstat": {
+   "en": "Boss Barrage × Rhythm Hunter",
+   "descEn": "Aim automatic fire for coins and attack marked enemies for Steelbuff. Track both resources separately."
+  },
+  "chromacrash_toxin_plague": {
+   "en": "Acid Green × Violet Toxin",
+   "descEn": "Approach to paint, then land an ability on a target taking DoT. Repeated attacks alone are insufficient."
+  },
+  "starguardian_dawn_aura": {
+   "en": "Dark Star Rain × Upgrade: Sword of Blossoming Dawn",
+   "descEn": "Stay in the field with allies and attack safely to convert attack damage into healing."
+  },
+  "kda_concert_singalong": {
+   "en": "Main Melody × Sing With Me",
+   "descEn": "Hit champions or buff allies to generate Prisms. Decide between poke and protection based on ally health."
+  },
+  "heartsteel_remix_poro_titan": {
+   "en": "Red-Blue Remix × Poro Head",
+   "descEn": "Build Steelbuff in sustained fights. Poro Head reduces incoming true damage, not all of it."
+  },
+  "blade_shadow_spellblade": {
+   "en": "Blade and Shadow × The Brutalizer",
+   "descEn": "Dash to summon blades and trade in range. A stationary spell followed by an attack is insufficient."
+  },
+  "veiled_stealth_counter": {
+   "en": "Veiled Counter × Disappearing Act",
+   "descEn": "Three hits can trigger movement effects. Favor a mobile kit for Veiled Counter. Neither card grants stealth."
+  },
+  "chaos_gamba_jackpot": {
+   "en": "All in Good Fun × Boss Barrage",
+   "descEn": "Transform only when the copied kit helps. Barrage earns coins separately; no jackpot is guaranteed."
+  },
+  "ms_drain_fortress": {
+   "en": "Fast and Furious × Mountain Mover",
+   "descEn": "Build Mountain Mover stacks on incoming damage and reposition after a crit. Prefer defense without a reliable crit source."
+  },
+  "arcade_contra_jackpot": {
+   "en": "Boss Barrage × Big Spender",
+   "descEn": "Barrage earns Arcade Coins, not shop gold for Big Spender. Complete your normal core first."
+  },
+  "chain_reaction_spin_storm": {
+   "en": "Chain Reaction × Mystic Punch",
+   "descEn": "After locking on, weave attacks for cooldown refunds. Do not budget 0.8s for each of the 20 reduced hits."
+  },
+  "darkin_drain_mage": {
+   "en": "Darkin Beacon × Metal Crown",
+   "descEn": "Ult when safe, then attack the same target between spells. Beacon isn’t a source of sustain."
+  },
+  "rock_solid_thorn_immortal": {
+   "en": "Rock Solid × Mountain Mover",
+   "descEn": "Build movement stacks on small hits and advance when charged. Avoid taking burst just for stacks."
+  },
+  "solo_eureka": {
+   "en": "Eureka",
+   "descEn": "Stay on your normal AP or bonus AD path. Haste cannot remove mana limits."
+  },
+  "solo_goliath": {
+   "en": "Goliath",
+   "descEn": "Use extra health for close trades. Add resists against the main threat instead of stacking only health."
+  },
+  "solo_cycle_of_life": {
+   "en": "Cycle of Life",
+   "descEn": "Trade spell damage for a personal shield and keep attacking. Healing and overhealing do not generate this shield."
+  },
+  "solo_neverending_encore": {
+   "en": "Neverending Encore",
+   "descEn": "Use rerolls to find compatible augments and collect Steelbuff without forcing a tank build."
+  },
+  "solo_minion_rescue": {
+   "en": "Minion Rescue",
+   "descEn": "Keep pets alive and attacking. Refunds use remaining time, so five hits do not guarantee a reset."
+  },
+  "solo_galestrike": {
+   "en": "Galestrike",
+   "descEn": "Charge the attack from safety and line up enemies. Save a separate gap closer."
+  },
+  "solo_quick_reflexes": {
+   "en": "Quick Reflexes",
+   "descEn": "Spin while enemies are nearby. Ordinary dashes, movement speed and attack speed are not substitutes."
+  },
+  "solo_slow_empower": {
+   "en": "Slow Empower",
+   "descEn": "Maintain a speed lead. Mitigation depends on relative speed, not just landing a slow once."
+  },
+  "solo_soothing_slipstream": {
+   "en": "Soothing Slipstream",
+   "descEn": "Heal or shield a moving ally who can stay near teammates. A dash alone does not trigger this."
+  },
+  "solo_banana_microwave": {
+   "en": "Banana & Microwave",
+   "descEn": "Check the previous champion’s role before transforming. Leave a safe exit before the 20s form ends."
+  },
+  "solo_skilled_sniper": {
+   "en": "Skilled Sniper",
+   "descEn": "Aim when opponents last-hit or are slowed. If they cross the ring, retreat and save crowd control for defense."
+  },
+  "sniper_magic_missile": {
+   "en": "Skilled Sniper × Magic Missile",
+   "descEn": "Land a basic spell outside the ring for the shorter cooldown and longer missile travel. Avoid chasing into the ring."
+  },
+  "sniper_meow_barrage": {
+   "en": "Skilled Sniper × Speed Up! Meow!",
+   "descEn": "Land the faster projectile beyond the ring. A ground-targeted spell may trigger Sniper without counting as a projectile."
+  },
+  "cooldown_speed_meow": {
+   "en": "Cooldown! Meow! × Speed Up! Meow!",
+   "descEn": "Check that your main spells are projectiles. One card improves travel speed and damage; the other grants haste."
+  },
+  "sniper_ethereal_onhit": {
+   "en": "Skilled Sniper × Ethereal Weapon",
+   "descEn": "Recast after a long-range hit, but do not expect the same spell to apply on-hits to that target every 0.5s."
+  },
+  "solo_magic_missile": {
+   "en": "Magic Missile",
+   "descEn": "Hit from distance to improve missile damage. Do not assume each DoT tick creates another volley."
+  },
+  "solo_infernal_conduit": {
+   "en": "Infernal Conduit",
+   "descEn": "Keep landing spells on the same target. Watch cooldowns; item ticks are not extra casts."
+  },
+  "infernal_vulnerability_burn": {
+   "en": "Infernal Conduit × Vulnerability",
+   "descEn": "Maintain burns with sustained spells. Hit accessible targets instead of diving past the frontline."
+  },
+  "solo_jeweled_gauntlet": {
+   "en": "Jeweled Gauntlet",
+   "descEn": "Use reliable spells or heals for crit opportunities. Plan a finisher around non-critical damage."
+  },
+  "jeweled_vulnerability_crit_mage": {
+   "en": "Jeweled Gauntlet × Vulnerability",
+   "descEn": "Distinguish direct ability damage from DoTs. The cards expand crit eligibility, not guaranteed double crits."
+  },
+  "solo_ultimate_revolution": {
+   "en": "Ultimate Revolution",
+   "descEn": "Use the first R to force movement. Wait for escapes or defensive cooldowns before committing the second."
+  },
+  "solo_cant_touch_this": {
+   "en": "Can't Touch This",
+   "descEn": "Time R so damage immunity covers focus fire. You still need to respect crowd control."
+  },
+  "original_heartsteel_apex": {
+   "en": "Original Heartsteel × Apex Inventor",
+   "descEn": "Commit to the Heartsteel item first. Watch the actual charge timer rather than adding the reductions together."
+  },
+  "apex_inventor_proc": {
+   "en": "Apex Inventor",
+   "descEn": "Check for item cooldowns in your core. Item haste does not increase the damage of always-on passives."
+  },
+  "scoped_lethal_tempo": {
+   "en": "Scoped Weapons × Origin: Lethal Tempo",
+   "descEn": "Use extra attack range to stack speed safely. It does not extend spell range for Skilled Sniper."
+  },
+  "twice_thrice_firebrand": {
+   "en": "Twice Thrice × Firebrand",
+   "descEn": "Keep attacking to stack burns. Extra attacks are random and burn damage resolves over five seconds."
+  },
+  "critical_healing_all_for_you": {
+   "en": "Critical Healing × Transmissible Agents",
+   "descEn": "Heal according to missing health and share part of the effect. A healing crit is not a shield crit."
+  },
+  "heart_melody_slipstream": {
+   "en": "Heart Melody × Healing Punch",
+   "descEn": "Space out allied heals and shields to respect the 0.5s Healing Punch trigger interval."
+  },
+  "blood_pact_drain_titan": {
+   "en": "Blood Pact: Supreme × Blood Pact: Scorch",
+   "descEn": "Two cards do not unlock three-piece omnivamp. Add a third Blood Pact card and avoid taking lethal risks."
+  },
+  "original_titanic_heavy": {
+   "en": "Original Titanic Hydra × Heavy Hitter",
+   "descEn": "Spells and attacks cleave for physical damage. Weave attacks for bonus-health true damage, not every spell."
+  },
+  "sniper_pengka": {
+   "en": "Skilled Sniper × Pengka Meow",
+   "descEn": "Use the shorter cooldown for another safe shot outside the ring. Pengka charges by damage, not by hit count."
+  },
+  "prism_dive": {
+   "en": "Main Melody × Minion Dive",
+   "descEn": "Hit champions with abilities to create Prisms. Dive adds physical damage to summon hits; do not count on it creating another Prism."
+  },
+  "burn_then_paint": {
+   "en": "Infernal Conduit × Violet Toxin",
+   "descEn": "Start the burn with one spell. Land the next spell while the target is burning to throw paint. Aim for grouped enemies."
+  },
+  "mist_exit": {
+   "en": "Mist Dagger × On the Sly",
+   "descEn": "Land a spell and check the dagger’s landing spot. Pick it up to gain stealth, then strike within the exit window."
+  },
+  "belveth_ethereal_swarm": {
+   "en": "Power of Bel'Veth × Ethereal Weapon",
+   "descEn": "Low-cooldown ultimates refresh Power of Bel'Veth's 8s Voidling and true-damage window while 25-range Ethereal Weapon lets spells apply on-hit effects (1s per ability per target). Weave basic attacks during the 8s window and add Arcane Onslaught if R mana stacks."
+  },
+  "chain_reaction_levin_storm": {
+   "en": "Chain Reaction × Levin Mastery",
+   "descEn": "Lock grouped enemies inside Chain Reaction's radius-5 ring after R so its 20 rapid attacks arc Levin Mastery lightning and on-hit effects across nearby champions. Play around the 25s base cooldown and 1s lock-on delay."
+  },
+  "yi_blooming_restless": {
+   "en": "Blooming Life × Restless Recovery",
+   "descEn": "Master Yi's AP Meditate drain-tank: R Highlander and Q Alpha Strike cover distance fast enough to proc Restless Recovery (30–90 + 1% max HP per 1,000 distance, which grows with Heartsteel's max HP); W Meditate channels AP-scaling heal ticks under heavy damage reduction; Riftmaker adds AP, omnivamp and ramping bonus damage. Every heal from W, Restless Recovery and omnivamp triggers Blooming Life for 50% of the amount as magic damage to nearby enemies. Spirit Visage is not in the Wild Rift mobile shop, so this build uses Warmog's Armor and Abyssal Mask instead. Counterplay: Grievous Wounds and hard CC to interrupt Meditate."
+  },
+  "vladimir_fun_spell_expert": {
+   "en": "All in Good Fun × Spell Expert",
+   "descEn": "Vladimir's Infinite Possession loop: All in Good Fun is an active Summoner Spell with a 90s base cooldown (since 7.3f), so Spell Expert's Summoner Spell Haste applies directly. +150 (CN) cuts it to 36s (90 / 2.50), +120 (TW) to 40.9s (90 / 2.20), and Crimson Lucidity (the Ionian Boots of Lucidity upgrade) trims it further with its Summoner Spell cooldown reduction. Possess another champion, unload their full ability kit, then bridge the short return-to-body gap with W Sanguine Pool (untargetable) and Q Transfusion heals before possessing again. Counterplay: save hard CC and Grievous Wounds for the roughly 15–20s window right after the possession ends while W is on cooldown."
+  },
+  "bonus_spiritwind_flying_sword": {
+   "en": "Spiritwind Flying Sword Trinity",
+   "descEn": "Red Sword turns ability hits into crit-capable on-hit swords, and extra swords plus Shuttle or Orbit stances multiply the volleys. The Blade Seeker must come first."
+  },
+  "bonus_sword_shuttle_shadow_runner": {
+   "en": "Sword Shuttle × Shadow Footwork",
+   "descEn": "Sword Shuttle's returning sword path counts as a movement trigger, so even champions without a dash get Shadow Runner speed and other dash-triggered augments. The Blade Seeker must come first."
+  },
+  "bonus_anvil_goliath": {
+   "en": "Anvil Specialist × Stat Multiplier",
+   "descEn": "Anvil stacks feed Goliath's percentage health and adaptive force, so every forge is worth more, pushing toward the 40-stack hidden item passives."
+  }
+ }
+}

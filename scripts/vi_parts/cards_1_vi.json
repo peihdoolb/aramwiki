@@ -1,0 +1,422 @@
+{
+ "pengka_meow": {
+  "nameVi": "Pengka Meow",
+  "descVi": "Mỗi 15% Máu tối đa của kẻ địch gây ra sẽ tích 1 tầng năng lượng. Khi đủ 4 tầng, một vòng tròn xuất hiện dưới chân mục tiêu và thả bom gây 60–180 + 60% SMCK cộng thêm + 50% SMPT sát thương phép và làm choáng 0.2s."
+ },
+ "kejin_dalao": {
+  "nameVi": "Đại Gia Chi Tiêu",
+  "descVi": "Mở khóa 1 ô trang bị thêm, các trang bị độc quyền và khả năng mua đồ mọi lúc mọi nơi. Nên hoàn thành trang bị cốt lõi thông thường trước khi tích tiền mua trang bị độc quyền."
+ },
+ "ethereal_weapon": {
+  "nameVi": "Vũ Khí Huyền Ảo",
+  "descVi": "Kỹ năng áp dụng hiệu ứng đòn đánh với hồi chiêu 1s cho mỗi kỹ năng trên mỗi mục tiêu. Tầm ngừng kích hoạt là 25 kể từ bản 7.3g."
+ },
+ "mystic_punch": {
+  "nameVi": "Cú Đấm Huyền Bí",
+  "descVi": "Đòn đánh giảm hồi chiêu của tất cả kỹ năng cơ bản và chiêu cuối đi 0.8s. Kỹ năng đánh trúng không tự động được tính là đòn đánh."
+ },
+ "pinnacle_perfection": {
+  "nameVi": "Đỉnh Cao Hoàn Mỹ",
+  "descVi": "Tỉ lệ chí mạng bị giới hạn ở 44.44%. Phần tỉ lệ vượt mức chuyển hóa theo tỉ lệ 444% thành sát thương chí mạng, tối đa 444%. Giới hạn này không phải lượng cộng thêm tức thì."
+ },
+ "eureka": {
+  "nameVi": "Eureka",
+  "descVi": "Nhận điểm hồi kỹ năng bằng 20% SMCK cộng thêm + 10% SMPT."
+ },
+ "back_to_basics": {
+  "nameVi": "Trở Về Cơ Bản",
+  "descVi": "Vô hiệu hóa chiêu R để đổi lấy thêm 20% sát thương, hồi máu và lá chắn cùng 50 điểm hồi kỹ năng."
+ },
+ "goliath": {
+  "nameVi": "Người Khổng Lồ",
+  "descVi": "Phóng to kích thước và nhận thêm 30% Máu cùng 10% sức mạnh thích ứng."
+ },
+ "cycle_of_life": {
+  "nameVi": "Vòng Tuần Hoàn Sự Sống",
+  "descVi": "Đánh đổi sát thương kỹ năng để lấy lá chắn bản thân bằng 200% lượng sát thương bị giảm. Đòn đánh gây thêm 10% SMPT sát thương phép. Bản CN hiển thị mức đánh đổi 35%; bản ghi TW hiển thị 50%."
+ },
+ "origin_lethal_tempo": {
+  "nameVi": "Khởi Nguyên: Nhịp Độ Chết Người",
+  "descVi": "Đòn đánh cộng dồn tốc độ đánh tối đa 6 tầng. Khi đầy tầng, nhận 25 tầm đánh và phá vỡ giới hạn tốc độ đánh. Đòn đánh tầm xa bắn ra 3 phát gây 36% sát thương mỗi phát nhưng chỉ áp dụng hiệu ứng đòn đánh một lần."
+ },
+ "origin_grasp": {
+  "nameVi": "Khởi Nguyên: Quyền Năng Bất Diệt",
+  "descVi": "Mỗi 3s trong giao tranh, một đòn đánh lên tướng địch sẽ kéo họ lại gần hơn, gây 4% Máu tối đa sát thương phép, hồi lại 4% Máu và cộng vĩnh viễn 10 Máu. Hiệu ứng bị giảm một nửa với tướng đánh xa."
+ },
+ "rhythm_hunter": {
+  "nameVi": "Thợ Săn Nhịp Điệu",
+  "descVi": "Đánh dấu kẻ địch gần đó mỗi 1.5s, tối đa 4 dấu ấn. Tấn công mục tiêu bị đánh dấu để nhận 6 tầng Steelbuff mỗi dấu ấn. Mở một rương khi đạt 100 tầng."
+ },
+ "neverending_encore": {
+  "nameVi": "Màn Tái Diễn Bất Tận",
+  "descVi": "Nhận 10 lượt đổi; dùng hoặc bỏ qua một lượt sẽ nhận 30 tầng Steelbuff. Chọn thẻ này từ vòng 5 sẽ nhận ngay 180 tầng."
+ },
+ "red_blue_remix": {
+  "nameVi": "Phối Khí Đỏ-Xanh",
+  "descVi": "Nhận 2 tầng Steelbuff mỗi 5s và 2 tầng cho mỗi 10% Máu tối đa của tướng địch gây ra. Bản 7.3d giới hạn ở 75 tầng mỗi phút. Mở một rương mỗi 100 tầng."
+ },
+ "duet": {
+  "nameVi": "Song Ca",
+  "descVi": "Kích hoạt để ngụy trang và cộng thêm sát thương chuẩn vào đòn đánh tiếp theo. Dấu ấn sẽ lặp lại 10/20/50/100% sát thương chuẩn đã gây ra trong 2s với 1/2/3/4 thẻ Sát Thương Chuẩn. Hồi chiêu: 2s mỗi mục tiêu."
+ },
+ "on_the_sly": {
+  "nameVi": "Lén Lút",
+  "descVi": "Gây thêm 20% sát thương chuẩn khi đang tàng hình. Bản 7.3c kéo dài thời gian hiệu lực sau khi hết tàng hình lên 0.5s và tính theo sát thương trước khi giảm trừ."
+ },
+ "dual_harmony": {
+  "nameVi": "Song Điệu Hòa Hợp",
+  "descVi": "Đòn đánh hoặc kỹ năng trúng địch sẽ phóng ra 2 phi tiêu. Đòn trúng gây sát thương chuẩn và có thể kích hoạt các hiệu ứng di chuyển. Hồi chiêu: 8s mỗi mục tiêu."
+ },
+ "disappearing_act": {
+  "nameVi": "Màn Ảo Thuật Biến Mất",
+  "descVi": "3 đòn đánh gây thêm sát thương vật lý, áp dụng hiệu ứng đòn đánh và kích hoạt các hiệu ứng di chuyển. Không cho khả năng tàng hình."
+ },
+ "darkin_beacon": {
+  "nameVi": "Ngọn Hải Đăng Darkin",
+  "descVi": "Đánh dấu mục tiêu, sau đó đánh trúng bằng loại sát thương khác để gây thêm sát thương chuẩn bằng 12% sát thương trước khi giảm trừ của đòn kích hoạt (mô tả CN). Không có hồi máu."
+ },
+ "metal_crown": {
+  "nameVi": "Vương Miện Kim Loại",
+  "descVi": "Thi triển R sẽ tăng chỉ số tấn công, Giáp/Kháng phép và Máu trong 7s. Hạ gục/Hỗ trợ trong thời gian đó sẽ làm mới hiệu ứng và cộng chỉ số vĩnh viễn. Hồi chiêu: 20s."
+ },
+ "crimson_burst": {
+  "nameVi": "Bộc Phá Đỏ Thẫm",
+  "descVi": "3 lần trúng kỹ năng kích hoạt một vụ nổ sơn. Mục tiêu đó không thể nhận thêm tầng trong 4s. Sơn gây sát thương cho kẻ địch và hồi máu cho đồng minh."
+ },
+ "main_melody": {
+  "nameVi": "Giai Điệu Chính",
+  "descVi": "Dùng kỹ năng trúng tướng địch sẽ tạo ra một Lăng Kính. Đòn va chạm đầu tiên tỏa ra 50% sát thương xung quanh. Giữ tối đa 6 cái; phần dư sẽ tấn công ngay lập tức."
+ },
+ "sing_with_me": {
+  "nameVi": "Hát Cùng Tôi",
+  "descVi": "Cường hóa đồng minh sẽ triệu hồi Lăng Kính. Đòn trúng tạo lá chắn bằng 5% Máu cơ bản và tăng 15% tốc độ di chuyển; khi đã có lá chắn, hồi 2% Máu đã mất cho đồng minh."
+ },
+ "radiant_vow": {
+  "nameVi": "Lời Thề Rực Sáng",
+  "descVi": "Vùng hào quang tạo lá chắn cho đồng minh mỗi 3s. Sát thương nhận vào tích lũy 8s chặn sát thương cố định: 10–30 + 2,000% sức mạnh hồi máu và lá chắn, không phải miễn nhiễm theo phần trăm."
+ },
+ "star_rain": {
+  "nameVi": "Mưa Sao Hắc Ám",
+  "descVi": "Đồng minh trong vùng được giảm 1s hồi chiêu mỗi 3s. Sát thương nhận vào kích hoạt cửa sổ 8s, trong đó khi gây sát thương sẽ triệu hồi thiên thạch mỗi giây một lần."
+ },
+ "minion_strike": {
+  "nameVi": "Đòn Đánh Triệu Hồi",
+  "descVi": "Nhận 40% tỉ lệ chí mạng và cho phép sát thương từ vật triệu hồi có thể chí mạng. Đòn chí mạng không được đảm bảo chắc chắn."
+ },
+ "minion_rescue": {
+  "nameVi": "Giải Cứu Triệu Hồi",
+  "descVi": "Đòn đánh của vật triệu hồi trúng địch giảm 20% hồi chiêu kỹ năng còn lại, không phải giảm 20 giây."
+ },
+ "acid_green": {
+  "nameVi": "Xanh Axit",
+  "descVi": "Tiến lại gần tướng địch cộng dồn tốc độ. Ném sơn vào kẻ địch mỗi mục tiêu một lần sau mỗi 8s. Vùng sơn gây sát thương cho kẻ địch và hồi máu cho đồng minh."
+ },
+ "violet_toxin": {
+  "nameVi": "Độc Tố Tím",
+  "descVi": "Gây sát thương kỹ năng lên tướng địch đang chịu sát thương theo thời gian để ném sơn. Sơn gây sát thương phép và lan truyền hiệu ứng sát thương theo thời gian giữa 2 kẻ địch ngẫu nhiên trúng phải."
+ },
+ "boss_barrage": {
+  "nameVi": "Mưa Đạn Trùm Cuối",
+  "descVi": "Tự động bắn năng lượng về phía kẻ địch mỗi 3s. Đòn trúng kiếm được Xu Arcade và trúng tướng địch sẽ cộng dồn sức mạnh thích ứng."
+ },
+ "arcane_shadow": {
+  "nameVi": "Bóng Ma Bí Thuật",
+  "descVi": "Kỹ năng cơ bản trúng tướng địch hoặc hồi máu/tạo lá chắn cho đồng minh có 30% tỉ lệ lặp lại kỹ năng với 80% sát thương, hồi máu hoặc lá chắn."
+ },
+ "all_in_good_fun": {
+  "nameVi": "Vui Là Chính",
+  "descVi": "Chủ động biến hình thành tướng khác và tặng thưởng cho họ. Bản 7.3f giảm hồi chiêu xuống còn 90s."
+ },
+ "mimicking_sands": {
+  "nameVi": "Cát Mô Phỏng",
+  "descVi": "Nhận sát thương tích lũy một phân thân sao chép kỹ năng của bạn và chia sẻ 50% sát thương trong tối đa 10s. Phân thân nhận sát thương gấp đôi và gây một nửa sát thương. Hồi chiêu: 20s."
+ },
+ "banana_microwave": {
+  "nameVi": "Chuối & Lò Vi Sóng",
+  "descVi": "Biến hình thành vị tướng ở trận đấu trước của bạn trong 20s. Hồi chiêu: 90s."
+ },
+ "accelerating_sorcery": {
+  "nameVi": "Phép Thuật Gia Tốc",
+  "descVi": "Kỹ năng trúng tướng địch cộng dồn điểm hồi kỹ năng tối đa 66 tầng (2.5 mỗi tầng trong ảnh chụp CN, 1.5 trong tham chiếu TW). Khi chết sẽ giữ lại một nửa số tầng dự trữ. Mỗi đòn trúng mới hồi thêm 1 tầng phụ cho đến khi hết dự trữ."
+ },
+ "battle_arsenal": {
+  "nameVi": "Kho Vũ Khí Chiến Đấu",
+  "descVi": "Sát thương trang bị có 60% tỉ lệ kích hoạt lại lần nữa. Lỗi kích hoạt đồng thời cho nhiều người chơi đã được sửa ở bản 7.3f."
+ },
+ "hextech_shrapnel": {
+  "nameVi": "Mảnh Vỡ Hextech",
+  "descVi": "Chuyển hóa một nửa sát thương sang loại sát thương khác. Chỉ phần sát thương được chuyển hóa nhận thêm 50% sát thương."
+ },
+ "blade_and_shadow": {
+  "nameVi": "Kiếm Và Bóng",
+  "descVi": "Sau khi lướt, 3 lưỡi kiếm tự tìm đến kẻ địch gần đó. Các đòn trúng liên tiếp lên cùng một mục tiêu bị giảm 50% sát thương."
+ },
+ "duststorm": {
+  "nameVi": "Bão Cát",
+  "descVi": "Lướt sẽ nhận 20 Giáp, 20 Kháng phép và 10% xuyên kép trong 6s. Hạ gục sẽ tăng vĩnh viễn hiệu ứng thêm 5%."
+ },
+ "fast_and_furious": {
+  "nameVi": "Nhanh Và Nguy Hiểm",
+  "descVi": "Đòn chí mạng tăng 25% tốc độ di chuyển và tốc độ đánh trong 2.5s."
+ },
+ "bigger_and_bigger": {
+  "nameVi": "Càng Lúc Càng To",
+  "descVi": "Tăng 20% kích thước và nhận 400 Máu cộng thêm. Mỗi lần Hạ gục/Hỗ trợ cộng thêm 0.8% kích thước và 30 Máu."
+ },
+ "quick_reflexes": {
+  "nameVi": "Phản Xạ Nhanh",
+  "descVi": "Xoay người hoặc dùng kỹ năng xoay sẽ nhận 20% giảm sát thương và bắn tên lửa xung quanh gây 2% Máu tối đa của mục tiêu sát thương phép, đồng thời hồi 0.6% Máu tối đa của bạn."
+ },
+ "galestrike": {
+  "nameVi": "Bão Kích",
+  "descVi": "Kéo nút đánh thường để tụ lực một đòn đánh theo đường thẳng tầm 9. Mỗi giai đoạn tụ thêm 0.6s cộng thêm 30% SMCK, tối đa 4 giai đoạn. Đây không phải kỹ năng lướt."
+ },
+ "stack_one_up": {
+  "nameVi": "Cộng Dồn Chiêu Một",
+  "descVi": "Kết liễu lính hoặc tướng bằng kỹ năng 1 để cộng vĩnh viễn +12 sát thương cho kỹ năng đó mỗi tầng. Bản 7.3a tách riêng hồi chiêu sát thương khỏi việc cộng dồn. Chỉ đánh trúng sẽ không cộng tầng."
+ },
+ "upgrade_blossoming_dawn": {
+  "nameVi": "Nâng Cấp: Kiếm Bình Minh Nở Rộ",
+  "descVi": "Hy sinh 50% SMCK để hồi máu cho đồng minh bằng 300% lượng bị mất. Chỉ dùng kỹ năng sẽ không được tính là đòn đánh."
+ },
+ "soothing_slipstream": {
+  "nameVi": "Dòng Chảy Dịu Êm",
+  "descVi": "Hồi máu hoặc tạo lá chắn tăng 25% tốc độ di chuyển. Trong 5s, mục tiêu đang di chuyển hồi cho đồng minh gần đó 1% Máu tối đa mỗi đợt (mỗi 1s trong ảnh chụp CN, 0.75s trong tham chiếu TW). Hồi chiêu: 8s."
+ },
+ "poro_head": {
+  "nameVi": "Đầu Poro",
+  "descVi": "Giảm sát thương nhận vào đi 3–12 theo cấp độ và giảm 40% sát thương chuẩn nhận vào."
+ },
+ "the_brutalizer": {
+  "nameVi": "Gậy Hung Ác",
+  "descVi": "Thu nhỏ kích thước và nhận 10 xuyên giáp, 10 xuyên kháng phép và 30 sức mạnh thích ứng kể từ bản 7.3f."
+ },
+ "transmissible_agents": {
+  "nameVi": "Tác Nhân Lây Lan",
+  "descVi": "Thi triển hồi máu hoặc lá chắn sẽ chia sẻ 40% hiệu ứng đó cho một tướng đồng minh. Đây không phải mức tăng chung 40% cho toàn bộ hồi máu và lá chắn."
+ },
+ "veiled_counter": {
+  "nameVi": "Phản Đòn Ẩn Mình",
+  "descVi": "Lướt sẽ giảm 15% sát thương đòn đánh nhận vào trong 3s và gây sát thương vật lý xung quanh bạn mỗi 0.75s."
+ },
+ "chain_reaction": {
+  "nameVi": "Phản Ứng Dây Chuyền",
+  "descVi": "Thi triển R tạo một vòng tròn bán kính 5 quanh bạn hoặc mục tiêu trúng R trong vòng 1s. Sau 1s, kẻ địch bên trong bị đánh dấu cho 20 đòn đánh với 10% sát thương mỗi đòn. Đánh trượt sẽ hoàn lại 50% thời gian hồi chiêu 25s."
+ },
+ "shifting_debris": {
+  "nameVi": "Đất Đá Dịch Chuyển",
+  "descVi": "Kẻ địch lướt, hất tung hoặc bị dịch chuyển trong phạm vi 15 sẽ phóng ra tảng đá gây sát thương vật lý diện rộng, bao gồm 2% Máu tối đa của mục tiêu."
+ },
+ "rock_solid": {
+  "nameVi": "Vững Như Bàn Thạch",
+  "descVi": "Miễn nhiễm làm chậm và nhận 20% kháng hiệu ứng. Giảm sát thương vật lý và sát thương phép đi 3.5–10.5 theo cấp độ."
+ },
+ "slow_empower": {
+  "nameVi": "Làm Chậm Cường Hóa",
+  "descVi": "Nhận 2 Giáp và Kháng phép cho mỗi 10 tốc độ di chuyển cộng thêm. Với mỗi 1% bị làm chậm của mục tiêu, chúng gây ít hơn 0.3% sát thương lên bạn."
+ },
+ "mountain_mover": {
+  "nameVi": "Dời Non Lấp Biển",
+  "descVi": "Nhận sát thương cộng dồn 2% tốc độ di chuyển trong 8s, tối đa 10 tầng. Khi đầy tầng, miễn nhiễm khống chế, chặn đường đạn và đẩy lùi kẻ địch gần đó trong 4s."
+ },
+ "bloodline_champion": {
+  "nameVi": "Quán Quân Huyết Thống",
+  "descVi": "Mỗi kỹ năng trúng tướng địch tăng 0.8% sức mạnh hồi máu và lá chắn cùng 0.4% sát thương kỹ năng và lõi nâng cấp trong 20s, tối đa 50 tầng."
+ },
+ "gale_flashstep": {
+  "nameVi": "Bước Lướt Cuồng Phong",
+  "descVi": "Sau 3 đòn đánh, đòn tiếp theo bùng nổ tốc độ, tăng 15% tốc độ đánh trong 2s và giảm 50% hồi chiêu chiêu W."
+ },
+ "true_damage_mark": {
+  "nameVi": "Dấu Ấn Sát Thương Chuẩn",
+  "descVi": "Đòn đánh đánh dấu kẻ địch trong 3s. Các đòn đánh tiếp theo gây thêm sát thương chuẩn lên các mục tiêu bị đánh dấu, tỉ lệ theo số lượng dấu ấn. Hồi chiêu: 0.5s. Ảnh chụp CN ghi 10% SMCK + 2% Máu tối đa; tham chiếu TW ghi 4% SMCK + 0.4% Máu tối đa."
+ },
+ "whirlwind_counter": {
+  "nameVi": "Phản Đòn Lốc Xoáy",
+  "descVi": "Nhận 20% kháng hiệu ứng. Đồng minh gần đó bị bất động sẽ nhận lá chắn bằng 5% Máu và kích hoạt một tên lửa phản công."
+ },
+ "alliance_protocol": {
+  "nameVi": "Giao Thức Liên Minh",
+  "descVi": "Tích năng lượng bằng kỹ năng và đòn đánh. Đòn đánh đã tích đủ sẽ làm mới các kỹ năng cơ bản và tạo ra một vùng. Ảnh chụp CN hiển thị vùng tồn tại 4s và hồi chiêu 0.5s cho các kỹ năng cơ bản trúng bên trong. Tham chiếu TW thay vào đó ghi nhận kích hoạt nâng cấp chiêu cuối, gây thêm 15% sát thương và giảm 15% sát thương nhận vào trước kẻ địch bên trong."
+ },
+ "healing_punch": {
+  "nameVi": "Cú Đấm Hồi Phục",
+  "descVi": "Hồi máu hoặc tạo lá chắn cho đồng minh giảm hồi chiêu kỹ năng cơ bản đi 0.5s, tối đa một lần mỗi 0.5s."
+ },
+ "crit_surge": {
+  "nameVi": "Bộc Phát Chí Mạng",
+  "descVi": "Đòn chí mạng giảm 2s hồi chiêu trang bị. Bản CN cũng ghi giảm 1s hồi chiêu phép bổ trợ; bản ghi TW ghi là kỹ năng."
+ },
+ "extreme_healing": {
+  "nameVi": "Hồi Phục Cực Hạn",
+  "descVi": "Hồi máu hoặc tạo lá chắn cộng dồn vĩnh viễn sức mạnh hồi máu và lá chắn. CN: 5% cộng 0.3% mỗi lần kích hoạt. Bản ghi TW: 10% cộng 0.4%."
+ },
+ "quicksand_devour": {
+  "nameVi": "Cát Lún Nuốt Chửng",
+  "descVi": "Thi triển R nhận lá chắn bằng 40% Máu tối đa, tăng 30% kích thước và làm chậm kẻ địch gần đó 35%. Thời lượng và hồi chiêu: 8s."
+ },
+ "thunder_strike_echo": {
+  "nameVi": "Sấm Sét Giáng Thế",
+  "descVi": "Tăng kích thước cùng 40 SMPT, Giáp và Kháng phép. Thi triển R nhận thêm Máu và Giáp/Kháng phép tỉ lệ theo SMPT trong 12s."
+ },
+ "healing_winds": {
+  "nameVi": "Ngọn Gió Hồi Phục",
+  "descVi": "Khởi đầu với 15% hút máu vật lý, sau đó cộng dồn 1% mỗi đòn đánh lên tướng địch, tối đa 40 tầng."
+ },
+ "brutal_support": {
+  "nameVi": "Hỗ Trợ Hung Bạo",
+  "descVi": "Nhận 50 tầm đánh và 10% sức mạnh hồi máu và lá chắn. Mỗi 1% chỉ số đó cho 4% tốc độ đánh và 2% SMCK trên đòn đánh."
+ },
+ "froststar_wish": {
+  "nameVi": "Ước Nguyện Sao Băng",
+  "descVi": "Hồi máu hoặc tạo lá chắn cho đồng minh thấp máu dưới 50% sẽ hồi 1.5% Máu mỗi giây trong 10s. Hồi chiêu: 20s mỗi đồng minh."
+ },
+ "blood_pact_armor": {
+  "nameVi": "Huyết Ước: Giáp",
+  "descVi": "Nhận 20 điểm hồi trang bị và 10% kháng hiệu ứng. Cả hai tăng theo Máu đã mất, đạt đỉnh ở mức 20% Máu."
+ },
+ "mutated_dash": {
+  "nameVi": "Cú Lướt Đột Biến",
+  "descVi": "Biến một kỹ năng không định hướng đủ điều kiện thành kỹ năng lướt định hướng với thêm 40 điểm hồi kỹ năng."
+ },
+ "blood_pact_supreme": {
+  "nameVi": "Huyết Ước: Tối Thượng",
+  "descVi": "Khi ở gần tướng địch, tiêu hao 0.5% Máu hiện tại mỗi giây để gây 3% Máu tối đa của mục tiêu sát thương phép. Với 3 thẻ Huyết Ước, mỗi 10% Máu đã mất cho 7% hút máu toàn phần, tối đa 60%."
+ },
+ "iron_might": {
+  "nameVi": "Sức Mạnh Sắt Thép",
+  "descVi": "Giáp và Kháng phép cho tối đa 150 điểm hồi kỹ năng và 100% kích thước cộng thêm."
+ },
+ "quick_cooldown": {
+  "nameVi": "Hồi Chiêu Nhanh",
+  "descVi": "Giảm tất cả hồi chiêu của tướng đi 0.75s với mỗi tướng địch gần đó đang chịu sát thương theo thời gian, một lần mỗi 1.5s."
+ },
+ "empowered_cc": {
+  "nameVi": "Khống Chế Cường Hóa",
+  "descVi": "Gây hiệu ứng khống chế cộng vĩnh viễn 1% sức mạnh hồi máu và lá chắn cùng Máu tối đa tỉ lệ theo chỉ số đó."
+ },
+ "arcane_onslaught": {
+  "nameVi": "Bí Thuật Công Phá",
+  "descVi": "Hồi máu bằng gấp đôi lượng năng lượng đã tiêu hao. Đòn đánh hồi lại 8 + 2.5% năng lượng đã mất."
+ },
+ "critical_healing": {
+  "nameVi": "Hồi Máu Chí Mạng",
+  "descVi": "Hồi máu có thể chí mạng ở mức cơ bản 140%. Khởi đầu với 50% tỉ lệ hồi máu chí mạng, tăng theo sức mạnh hồi máu và lá chắn."
+ },
+ "power_belveth": {
+  "nameVi": "Sức Mạnh Của Bel'Veth",
+  "descVi": "Trong 8s sau khi dùng R, các cặp đòn đánh liên tiếp gây sát thương chuẩn cộng dồn và triệu hồi Cá Hư Không. Hạ gục/Hỗ trợ sẽ tăng kích thước và sát thương cho chúng."
+ },
+ "power_gwen": {
+  "nameVi": "Sức Mạnh Của Gwen",
+  "descVi": "Sát thương tầm xa kích hoạt màn sương tồn tại 4s bảo vệ đồng minh khỏi bị kẻ địch bên ngoài chọn làm mục tiêu. Hồi chiêu: 20s. Đây không phải tàng hình."
+ },
+ "power_zaahen": {
+  "nameVi": "Sức Mạnh Của Zaahen",
+  "descVi": "Đòn trúng cộng dồn SMCK tối đa 15 tầng. Chỉ khi đầy tầng, sát thương chí tử mới kích hoạt 4s ngưng đọng rồi hồi sinh với 25–50% Máu. Hồi chiêu: 60s."
+ },
+ "power_senna": {
+  "nameVi": "Sức Mạnh Của Senna",
+  "descVi": "Thu thập linh hồn kẻ địch ngã xuống để nhận tầm đánh vĩnh viễn. Mô tả CN ghi 3 mỗi linh hồn; bản ghi TW ghi 4."
+ },
+ "power_illaoi": {
+  "nameVi": "Sức Mạnh Của Illaoi",
+  "descVi": "4 đòn đánh lên tướng địch sẽ triệu hồi 1 xúc tu, tối đa 5 xúc tu. Tiếp tục tấn công để ra lệnh đập xuống. Di chuyển quá xa sẽ khiến xúc tu biến mất."
+ },
+ "hex_therapy": {
+  "nameVi": "Liệu Pháp Hextech",
+  "descVi": "Hồi máu và tạo lá chắn tích tối đa 8 tầng để bắn tia gây 1.5% Máu tối đa của mục tiêu sát thương phép lên kẻ địch gần đó."
+ },
+ "healing_wave": {
+  "nameVi": "Sóng Hồi Phục",
+  "descVi": "Hồi máu hoặc tạo lá chắn phát ra sát thương phép diện rộng có thể chí mạng và áp dụng hiệu ứng đòn đánh. Rìa ngoài gây sát thương gấp đôi."
+ },
+ "combo_heal": {
+  "nameVi": "Combo Hồi Phục",
+  "descVi": "Sau khi hồi máu hoặc tạo lá chắn, đòn đánh tiếp theo làm chậm và lộ diện trong 3s, sau đó tạo một lực kéo vào tâm sau một khoảng trễ."
+ },
+ "fade_into_mist": {
+  "nameVi": "Tan Vào Sương Mù",
+  "descVi": "Chặn một hiệu ứng khống chế mỗi 12s và trở nên không thể ngăn cản trong 2s. Lướt giảm 1s hồi chiêu R và 3s hồi chiêu hiệu ứng này. Không phải tàng hình."
+ },
+ "mist_dagger": {
+  "nameVi": "Dao Găm Sương Mù",
+  "descVi": "Kỹ năng trả về một dao găm khi đánh trúng. Nhặt dao găm gây sát thương phép diện rộng, cho 0.5s tàng hình và giảm 2s hồi chiêu Q."
+ },
+ "samadhi_wind": {
+  "nameVi": "Gió Tam Muội",
+  "descVi": "Di chuyển và tấn công để đạt 40 năng lượng. Đòn đánh tiếp theo tạo vùng tồn tại 5s gây sát thương chí mạng và kéo vào tâm mỗi giây."
+ },
+ "disaster_chain": {
+  "nameVi": "Chuỗi Tai Họa",
+  "descVi": "Kỹ năng trúng tướng địch để lại dấu ấn tồn tại 6s. Tia sét giữa 2 dấu ấn gây sát thương cho kẻ địch dọc đường và cho sức mạnh thích ứng."
+ },
+ "disaster_call": {
+  "nameVi": "Tiếng Gọi Tai Họa",
+  "descVi": "3 dấu ấn kỹ năng trên một tướng địch kích hoạt sét diện rộng và đánh dấu các tướng địch khác trúng phải."
+ },
+ "stone_crusher": {
+  "nameVi": "Kẻ Nghiền Đá",
+  "descVi": "Đòn đánh đầu tiên sau khi lướt sẽ ném một chiếc búa. Khi búa quay về 1s sau sẽ gây sát thương và đẩy lùi kẻ địch."
+ },
+ "solid_wall": {
+  "nameVi": "Bức Tường Vững Chắc",
+  "descVi": "Đòn trúng từ tướng địch trong phạm vi 7 có 20% tỉ lệ tạo ra một tảng đá giữa hai bên, gây sát thương vật lý và làm chậm 35% trong 3s."
+ },
+ "unrivaled_dance": {
+  "nameVi": "Điệu Nhảy Vô Song",
+  "descVi": "Giảm mạnh năng lượng tiêu hao của kỹ năng. Khi ở gần kẻ địch, tiêu hao 5% năng lượng mỗi giây để gây 2% Máu tối đa của mục tiêu sát thương phép. Dừng lại và hồi năng lượng khi năng lượng thấp hoặc rời xa địch."
+ },
+ "flame_mail": {
+  "nameVi": "Giáp Lửa",
+  "descVi": "Khi nhận lá chắn gần kẻ địch sẽ tạo một vùng kháng chịu trong 2s. Khi kết thúc sẽ kéo kẻ địch lại và cộng vĩnh viễn 6 Máu cho mỗi kẻ địch bị kéo."
+ },
+ "flame_thrust": {
+  "nameVi": "Đâm Lửa",
+  "descVi": "Sau khi làm bất động hoặc sa lầy, đòn đánh tiếp theo khiến bạn không thể bị chọn làm mục tiêu, đánh trúng tối đa 8 kẻ địch gần đó và hồi 50% sát thương gây ra."
+ },
+ "triple_helix": {
+  "nameVi": "Xoắn Ốc Ba",
+  "descVi": "Đòn đánh đầu tiên sau khi thi triển kỹ năng đánh trúng thêm 3 kẻ địch với 100% SMCK."
+ },
+ "adaptive_transform": {
+  "nameVi": "Chuyển Hóa Thích Ứng",
+  "descVi": "Chọn hướng chuyển đổi: SMCK cộng thêm sang SMPT hoặc SMPT sang SMCK."
+ },
+ "light_em_up": {
+  "nameVi": "Thắp Sáng Lên",
+  "descVi": "Mỗi đòn đánh thứ 4 lên tướng địch gây sát thương phép diện rộng và bùng nổ tốc độ di chuyển trong 3s."
+ },
+ "charged_shot": {
+  "nameVi": "Phát Bắn Tích Điện",
+  "descVi": "Di chuyển, tấn công hoặc thi triển kỹ năng để tích điện. Đòn đánh tiếp theo được tăng tầm đánh và tốc độ, hồi Máu và tài nguyên, giảm hồi chiêu trang bị và bắn tên lửa."
+ },
+ "skilled_sniper": {
+  "nameVi": "Xạ Thủ Thiện Xạ",
+  "descVi": "Đánh trúng kẻ địch ngoài vòng bằng kỹ năng cơ bản sẽ đặt hồi chiêu kỹ năng đó về 0.5s và giảm hồi chiêu chiêu cuối đi 0.5s. Đòn đánh thường không được tính."
+ },
+ "blade_call": {
+  "nameVi": "Triệu Hồi Lưỡi Kiếm",
+  "descVi": "Kỹ năng gây sát thương hoặc đòn đánh cường hóa lên tướng địch sẽ triệu hồi lưỡi kiếm gây sát thương vật lý diện rộng bao gồm 6% Máu tối đa và áp dụng hiệu ứng đòn đánh. Hồi chiêu: 6s mỗi tướng."
+ },
+ "sonic_impact": {
+  "nameVi": "Va Chạm Siêu Thanh",
+  "descVi": "Đòn đánh gây thêm sát thương thích ứng bằng 15% tốc độ di chuyển hiện tại."
+ },
+ "earthwake": {
+  "nameVi": "Địa Chấn",
+  "descVi": "Kỹ năng di chuyển để lại một vệt phát nổ sau 1s, gây sát thương vật lý, làm chậm kẻ địch và tăng tốc độ khi trúng đích."
+ },
+ "speed_up_meow": {
+  "nameVi": "Tăng Tốc! Meow!",
+  "descVi": "Đường đạn tăng 50% tốc độ bay và 20% sát thương. Hiệu ứng không áp dụng cho kỹ năng không phải đường đạn."
+ },
+ "giant_slayer": {
+  "nameVi": "Diệt Khổng Lồ",
+  "descVi": "Thu nhỏ 20% và tăng 20% tốc độ. Gây thêm 5–15% sát thương lên kẻ địch lớn hơn. Các hiệu ứng phóng to trở thành hiệu ứng thu nhỏ."
+ },
+ "mad_scientist": {
+  "nameVi": "Nhà Khoa Học Điên",
+  "descVi": "Thu nhỏ 20% và nhận 15% tốc độ di chuyển cùng 20 điểm hồi kỹ năng."
+ }
+}

@@ -1,0 +1,422 @@
+{
+ "pengka_meow": {
+  "en": "Pengka Meow",
+  "descEn": "Each 15% of enemy max health dealt earns one charge. At four, a circle at the target drops bombs for 60–180 + 60% bonus AD + 50% AP magic damage and a 0.2s stun."
+ },
+ "kejin_dalao": {
+  "en": "Big Spender",
+  "descEn": "Unlock an extra slot, exclusive items and shopping anywhere. Finish a regular core item before saving for an exclusive one."
+ },
+ "ethereal_weapon": {
+  "en": "Ethereal Weapon",
+  "descEn": "Abilities apply on-hit effects with a 1s cooldown per ability per target. Deactivation range is 25 as of 7.3g."
+ },
+ "mystic_punch": {
+  "en": "Mystic Punch",
+  "descEn": "Attacks reduce all basic and ultimate cooldowns by 0.8s. A spell hit is not automatically an attack."
+ },
+ "pinnacle_perfection": {
+  "en": "Pinnacle of Perfection",
+  "descEn": "Crit chance caps at 44.44%. Excess chance converts at a 444% ratio into crit damage, capped at 444%. The cap is not an instant bonus."
+ },
+ "eureka": {
+  "en": "Eureka",
+  "descEn": "Gain ability haste equal to 20% of bonus AD plus 10% of AP."
+ },
+ "back_to_basics": {
+  "en": "Back to Basics",
+  "descEn": "Disables R in return for 20% more damage, healing and shielding and 50 ability haste."
+ },
+ "goliath": {
+  "en": "Goliath",
+  "descEn": "Grow larger and gain 30% additional health and 10% adaptive force."
+ },
+ "cycle_of_life": {
+  "en": "Cycle of Life",
+  "descEn": "Trade spell damage for a personal shield equal to 200% of the damage lost. Attacks add 10% AP magic damage. CN shows a 35% trade; the TW capture shows 50%."
+ },
+ "origin_lethal_tempo": {
+  "en": "Origin: Lethal Tempo",
+  "descEn": "Attacks stack speed up to six times. At full stacks gain 25 range and break the attack speed cap. Ranged attacks fire three 36% shots but apply on-hit effects only once."
+ },
+ "origin_grasp": {
+  "en": "Origin: Grasp of the Undying",
+  "descEn": "Every 3s in combat, an attack on a champion pulls them closer, deals 4% max health magic damage, heals 4% and adds 10 permanent health. Ranged effects are halved."
+ },
+ "rhythm_hunter": {
+  "en": "Rhythm Hunter",
+  "descEn": "Mark nearby enemies every 1.5s, up to four marks. Attack a marked target for six Steelbuff stacks per mark. Open a chest at 100."
+ },
+ "neverending_encore": {
+  "en": "Neverending Encore",
+  "descEn": "Grants ten rerolls; using or giving one up grants 30 Steelbuff stacks. Drafting it from round five grants 180 stacks immediately."
+ },
+ "red_blue_remix": {
+  "en": "Red-Blue Remix",
+  "descEn": "Gain two Steelbuff stacks every 5s and two per 10% of enemy champion max health dealt. Patch 7.3d caps this at 75 per minute. Open a chest every 100 stacks."
+ },
+ "duet": {
+  "en": "Duet",
+  "descEn": "Activate to camouflage and add true damage to your next hit. A mark repeats 10/20/50/100% of true damage dealt over 2s with 1/2/3/4 True Damage cards. Cooldown: 2s per target."
+ },
+ "on_the_sly": {
+  "en": "On the Sly",
+  "descEn": "Adds 20% true damage during stealth. Patch 7.3c extended the post-stealth window to 0.5s and uses pre-mitigation damage."
+ },
+ "dual_harmony": {
+  "en": "Dual Harmony",
+  "descEn": "Ability or attack hits send two shuriken. Hits deal true damage and can trigger movement effects. Cooldown: 8s per target."
+ },
+ "disappearing_act": {
+  "en": "Disappearing Act",
+  "descEn": "Three hits deal bonus physical damage, apply on-hit effects and trigger movement effects. Does not grant stealth."
+ },
+ "darkin_beacon": {
+  "en": "Darkin Beacon",
+  "descEn": "Mark a target, then hit it with a different damage type for 12% of the triggering hit’s pre-mitigation damage as bonus true damage (CN tooltip). No healing."
+ },
+ "metal_crown": {
+  "en": "Metal Crown",
+  "descEn": "Casting R boosts offensive stats, resists and health for 7s. Takedowns during that window refresh it and grant permanent stats. Cooldown: 20s."
+ },
+ "crimson_burst": {
+  "en": "Crimson Burst",
+  "descEn": "Three ability hits trigger a paint explosion. That target cannot gain stacks again for 4s. Paint damages enemies and heals allies."
+ },
+ "main_melody": {
+  "en": "Main Melody",
+  "descEn": "Hitting a champion with an ability creates a Prism. Its first impact splashes 50% damage nearby. Hold six; extras attack immediately."
+ },
+ "sing_with_me": {
+  "en": "Sing With Me",
+  "descEn": "Buffing allies summons Prisms. Hits grant a 5% base-health shield and 15% movement speed; when already shielded, restore 2% missing health to allies."
+ },
+ "radiant_vow": {
+  "en": "Radiant Vow",
+  "descEn": "The field shields allies every 3s. Damage taken charges 8s of flat damage block: 10–30 plus 2,000% of heal and shield power, not percentage immunity."
+ },
+ "star_rain": {
+  "en": "Dark Star Rain",
+  "descEn": "Allies in the field subtract 1s of cooldown every 3s. Damage taken charges an 8s window where dealing damage calls meteors, once per second."
+ },
+ "minion_strike": {
+  "en": "Minion Strike",
+  "descEn": "Gain 40% crit chance and allow summon damage to crit. Critical hits are not guaranteed."
+ },
+ "minion_rescue": {
+  "en": "Minion Rescue",
+  "descEn": "Summon attack hits reduce remaining ability cooldowns by 20%, not 20 seconds."
+ },
+ "acid_green": {
+  "en": "Acid Green",
+  "descEn": "Approaching champions grants stacking speed. Throw paint at enemies once per target every 8s. Painted zones damage enemies and heal allies."
+ },
+ "violet_toxin": {
+  "en": "Violet Toxin",
+  "descEn": "Deal ability damage to a champion already taking damage over time to throw paint. It deals magic damage and spreads DoTs between two random enemies hit."
+ },
+ "boss_barrage": {
+  "en": "Boss Barrage",
+  "descEn": "Automatically fires energy toward enemies every 3s. Hits earn Arcade Coins and champion hits stack adaptive force."
+ },
+ "arcane_shadow": {
+  "en": "Arcane Shadow",
+  "descEn": "Basic ability hits on champions or healing/shielding an ally have a 30% chance to repeat the ability at 80% damage, healing or shielding."
+ },
+ "all_in_good_fun": {
+  "en": "All in Good Fun",
+  "descEn": "Actively transform into another champion and tip them. Patch 7.3f reduced the cooldown to 90s."
+ },
+ "mimicking_sands": {
+  "en": "Mimicking Sands",
+  "descEn": "Taking damage charges an avatar that copies your abilities and shares 50% of damage for up to 10s. It takes double damage and deals half. Cooldown: 20s."
+ },
+ "banana_microwave": {
+  "en": "Banana & Microwave",
+  "descEn": "Transform into the champion from your previous game for 20s. Cooldown: 90s."
+ },
+ "accelerating_sorcery": {
+  "en": "Accelerating Sorcery",
+  "descEn": "Ability hits on champions stack haste up to 66 times (2.5 per stack in the CN screenshot, 1.5 in the TW reference). Death banks half the stacks. Each new hit restores one extra stack while reserves last."
+ },
+ "battle_arsenal": {
+  "en": "Battle Arsenal",
+  "descEn": "Item damage has a 60% chance to trigger again. The simultaneous multi-player trigger issue was fixed in 7.3f."
+ },
+ "hextech_shrapnel": {
+  "en": "Hextech Shrapnel",
+  "descEn": "Converts half the damage to another type. Only the converted portion gains 50% extra damage."
+ },
+ "blade_and_shadow": {
+  "en": "Blade and Shadow",
+  "descEn": "After a dash, three blades seek nearby enemies. Consecutive hits on the same target deal 50% less damage."
+ },
+ "duststorm": {
+  "en": "Duststorm",
+  "descEn": "Dashing grants 20 armor, 20 MR and 10% dual penetration for 6s. Kills permanently improve the effect by 5%."
+ },
+ "fast_and_furious": {
+  "en": "Fast and Furious",
+  "descEn": "Crits grant 25% movement and attack speed for 2.5s."
+ },
+ "bigger_and_bigger": {
+  "en": "Bigger and Bigger",
+  "descEn": "Gain 20% size and 400 bonus health. Each takedown adds 0.8% size and 30 health."
+ },
+ "quick_reflexes": {
+  "en": "Quick Reflexes",
+  "descEn": "Spinning or using a spin ability grants 20% damage reduction and fires nearby missiles for 2% target max health as magic damage, restoring 0.6% of your max health."
+ },
+ "galestrike": {
+  "en": "Galestrike",
+  "descEn": "Drag the attack button to charge a line attack with range 9. Each further 0.6s stage adds 30% attack damage, up to four stages total. It is not a dash."
+ },
+ "stack_one_up": {
+  "en": "Stack One Up",
+  "descEn": "Last-hit a minion or champion with ability 1 for +12 permanent damage to that ability per stack. Patch 7.3a separates the damage cooldown from stacking. Hits alone do not stack it."
+ },
+ "upgrade_blossoming_dawn": {
+  "en": "Upgrade: Sword of Blossoming Dawn",
+  "descEn": "Sacrifice 50% of attack damage to heal allies for 300% of the lost amount. Spells alone do not count as attacks."
+ },
+ "soothing_slipstream": {
+  "en": "Soothing Slipstream",
+  "descEn": "Healing or shielding grants 25% move speed. For 5s, the moving target heals nearby allies for 1% max health per pulse (every 1s in the CN screenshot, 0.75s in the TW reference). Cooldown: 8s."
+ },
+ "poro_head": {
+  "en": "Poro Head",
+  "descEn": "Reduces damage taken by 3–12 based on level and reduces incoming true damage by 40%."
+ },
+ "the_brutalizer": {
+  "en": "The Brutalizer",
+  "descEn": "Shrink and gain 10 armor penetration, 10 magic penetration and 30 adaptive force as of 7.3f."
+ },
+ "transmissible_agents": {
+  "en": "Transmissible Agents",
+  "descEn": "Casting a heal or shield shares 40% of that effect with an allied champion. It is not a blanket 40% increase to all healing and shielding."
+ },
+ "veiled_counter": {
+  "en": "Veiled Counter",
+  "descEn": "Dashing reduces incoming attack damage by 15% for 3s and deals physical damage around you every 0.75s."
+ },
+ "chain_reaction": {
+  "en": "Chain Reaction",
+  "descEn": "Casting R creates a radius-5 ring on you or a target hit by R within 1s. After 1s, enemies inside are marked for 20 attacks at 10% damage each. A miss refunds 50% of the 25s cooldown."
+ },
+ "shifting_debris": {
+  "en": "Shifting Debris",
+  "descEn": "Enemy dashes, knockups or displacement within 15 launch a rock dealing area physical damage, including 2% target max health."
+ },
+ "rock_solid": {
+  "en": "Rock Solid",
+  "descEn": "Gain slow immunity and 20% tenacity. Reduce physical and magic hits by 3.5–10.5 based on level."
+ },
+ "slow_empower": {
+  "en": "Slow Empower",
+  "descEn": "Gain 2 armor and MR per 10 bonus movement speed. For each 1% slower the target is, it deals 0.3% less damage to you."
+ },
+ "mountain_mover": {
+  "en": "Mountain Mover",
+  "descEn": "Taking damage stacks 2% movement speed for 8s, up to ten times. At full stacks, gain CC immunity, block projectiles and repel nearby enemies for 4s."
+ },
+ "bloodline_champion": {
+  "en": "Bloodline Champion",
+  "descEn": "Each spell hit on a champion adds 0.8% heal and shield power and 0.4% spell and augment damage for 20s, up to 50 stacks."
+ },
+ "gale_flashstep": {
+  "en": "Gale Flashstep",
+  "descEn": "After three attacks the next grants a speed burst, 15% attack speed for 2s and a 50% W cooldown reduction."
+ },
+ "true_damage_mark": {
+  "en": "True Damage Mark",
+  "descEn": "Attacks mark enemies for 3s. Follow-up attacks add true damage across marked targets, scaling with their number. Cooldown: 0.5s. The CN screenshot lists 10% AD + 2% max health; the TW reference lists 4% AD + 0.4% max health."
+ },
+ "whirlwind_counter": {
+  "en": "Whirlwind Counter",
+  "descEn": "Gain 20% tenacity. Nearby allies who are immobilized receive a 5% health shield and trigger a counter-missile."
+ },
+ "alliance_protocol": {
+  "en": "Alliance Protocol",
+  "descEn": "Charge with spells and attacks. A charged attack resets basic abilities and creates a zone. The CN screenshot shows a 4s zone and a 0.5s cooldown on basic abilities that hit inside. The TW reference instead lists ultimate augment triggers, 15% more damage dealt and 15% less taken against enemies inside."
+ },
+ "healing_punch": {
+  "en": "Healing Punch",
+  "descEn": "Healing or shielding allies cuts basic cooldowns by 0.5s, at most once every 0.5s."
+ },
+ "crit_surge": {
+  "en": "Crit Surge",
+  "descEn": "Crits reduce item cooldowns by 2s. CN also lists 1s off summoner spells; the TW record says abilities."
+ },
+ "extreme_healing": {
+  "en": "Extreme Healing",
+  "descEn": "Healing or shielding permanently stacks heal and shield power. CN: 5% plus 0.3% per trigger. TW capture: 10% plus 0.4%."
+ },
+ "quicksand_devour": {
+  "en": "Quicksand Devour",
+  "descEn": "Casting R grants a 40% max-health shield, 30% size and a 35% nearby slow. Duration and cooldown: 8s."
+ },
+ "thunder_strike_echo": {
+  "en": "Thunder Strike",
+  "descEn": "Gain size plus 40 AP, armor and MR. Casting R grants additional health and resists scaling with AP for 12s."
+ },
+ "healing_winds": {
+  "en": "Healing Winds",
+  "descEn": "Start with 15% physical lifesteal, then stack 1% per attack on a champion up to 40 times."
+ },
+ "brutal_support": {
+  "en": "Brutal Support",
+  "descEn": "Gain 50 range and 10% heal and shield power. Each 1% of that stat grants 4% attack speed and 2% attack damage on hits."
+ },
+ "froststar_wish": {
+  "en": "Froststar Wish",
+  "descEn": "Healing or shielding a low-health ally below 50% restores 1.5% health per second for 10s. Cooldown: 20s per ally."
+ },
+ "blood_pact_armor": {
+  "en": "Blood Pact: Armor",
+  "descEn": "Gain 20 item haste and 10% tenacity. Both increase with missing health, peaking at 20% health."
+ },
+ "mutated_dash": {
+  "en": "Mutated Dash",
+  "descEn": "Turn an eligible non-aimed ability into an aimed dash with 40 extra haste."
+ },
+ "blood_pact_supreme": {
+  "en": "Blood Pact: Supreme",
+  "descEn": "Near champions, spend 0.5% current health per second to deal 3% target max health as magic damage. With three Blood Pact cards, each 10% missing health grants 7% omnivamp, capped at 60%."
+ },
+ "iron_might": {
+  "en": "Iron Might",
+  "descEn": "Armor and MR grant up to 150 ability haste and 100% extra size."
+ },
+ "quick_cooldown": {
+  "en": "Quick Cooldown",
+  "descEn": "Reduce all champion cooldowns by 0.75s per nearby champion taking DoT, once every 1.5s."
+ },
+ "empowered_cc": {
+  "en": "Empowered CC",
+  "descEn": "Applying crowd control permanently grants 1% heal and shield power and max health scaling with that stat."
+ },
+ "arcane_onslaught": {
+  "en": "Arcane Onslaught",
+  "descEn": "Heal for twice the mana spent. Attacks restore 8 plus 2.5% missing mana."
+ },
+ "critical_healing": {
+  "en": "Critical Healing",
+  "descEn": "Healing can crit for a base 140%. Start with 50% healing crit chance, increased by heal and shield power."
+ },
+ "power_belveth": {
+  "en": "Power of Bel'Veth",
+  "descEn": "For 8s after R, consecutive pairs of attacks deal stacking true damage and summon Voidlings. Takedowns improve their size and damage."
+ },
+ "power_gwen": {
+  "en": "Power of Gwen",
+  "descEn": "Ranged damage triggers a 4s mist protecting allies from targeting by enemies outside. Cooldown: 20s. This is not stealth."
+ },
+ "power_zaahen": {
+  "en": "Power of Zaahen",
+  "descEn": "Hits stack AD up to 15 times. Only at full stacks, lethal damage triggers 4s stasis then revival with 25–50% health. Cooldown: 60s."
+ },
+ "power_senna": {
+  "en": "Power of Senna",
+  "descEn": "Collect fallen enemies’ souls for permanent range. The CN tooltip lists 3 per soul; the TW capture lists 4."
+ },
+ "power_illaoi": {
+  "en": "Power of Illaoi",
+  "descEn": "Four attacks on champions summon a tentacle, up to five. Keep attacking to command slams. Moving too far despawns them."
+ },
+ "hex_therapy": {
+  "en": "Hex Therapy",
+  "descEn": "Healing and shielding store up to eight charges for beams dealing 1.5% target max health as magic damage to nearby enemies."
+ },
+ "healing_wave": {
+  "en": "Healing Wave",
+  "descEn": "Healing or shielding releases area magic damage that can crit and apply attack effects. The outer edge deals double damage."
+ },
+ "combo_heal": {
+  "en": "Combo Heal",
+  "descEn": "After healing or shielding, your next attack slows and reveals for 3s, then creates a delayed pull toward the center."
+ },
+ "fade_into_mist": {
+  "en": "Fade into Mist",
+  "descEn": "Block a CC effect every 12s and become unstoppable for 2s. Dashes shave 1s off R and 3s off this cooldown. Not stealth."
+ },
+ "mist_dagger": {
+  "en": "Mist Dagger",
+  "descEn": "Abilities return a dagger on hit. Picking it up deals area magic damage, grants 0.5s stealth and cuts Q cooldown by 2s."
+ },
+ "samadhi_wind": {
+  "en": "Samadhi Wind",
+  "descEn": "Move and attack to reach 40 energy. The next attack creates a 5s field dealing critical damage and pulling inward each second."
+ },
+ "disaster_chain": {
+  "en": "Disaster Chain",
+  "descEn": "Ability hits on champions leave 6s marks. Lightning between two marks damages enemies along the path and grants adaptive force."
+ },
+ "disaster_call": {
+  "en": "Disaster Call",
+  "descEn": "Three spell marks on a champion trigger area lightning and mark other champions caught in it."
+ },
+ "stone_crusher": {
+  "en": "Stone Crusher",
+  "descEn": "The first attack after a dash throws a hammer. Its return a second later damages and knocks enemies back."
+ },
+ "solid_wall": {
+  "en": "Solid Wall",
+  "descEn": "A hit from a champion within 7 has a 20% chance to create a rock between you, dealing physical damage and slowing by 35% for 3s."
+ },
+ "unrivaled_dance": {
+  "en": "Unrivaled Dance",
+  "descEn": "Greatly reduces spell mana costs. Near enemies, spend 5% mana a second for 2% target max health magic damage. Stops and restores mana when low or away."
+ },
+ "flame_mail": {
+  "en": "Flame Mail",
+  "descEn": "Being shielded near enemies creates a 2s resistance field. It pulls enemies at the end and permanently grants 6 health per enemy pulled."
+ },
+ "flame_thrust": {
+  "en": "Flame Thrust",
+  "descEn": "After immobilizing or grounding, your next attack makes you untargetable, hits up to eight nearby enemies and heals for 50% of damage."
+ },
+ "triple_helix": {
+  "en": "Triple Helix",
+  "descEn": "The first attack after casting hits three additional enemies for 100% attack damage."
+ },
+ "adaptive_transform": {
+  "en": "Adaptive Transform",
+  "descEn": "Choose a conversion direction: bonus AD to AP or AP to AD."
+ },
+ "light_em_up": {
+  "en": "Light 'Em Up",
+  "descEn": "Every fourth attack against champions deals area magic damage and gives a 3s movement burst."
+ },
+ "charged_shot": {
+  "en": "Charged Shot",
+  "descEn": "Move, attack or cast to energize. The next attack gains range and speed, restores health and resources, reduces item cooldowns and fires missiles."
+ },
+ "skilled_sniper": {
+  "en": "Skilled Sniper",
+  "descEn": "Hitting an enemy outside the ring with a basic ability sets that ability’s cooldown to 0.5s and reduces ultimate cooldown by 0.5s. Basic attacks do not count."
+ },
+ "blade_call": {
+  "en": "Blade Call",
+  "descEn": "Damaging abilities or empowered attacks against champions call a blade for area physical damage including 6% max health and on-hit effects. Cooldown: 6s per champion."
+ },
+ "sonic_impact": {
+  "en": "Sonic Impact",
+  "descEn": "Attacks add adaptive damage equal to 15% of current movement speed."
+ },
+ "earthwake": {
+  "en": "Earthwake",
+  "descEn": "Movement abilities leave a trail that explodes after 1s, dealing physical damage, slowing enemies and granting speed on hit."
+ },
+ "speed_up_meow": {
+  "en": "Speed Up! Meow!",
+  "descEn": "Projectiles gain 50% speed and 20% damage. This does not affect non-projectile spells."
+ },
+ "giant_slayer": {
+  "en": "Giant Slayer",
+  "descEn": "Shrink 20% and gain 20% speed. Deal 5–15% more damage to larger enemies. Growth effects become shrink effects."
+ },
+ "mad_scientist": {
+  "en": "Mad Scientist",
+  "descEn": "Shrink 20% and gain 15% movement speed and 20 ability haste."
+ }
+}

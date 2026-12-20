@@ -1,0 +1,567 @@
+{
+ "botrk": {
+  "name": "Blade of the Ruined King",
+  "stats": "+40 Attack Damage · +30% Attack Speed",
+  "effect": "Ruination: Basic Attacks deal 5% of the target's current Health as bonus physical damage On-Hit. (Max 60 to Minions and Monsters) Active 90s Deals 15% max health to target champion (Min 100 Damage) and steals 30% of their Move Speed for 3 seconds."
+ },
+ "eclipse": {
+  "name": "Eclipse",
+  "stats": "+65 Attack Damage · +20 Ability Haste",
+  "effect": "Ever Rising Moon Hitting a champion with 2 separate Attacks or Abilities within 2 seconds grants you a Shield for 2 seconds."
+ },
+ "trinity": {
+  "name": "Trinity Force",
+  "stats": "+333 Health · +36 Attack Damage · +30% Attack Speed · +15 Ability Haste",
+  "effect": "Rage: Basic Attacks grant 20 Move Speed for 2 seconds On-Hit. Kills grant 60 Move Speed for 2 seconds. Spellblade of Tons of Damage: After using an ability, the next Basic Attack deals bonus physical damage equal to 200% of base Attack Damage On-Hit (2 second cooldown)."
+ },
+ "bloodthirster": {
+  "name": "Bloodthirster",
+  "stats": "+75 Attack Damage",
+  "effect": "Grants Attack Damage, Life Steal and Life Steal now overheals"
+ },
+ "death_dance": {
+  "name": "Death's Dance",
+  "stats": "+50 Attack Damage · +45 Armor · +15 Ability Haste",
+  "effect": "Ignore Pain A percentage of damage taken is dealt to you over 3 seconds instead. Defy When a champion that you damaged within 3 seconds dies, cleanse Ignore Pain's remaining damage and restore Health over 2 seconds."
+ },
+ "guinsoo": {
+  "name": "Guinsoo's Rageblade",
+  "stats": "+35 Attack Damage · +25% Attack Speed · +30 Ability Power",
+  "effect": "Growing Fury: Basic Attacks (on attack) and spell casts grant 4% Attack Speed and 4 Ability Power for 8 seconds (stacks up to 8 times). Enrage: Falling below 50% Health grants 20% Attack Speed, 10% Life Steal, and 10% Spell Vamp until out of combat (30 second cooldown)."
+ },
+ "infinity_edge": {
+  "name": "Infinity Edge",
+  "stats": "+75 Attack Damage · +25% Crit Chance",
+  "effect": "Infinite Precision: Critical strikes deal 250% damage instead of 200%."
+ },
+ "kraken": {
+  "name": "Kraken Slayer",
+  "stats": "+45 Attack Damage · +35% Attack Speed · +4% Move Speed",
+  "effect": "Bring It Down Every third Attack deals bonus physical damage On-Hit, increased based on their missing Health."
+ },
+ "mortal_reminder": {
+  "name": "Mortal Reminder",
+  "stats": "+35 Attack Damage · +30% Armor Pen · +25% Crit Chance",
+  "effect": "Sepsis Dealing physical damage applies 40% Grievous Wounds to enemy champions for 3 seconds. If an enemy heals for more than 60% of their maximum health while continously affected by Grievous Wounds, it is increased to 80% Grievous Wounds. Grievous Wounds reduces the effectiveness of Healing and Regeneration effects."
+ },
+ "serylda": {
+  "name": "Serylda's Grudge",
+  "stats": "+50 Attack Damage · +35% Armor Pen · +15 Ability Haste",
+  "effect": "Bitter Cold Damaging Abilities Slow enemies below 50% Health by 30% for 1 second."
+ },
+ "sundered_sky": {
+  "name": "Sundered Sky",
+  "stats": "+350 Health · +40 Attack Damage · +15 Ability Haste",
+  "effect": "Lightshield Strike Your first Attack against a champion Critically Strikes and restores Health."
+ },
+ "collector": {
+  "name": "The Collector",
+  "stats": "+50 Attack Damage · +10 Armor Pen · +25% Crit Chance",
+  "effect": "Death Your damage executes champions that are below 5% Health. Taxes Champion kills grant 125 bonus gold."
+ },
+ "atma": {
+  "name": "Atma's Reckoning",
+  "stats": "+500 Health · +25% Crit Chance",
+  "effect": "+500 Health and +25% Crit Chance. Every 100 bonus Health grants 1.5% Crit Chance, capped at 45%: the stacking-tank power item."
+ },
+ "black_cleaver": {
+  "name": "Black Cleaver",
+  "stats": "+400 Health · +40 Attack Damage · +20 Ability Haste",
+  "effect": "Dealing physical damage to enemy champions reduces their Armor"
+ },
+ "chempunk": {
+  "name": "Chempunk Chainsword",
+  "stats": "+400 Health · +45 Attack Damage · +15 Ability Haste",
+  "effect": "Hackshorn Dealing physical damage applies 40% Grievous Wounds to enemy champions for 3 seconds. If an enemy heals for more than 60% of their maximum health while continously affected by Grievous Wounds, it is increased to 80% Grievous Wounds. Grievous Wounds reduces the effectiveness of Healing and Regeneration effects"
+ },
+ "edge_of_night": {
+  "name": "Edge of Night",
+  "stats": "+250 Health · +50 Attack Damage · +12 Armor Pen",
+  "effect": "Annul Gain a Spell Shield that blocks the next enemy Ability. Item's cooldown is restarted if you take damage before it is completed."
+ },
+ "shieldbow": {
+  "name": "Immortal Shieldbow",
+  "stats": "+55 Attack Damage · +25% Crit Chance",
+  "effect": "Lifeline Taking damage that would reduce your Health below 30% grants a Shield for 3 seconds."
+ },
+ "ldr": {
+  "name": "Lord Dominik's Regards",
+  "stats": "+35 Attack Damage · +35% Armor Pen · +25% Crit Chance",
+  "effect": "Overcomes enemies with high health and armor"
+ },
+ "mercurial": {
+  "name": "Mercurial Scimitar",
+  "stats": "+45 Attack Damage · +40 Magic Resist",
+  "effect": "Activate to remove all crowd control debuffs and grant massive Move Speed"
+ },
+ "manamune": {
+  "name": "Muramana",
+  "stats": "+40 Attack Damage · +1200 Mana · +15 Ability Haste",
+  "effect": "Awe: Grants bonus Attack Damage equal to 2% of maximum Mana. UNIQUE Toggle: Single target Spells and Attacks (On-Hit) consume 3% of current Mana to deal bonus physical damage equal to twice the amount of Mana consumed."
+ },
+ "navori": {
+  "name": "Navori Quickblades",
+  "stats": "+25% Crit Chance · +40% Attack Speed · +4% Move Speed",
+  "effect": "+25% Crit Chance, +40% Attack Speed, +4% Move Speed. Basic attacks reduce your non-ultimate cooldowns by 15%."
+ },
+ "runaan": {
+  "name": "Runaan's Hurricane",
+  "stats": "+25% Crit Chance · +40% Attack Speed · +4% Move Speed",
+  "effect": "Ranged attacks fire two bolts at nearby enemies"
+ },
+ "soul_weep": {
+  "name": "Soul Weep",
+  "stats": "+40 Attack Damage · +25% Crit Chance · +25% Attack Speed",
+  "effect": "+40 Attack Damage, +25% Crit Chance, +25% Attack Speed. Basic attacks on champions have a 25% chance to convert part of the damage to true damage; the first attack out of combat gains +100% Attack Speed."
+ },
+ "shojin": {
+  "name": "Spear of Shojin",
+  "stats": "+450 Health · +40 Attack Damage",
+  "effect": "Reduce damage taken from champions by a flat amount. Attack while near multiple enemy champions to increase this amount for a short time."
+ },
+ "statikk": {
+  "name": "Statikk Shiv",
+  "stats": "+40 Attack Damage · +30% Attack Speed · +40 Ability Power · +4% Move Speed",
+  "effect": "Movement builds charges that release chain lightning on basic attack"
+ },
+ "terminus": {
+  "name": "Terminus",
+  "stats": "+35 Attack Damage · +35% Attack Speed",
+  "effect": "Kill minions periodically to heal and grant gold to a nearby ally"
+ },
+ "wits_end": {
+  "name": "Wit's End",
+  "stats": "+50% Attack Speed · +45 Magic Resist · +20% Tenacity",
+  "effect": "Feedback Loop: Basic Attacks deal 42 bonus magic damage On-Hit and increase your Magic Resist by 5 for 5 seconds (stacks up to 4 times.)"
+ },
+ "axiom_arc": {
+  "name": "Axiom Arc",
+  "stats": "+55 Attack Damage · +18 Armor Pen · +20 Ability Haste",
+  "effect": "+55 Attack Damage, +18 Lethality, +20 Ability Haste. If an enemy champion dies within 3s of your damage, refunds a share of your ultimate's total cooldown."
+ },
+ "duskblade": {
+  "name": "Duskblade of Draktharr",
+  "stats": "+55 Attack Damage · +18 Armor Pen · +10 Ability Haste",
+  "effect": "Nightstalker: Your Abilities deal up to an additional 16% damage based on the target's missing health. When a champion that you have damaged within the last 3 seconds dies, you become Untargetable from non-structures for 1.5 seconds (30) until your next action. Mythic Passive: Grants all other Legendary items 5 Abi"
+ },
+ "edge_of_durand": {
+  "name": "Edge of Durand",
+  "stats": "+40 Attack Damage · +25% Crit Chance · +25% Attack Speed",
+  "effect": "+40 Attack Damage, +25% Crit Chance, +25% Attack Speed. Hits and abilities on shielded champions deal bonus physical damage (can crit) and shield you for 50% of it."
+ },
+ "essence_reaver": {
+  "name": "Essence Reaver",
+  "stats": "+55 Attack Damage · +25% Crit Chance · +20 Ability Haste",
+  "effect": "Spellblade After using an Ability, your next Attack deals bonus physical damage and grants Mana On-Hit."
+ },
+ "hexplate": {
+  "name": "Experimental Hexplate",
+  "stats": "+400 Health · +35 Attack Damage · +20% Attack Speed",
+  "effect": "Increases maximum Mana as Mana is spent"
+ },
+ "fiendhunter": {
+  "name": "Fiendhunter Bolts",
+  "stats": "+25% Crit Chance · +45% Attack Speed · +4% Move Speed",
+  "effect": "Night Vigil Gain 30 Ultimate Ability Haste. Opening Barrage After casting your Ultimate, your next 3 basic attacks within 8 seconds gain 50% Attack Speed and Critically Strike for 75% of your normal Critical Strike damage. If an attack would already Critically Strike, it deals normal Critical Strike damage and als"
+ },
+ "rfc": {
+  "name": "Rapid Firecannon",
+  "stats": "+25% Crit Chance · +40% Attack Speed · +4% Move Speed",
+  "effect": "Energized Moving and Attacking generates an Energized Attack. Sharpshooter Your Energized Attack applies 200 bonus magic damage. In addition, Energized attacks gain up to 35% bonus Attack Range."
+ },
+ "rite_of_ruin": {
+  "name": "Rite of Ruin",
+  "stats": "+60 Ability Power · +25% Crit Chance · +20 Ability Haste",
+  "effect": "+60 Ability Power, +25% Crit Chance, +20 Ability Haste. Casting abilities stacks Crit Chance (up to +20%), and abilities can shield you and the nearest ally; strong with crit-ability augments."
+ },
+ "serpents_fang": {
+  "name": "Serpent's Fang",
+  "stats": "+50 Attack Damage · +15 Armor Pen · +10 Ability Haste",
+  "effect": "Shield Reaver Dealing damage to an enemy champion reduces any shields they gain. When you damage an enemy who is unaffected by Shield Reaver, reduce all shields on them. Item performance differs for melee and ranged users."
+ },
+ "stridebreaker": {
+  "name": "Stridebreaker",
+  "stats": "+400 Health · +40 Attack Damage · +25% Attack Speed",
+  "effect": "Cleave Attacks deal physical damage to nearby enemies. Breaking Shockwave Deal physical damage and Slow nearby enemies by 35%. Gain 35% decaying Move Speed per champion hit for 3 seconds."
+ },
+ "youmuu": {
+  "name": "Youmuu's Ghostblade",
+  "stats": "+55 Attack Damage · +15 Armor Pen · +15 Ability Haste · +4% Move Speed",
+  "effect": "Spirit Edge: 20 Lethality Active 45s Grants 20% Move Speed and 40% Attack Speed (lasts 6 seconds for melee champions, 4 seconds for ranged champions)."
+ },
+ "yuntal": {
+  "name": "Yun Tal Wildarrows",
+  "stats": "+50 Attack Damage · +35% Attack Speed",
+  "effect": "Practice Makes Lethal On-Attack, gain Critical Strike Chance permanently up to 25%. Flurry On-Attacking an enemy champion, gain 30% Attack Speed for 6 seconds (30 second cooldown). Attacks reduce this cooldown by 1 second, increased to 2 seconds for Critical Strikes."
+ },
+ "divine_sunderer": {
+  "name": "Divine Sunderer",
+  "stats": "+425 Health · +25 Attack Damage · +25 Ability Haste",
+  "effect": "Spellblade: After using an Ability, your next Attack is enhanced with an additional + target max Health physical damage . If the target is a champion, also heal for 55% of the premitigation damage. 3% Armor Penetration and 3% Magic Penetration"
+ },
+ "galeforce": {
+  "name": "Galeforce",
+  "stats": "+60 Attack Damage · +25% Crit Chance · +4% Move Speed",
+  "effect": "Mythic Passive: Grants all other Legendary items 5 Attack Damage. Maximum missile damage dealt when enemy Health is below 25%. Cloudburst's dash cannot pass through terrain. Active - Cloudburst: Dash in target direction, firing three missiles at the lowest Health enemy near your destination. Deals physical damage, incr"
+ },
+ "goredrinker": {
+  "name": "Goredrinker",
+  "stats": "+350 Health · +40 Attack Damage · +15 Ability Haste",
+  "effect": "Mythic Passive: Grants all other Legendary items 75 Health and 3 Ability Haste. Active - Thirsting Slash: Deal damage to nearby enemies. Restore Health for each champion hit."
+ },
+ "hextech_c44": {
+  "name": "Hextech Optics C44",
+  "stats": "+55 Attack Damage · +25% Crit Chance",
+  "effect": "+55 Attack Damage and +25% Crit Chance. Attacks deal up to 10% bonus damage by distance (max at 550 range) and killing a recently damaged champion grants +100 attack range for 8s."
+ },
+ "hubris": {
+  "name": "Hubris",
+  "stats": "+65 Attack Damage · +18 Armor Pen · +15 Ability Haste",
+  "effect": "+65 Attack Damage, +18 Lethality, +15 Ability Haste. Takedowns grant 70s of bonus Attack Damage that grows with your kill participation: a snowballing fight carry."
+ },
+ "maw": {
+  "name": "Maw of Malmortius",
+  "stats": "+55 Attack Damage · +45 Magic Resist · +10 Ability Haste",
+  "effect": "Feeding Frenzy: Grants 1 Attack Damage for every 2% of missing Health, up to a maximum of 35 Attack Damage. Lifeline: Upon taking magic damage that would reduce Health below 30%, grants a Shield that absorbs 400 magic damage for 5 seconds (90 second cooldown)."
+ },
+ "spectral_cutlass": {
+  "name": "Spectral Cutlass",
+  "stats": "+55 Attack Damage · +20 Armor Pen",
+  "effect": "+55 Attack Damage, +20 Lethality. Active: marks your spot and dashes forward, then returns to the mark after 4s or on recast: a safe dive tool for melee assassins."
+ },
+ "blackfire_torch": {
+  "name": "Blackfire Torch",
+  "stats": "+80 Ability Power · +500 Mana · +20 Ability Haste",
+  "effect": "+80 Ability Power, +500 Mana, +20 Ability Haste, with magic pen in AAA ARAM. Ability damage burns enemies for 3s, and each burning enemy champion grants you bonus Ability Power."
+ },
+ "liandry": {
+  "name": "Liandry's Torment",
+  "stats": "+300 Health · +70 Ability Power",
+  "effect": "Eyes of Pain: 15 Magic Penetration Mana Burn: Dealing spell damage applies a damage-over-time effect for 3 seconds that deals bonus magic damage equal to 2% of the target's current Health per second. This bonus damage is doubled against movement-impaired units and capped at 100 damage per second vs. monsters."
+ },
+ "lich_bane": {
+  "name": "Lich Bane",
+  "stats": "+100 Ability Power · +10 Ability Haste · +5% Move Speed",
+  "effect": "Grants a bonus to next attack after spell cast"
+ },
+ "rabadon": {
+  "name": "Rabadon's Deathcap",
+  "stats": "+130 Ability Power",
+  "effect": "Massively increases Ability Power"
+ },
+ "horizon_focus": {
+  "name": "Horizon Focus",
+  "stats": "+80 Ability Power · +25 Ability Haste",
+  "effect": "Immobilizing a champion causes lightning to strike them"
+ },
+ "infinity_orb": {
+  "name": "Infinity Orb",
+  "stats": "+110 Ability Power · +15 Magic Pen",
+  "effect": "+110 Ability Power and +15 Magic Pen. Abilities and empowered attacks crit enemies below 40% Health for 20% bonus damage."
+ },
+ "luden": {
+  "name": "Luden's Echo",
+  "stats": "+100 Ability Power · +500 Mana · +10 Ability Haste",
+  "effect": "Echo Damaging Abilities consume all the charges to deal an additional magic damage to the target and one additional nearby target per charge. If there are insufficient targets in range, for each remaining shot, repeat the damage on the primary target."
+ },
+ "rylai": {
+  "name": "Rylai's Crystal Scepter",
+  "stats": "+350 Health · +65 Ability Power",
+  "effect": "Frost Crystal: Dealing spell damage Slows the target's Move Speed by 35% for 1.5 seconds (15% for multi-target and damage-over-time spells)."
+ },
+ "stormsurge": {
+  "name": "Stormsurge",
+  "stats": "+90 Ability Power · +15 Magic Pen · +6% Move Speed",
+  "effect": "+90 Ability Power, +15 Magic Pen, +6% Move Speed. Dealing 25% of a champion's max Health within 2.5s marks them with a delayed storm strike and gives you 25% Move Speed."
+ },
+ "void_staff": {
+  "name": "Void Staff",
+  "stats": "+95 Ability Power · +40% Magic Pen",
+  "effect": "+95 Ability Power and +40% Magic Pen: the anti-magic-resist finisher for mages."
+ },
+ "zhonya": {
+  "name": "Zhonya's Hourglass",
+  "stats": "+40 Armor · +110 Ability Power",
+  "effect": "Active 90s Champion becomes Invulnerable and Untargetable for 2.5 seconds, but is unable to move, attack, cast spells, or use items during this time."
+ },
+ "cosmic_drive": {
+  "name": "Cosmic Drive",
+  "stats": "+300 Health · +70 Ability Power · +25 Ability Haste · +4% Move Speed",
+  "effect": "Massive amounts of Cooldown Reduction"
+ },
+ "dawncore": {
+  "name": "Dawncore",
+  "stats": "+60 Ability Power · +400 Mana · +15 Ability Haste",
+  "effect": "+60 Ability Power, +400 Mana, +15 Ability Haste. Every 100 max Mana grants +1% Heal and Shield Power and +1 Ability Power: the enchanter's mana-stacking finisher."
+ },
+ "harmonic_echo": {
+  "name": "Harmonic Echo",
+  "stats": "+200 Health · +25 Ability Power · +20 Ability Haste",
+  "effect": "+200 Health, +25 Ability Power, +50% Mana Regen, +20 Ability Haste. Healing or shielding an ally chain-bounces bonus healing to nearby allies."
+ },
+ "malignance": {
+  "name": "Malignance",
+  "stats": "+90 Ability Power · +500 Mana · +15 Ability Haste",
+  "effect": "Partner with an ally to protect each other"
+ },
+ "morello": {
+  "name": "Morellonomicon",
+  "stats": "+300 Health · +75 Ability Power · +15 Ability Haste",
+  "effect": "Affliction Dealing magic damage applies 40% Grievous Wounds to enemy champions for 3 seconds. If an enemy heals for more than 60% of their maximum health while continously affected by Grievous Wounds, it is increased to 80% Grievous Wounds. Grievous Wounds reduces the effectiveness of Healing and Regeneration effects."
+ },
+ "nashor": {
+  "name": "Nashor's Tooth",
+  "stats": "+50% Attack Speed · +80 Ability Power · +15 Ability Haste",
+  "effect": "Increases Attack Speed, Ability Power, and Cooldown Reduction"
+ },
+ "oceanids_trident": {
+  "name": "Oceanid's Trident",
+  "stats": "+200 Health · +80 Ability Power · +10 Ability Haste",
+  "effect": "+200 Health, +80 Ability Power, +10 Ability Haste. Ability damage to a champion reduces their shields for 3s, a counter to shielded and enchanter teams."
+ },
+ "perplexity": {
+  "name": "Perplexity",
+  "stats": "+85 Ability Power · +7% Magic Pen · +5% Move Speed",
+  "effect": "+85 Ability Power, +7% Magic Pen, +5% Move Speed. Deals up to +30% bonus damage based on the enemy's bonus Health (full at 3000): the mage answer to Heartsteel and Mogul's tanks."
+ },
+ "riftmaker": {
+  "name": "Riftmaker",
+  "stats": "+350 Health · +70 Ability Power · +15 Ability Haste",
+  "effect": "Void Corruption For each second in combat with enemy champions, deal 2% bonus damage, up to 8%. At maximum strength, gain Omnivamp. Void Infusion Gain 2% of your bonus Health as Ability Power."
+ },
+ "seraph": {
+  "name": "Seraph's Embrace",
+  "stats": "+60 Ability Power · +1200 Mana · +25 Ability Haste",
+  "effect": "Insight: Grants Ability Power equal to 3% of maximum Mana. Active 120s Consumes 20 % of current Mana to grant a Shield for 3 seconds that absorbs damage equal to 150 plus the amount of Mana consumed (120 second cooldown)."
+ },
+ "ardent": {
+  "name": "Ardent Censer",
+  "stats": "+50 Ability Power",
+  "effect": "Shield and heal effects on other units grant both of you Attack Speed and their attacks deal additional on-hit magic damage."
+ },
+ "bloodletter": {
+  "name": "Bloodletter's Curse",
+  "stats": "+350 Health · +65 Ability Power · +15 Ability Haste",
+  "effect": "Grant Spell Shield after damaging an enemy with an ability"
+ },
+ "dusk_dawn": {
+  "name": "Dusk and Dawn",
+  "stats": "+300 Health · +20% Attack Speed · +60 Ability Power · +20 Ability Haste",
+  "effect": "Spellblade After using an Ability, your next Attack deals bonus magic damage and heals you for On-Hit and then applies On-Hit effects an additional time."
+ },
+ "echoes_helia": {
+  "name": "Echoes of Helia",
+  "stats": "+200 Health · +40 Ability Power · +50% Ability Power · +50% Base Mana Regen · +20 Ability Haste",
+  "effect": "Damage low-health enemies to trigger a cursed explosion, dealing damage and slowing nearby foes"
+ },
+ "redemption": {
+  "name": "Redemption",
+  "stats": "+40 Ability Power · +50% Base Mana Regen · +10 Ability Haste",
+  "effect": "Activate to heal allies and damage enemies in an area"
+ },
+ "rod_of_ages": {
+  "name": "Rod of Ages",
+  "stats": "+350 Health · +50 Ability Power · +400 Mana",
+  "effect": "Timeless After 2 combat rounds, this item gains an additional 50 Ability Power, 300 Health, and 400 Mana, and you gain a level. Eternity Taking damage from champions restores 7% of premitigation damage as Mana. Casting an ability heals for 25% of Mana spent, up to 20 Health per cast, per second."
+ },
+ "shurelya": {
+  "name": "Shurelya's Battlesong",
+  "stats": "+55 Ability Power · +50% Ability Power · +50% Base Mana Regen · +20 Ability Haste · +4% Move Speed",
+  "effect": "Activate to speed up nearby allies."
+ },
+ "staff_water": {
+  "name": "Staff of Flowing Water",
+  "stats": "+50 Ability Power · +50% Ability Power · +50% Base Mana Regen · +10 Ability Haste",
+  "effect": "Your heals and shields reduce crowd control and grant Move Speed"
+ },
+ "blossoming_dawn": {
+  "name": "Sword of Blossoming Dawn",
+  "stats": "+45 Ability Power · +200 Health · +15 Ability Haste",
+  "effect": "+45 Ability Power, +200 Health, +15 Ability Haste and high Attack Speed. Each basic attack heals the lowest-health nearby ally; the core item of the Upgrade: Sword of Blossoming Dawn augment."
+ },
+ "actualizer": {
+  "name": "Actualizer",
+  "stats": "+80 Ability Power · +7% Magic Pen · +400 Mana · +10 Ability Haste",
+  "effect": "+80 Ability Power, +7% Magic Pen, +400 Mana, +10 Ability Haste. Active (8s, 60s cooldown): doubles mana costs but boosts ability damage, healing and shields and speeds up basic ability cooldowns by 30%."
+ },
+ "banshee": {
+  "name": "Banshee's Veil",
+  "stats": "+105 Ability Power · +40 Magic Resist",
+  "effect": "Intangibility: Grants a Spell Shield that blocks the next enemy ability. This Shield refreshes after no damage is taken from enemy champions for 25 seconds. Shadow Mending: Grants 45 Health Regen per 5 for up to 10 seconds after taking damage from an enemy champion or when the Spell Shield breaks."
+ },
+ "cryptbloom": {
+  "name": "Cryptbloom",
+  "stats": "+75 Ability Power · +30% Magic Pen · +20 Ability Haste",
+  "effect": "Activate to remove all debuffs and grant massive Move Speed"
+ },
+ "rocketbelt": {
+  "name": "Hextech Rocketbelt",
+  "stats": "+250 Health · +70 Ability Power · +20 Ability Haste",
+  "effect": "Activate to dash forward and unleash a fiery explosion"
+ },
+ "imperial_mandate": {
+  "name": "Imperial Mandate",
+  "stats": "+60 Ability Power · +50% Ability Power · +50% Base Mana Regen · +20 Ability Haste",
+  "effect": "Defer damage until later."
+ },
+ "heartsteel": {
+  "name": "Original Heartsteel",
+  "stats": "+700 Health · +150% Base Health Regen · +20 Ability Haste",
+  "effect": "+700 Health, +150% Base Health Regen, +20 Ability Haste. A 2.5s charged attack deals 140 + 5% of your max Health as physical damage and permanently grows your max Health."
+ },
+ "amaranth": {
+  "name": "Amaranth's Twinguard",
+  "stats": "+300 Health · +50 Armor · +50 Magic Resist",
+  "effect": "+300 Health, +50 Armor, +50 Magic Resist. Fighting champions builds up to 5 stacks of Protection; at full stacks you grow 20%, gain 20% Tenacity and 30% bonus Armor and Magic Resist."
+ },
+ "sterak": {
+  "name": "Sterak's Gage",
+  "stats": "+400 Health · +20% Tenacity",
+  "effect": "Shields against large bursts of damage"
+ },
+ "titanic": {
+  "name": "Titanic Hydra",
+  "stats": "+450 Health · +40 Attack Damage",
+  "effect": "Colossus: Gain bonus Attack Damage based off of bonus Health. Cleave: Attacks apply additional damage On-Hit, creating a shockwave that deals damage to enemies behind the target. Titanic Crescent Empower your next Cleave to deal bonus physical damage On-Hit and deal bonus physical damage to enemies behind the target."
+ },
+ "unending_despair": {
+  "name": "Unending Despair",
+  "stats": "+300 Health · +40 Armor · +40 Magic Resist · +10 Ability Haste",
+  "effect": "Anguish Every 4 seconds while in combat with champions, deal magic damage to nearby enemy champions and heal for 250% of the damage dealt."
+ },
+ "fimbulwinter": {
+  "name": "Fimbulwinter",
+  "stats": "+500 Health · +1200 Mana · +15 Ability Haste",
+  "effect": "Awe Gain Health. Everlasting Immobilizing or Slowing (Melee only) an enemy champion grants a Shield for 3 seconds. The Shield is increased by 80% if more than one enemy is nearby."
+ },
+ "gargoyle": {
+  "name": "Gargoyle Stoneplate",
+  "stats": "+200 Health · +45 Armor · +45 Magic Resist · +10 Ability Haste",
+  "effect": "Greatly increases defense near multiple enemies."
+ },
+ "kaenic": {
+  "name": "Kaenic Rookern",
+  "stats": "+350 Health · +100% Health · +100% Base Health Regen · +80 Magic Resist",
+  "effect": "Magebane After not taking magic damage for 15 seconds, gain a magic shield."
+ },
+ "sunfire": {
+  "name": "Sunfire Aegis",
+  "stats": "+350 Health · +40 Armor · +15 Ability Haste",
+  "effect": "High armor. Constantly deals damage to nearby enemies. Immobilize enemies to release a wave of damaging flame"
+ },
+ "thornmail": {
+  "name": "Thornmail",
+  "stats": "+200 Health · +75 Armor",
+  "effect": "Thorns: When struck by an Attack, deal damage to the attacker and apply 40% Grievous Wounds if they are a champion. Grievous Wounds reduces the effectiveness of Healing and Regeneration effects."
+ },
+ "warmog": {
+  "name": "Warmog's Armor",
+  "stats": "+1200 Health · +100% Base Health Regen · +20 Ability Haste",
+  "effect": "+1200 Health, +100% Base Health Regen, +20 Ability Haste. Grants +30% healing and shield received, and regenerates Health quickly after 10s out of combat."
+ },
+ "abyssal_mask": {
+  "name": "Abyssal Mask",
+  "stats": "+350 Health · +45 Magic Resist · +10 Ability Haste",
+  "effect": "Unmake Nearby enemy champions take 12% more magic damage."
+ },
+ "dawnshroud": {
+  "name": "Dawnshroud",
+  "stats": "+250 Health · +50 Armor · +30 Magic Resist",
+  "effect": "+250 Health, +50 Armor, +30 Magic Resist. Immobilizing an enemy champion (or being immobilized) near enemies reveals them for 3s, deals magic damage and boosts your resistances."
+ },
+ "deadmans": {
+  "name": "Dead Man's Plate",
+  "stats": "+350 Health · +70 Armor · +4% Move Speed",
+  "effect": "Shipwrecker While moving, build up Move Speed. Your next Attack discharges built up Move Speed to deal damage. If dealt by a Melee champion at top speed, the Attack also Slows the target. Unsinkable The strength of movement slowing effects is reduced."
+ },
+ "diadem": {
+  "name": "Diadem of Songs",
+  "stats": "+200 Health · +1200 Mana",
+  "effect": "Harmony Gain % Heal and Shield Power. Consonance While you or any ally you've healed or shielded in the last 3 seconds is in combat with champions, each second, heal the lowest health nearby ally champion for."
+ },
+ "force_of_nature": {
+  "name": "Force of Nature",
+  "stats": "+400 Health · +60 Magic Resist · +4% Move Speed",
+  "effect": "Absorb Taking magic damage from enemy Champions grants a stack of Steadfast (max 10) for 7 seconds. Enemy Immobilizing effects grant an additional 2 stacks. Dissipate While at 10 stacks of Steadfast, gain 50 Magic Resist and 14% increased Move Speed. One spell can add a new stack of Steadfast every 1 second."
+ },
+ "frozen_heart": {
+  "name": "Frozen Heart",
+  "stats": "+80 Armor · +400 Mana · +20 Ability Haste",
+  "effect": "Massively increases Armor and slows enemy basic attacks"
+ },
+ "iceborn": {
+  "name": "Iceborn Gauntlet",
+  "stats": "+300 Health · +50 Armor · +250 Mana · +30 Ability Haste",
+  "effect": "Spellblade of True Ice: After using an ability, the next Basic Attack (On-Hit) deals bonus physical damage equal to 125% of base Attack Damage to enemies near the target, and creates a field around the target for 2 seconds that Slows enemy Move Speed by 30% (2 second cooldown, half-sized field if ranged)."
+ },
+ "locket": {
+  "name": "Locket of the Iron Solari",
+  "stats": "+300 Health · +30 Armor · +30 Magic Resist · +10 Ability Haste",
+  "effect": "Solari Resilience: Grants nearby allied champions 15 Health Regen per 5 seconds. Active 60s Grants a Shield to nearby allies for 5 seconds that absorbs up to damage."
+ },
+ "mikael": {
+  "name": "Mikael's Blessing",
+  "stats": "+300 Health · +50% Health · +50% Base Mana Regen · +15 Ability Haste",
+  "effect": "Activate to remove all disabling effects from an allied champion"
+ },
+ "moguls_mail": {
+  "name": "Mogul's Mail",
+  "stats": "+400 Health · +40 Armor · +100% Base Health Regen",
+  "effect": "+400 Health, +40 Armor, +100% Base Health Regen. Banks gold when champions or turrets hurt you, cashes it out as healing out of combat, and turns 120% of total gold earned into max Health: the top tank item in AAA ARAM."
+ },
+ "overlord_bloodmail": {
+  "name": "Overlord's Bloodmail",
+  "stats": "+450 Health · +30 Attack Damage",
+  "effect": "Tyranny Gain 2.5% of your bonus Health as Attack Damage. Retribution Gain up to 10% increased Attack Damage based on your percent missing Health."
+ },
+ "radiant_virtue": {
+  "name": "Radiant Virtue",
+  "stats": "+300 Health · +30 Armor · +30 Magic Resist · +10 Ability Haste",
+  "effect": "Guiding Light: Upon casting your Ultimate you Transcend, increasing your Max Health by 12.5% for 9s. While Transcended you and allies within 1200 range of you heal for 10% of your max Health over the duration (90). Mythic Passive: Grants all other Legendary items 75 Health."
+ },
+ "hollow_radiance": {
+  "name": "Hollow Radiance",
+  "stats": "+400 Health · +40 Magic Resist · +15 Ability Haste",
+  "effect": "Immobilize enemies to gain a shield. Activate to run faster at opponents."
+ },
+ "randuin": {
+  "name": "Randuin's Omen",
+  "stats": "+400 Health · +75 Armor",
+  "effect": "Cold Steel: When hit by Basic Attacks, reduces the attacker's Attack Speed by 15% and Move Speed by 10% for 1 seconds. Active 60s Slows nearby enemy units by 35% for seconds."
+ },
+ "boots_berserk": {
+  "name": "Gunmetal Greaves",
+  "stats": "+45% Attack Speed · +45 Move Speed",
+  "effect": "Hero-specific tier-3 boots: +45% Attack Speed and +45 Move Speed. Basic attacks heal 5 Health, and hitting a champion grants a decaying Move Speed boost."
+ },
+ "boots_ionian": {
+  "name": "Crimson Lucidity",
+  "stats": "+25 Ability Haste · +75% Base Mana Regen · +45 Move Speed",
+  "effect": "+25 Ability Haste, +75% Base Mana Regen, +45 Move Speed and 20% lower summoner spell cooldowns. Healing, shielding or landing abilities grants Move Speed."
+ },
+ "boots_mana": {
+  "name": "Spellslinger's Shoes",
+  "stats": "+35 Ability Power · +18 Magic Pen · +8% Magic Pen · +100% Base Mana Regen · +45 Move Speed",
+  "effect": "+35 Ability Power, +18 Magic Pen, +8% Magic Pen, +100% Base Mana Regen, +45 Move Speed."
+ },
+ "boots_dynamism": {
+  "name": "Armorcrusher Boots",
+  "stats": "+20 Attack Damage · +10 Lethality · +6% Armor Pen · +45 Move Speed",
+  "effect": "+20 Attack Damage, +10 Lethality, +6% Armor Pen, +45 Move Speed, plus +20 Move Speed out of combat."
+ },
+ "boots_steel": {
+  "name": "Armored Advance",
+  "stats": "+150 Health · +30 Armor · +45 Move Speed",
+  "effect": "+150 Health, +30 Armor, +45 Move Speed. Reduces damage from champion basic attacks and grants a physical shield after champion physical damage."
+ },
+ "boots_mercury": {
+  "name": "Chainlaced Crushers",
+  "stats": "+150 Health · +30 Magic Resist · +30% Tenacity · +45 Move Speed",
+  "effect": "+150 Health, +30 Magic Resist, +30% Tenacity, +45 Move Speed. After taking champion magic damage you periodically gain a magic shield."
+ },
+ "boots_glutt": {
+  "name": "Undying Greaves",
+  "stats": "+45 Move Speed",
+  "effect": "+45 Move Speed, adaptive AD/AP and high Omnivamp. Takedowns keep stacking more Omnivamp."
+ }
+}
