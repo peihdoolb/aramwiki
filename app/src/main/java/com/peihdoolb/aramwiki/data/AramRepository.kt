@@ -40,6 +40,8 @@ class AramRepository(private val context: Context) {
         private set
     var combos: List<ComboEntry> = emptyList()
         private set
+    var webGuides: WebGuidesPayload = WebGuidesPayload()
+        private set
     var sets: List<AugmentSet> = emptyList()
         private set
     var items: List<ShopItem> = emptyList()
@@ -142,8 +144,9 @@ class AramRepository(private val context: Context) {
         )
         combos = cardsPayload.combos.sortedWith(
             compareBy(
-                { if (it.community) 0 else 1 },
+                { SearchUtils.comboSortPriority(it) },
                 { SearchUtils.tierRank(it.tier) },
+                { if (it.community) 0 else 1 },
                 { it.en.lowercase() }
             )
         )
@@ -184,6 +187,13 @@ class AramRepository(private val context: Context) {
             json.decodeFromString<TranslationOverlay>(raw)
         }.getOrDefault(TranslationOverlay())
 
+        // Per-champion builds and guide texts are captured from aramwiki's
+        // interactive app. They stay immutable until a new APK snapshot ships.
+        webGuides = runCatching {
+            val raw = context.assets.open("data/web_guides.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+            json.decodeFromString<WebGuidesPayload>(raw)
+        }.getOrDefault(WebGuidesPayload())
+
         rebuildIndexes()
         isLoaded = true
     }
@@ -205,11 +215,13 @@ class AramRepository(private val context: Context) {
         }
         combosByCardId = cardCombos
 
-        // Build COMPLETE champion combo lists mirroring aramwiki.com's exact pin logic
-        // WITHOUT dropping any combo (union of champion.pinnedComboIds + champion.combos + combo.champions).
+        // Mirror the live web guide order for each champion, keep its remaining
+        // related combos below, and attach the champion-specific 6-item build.
         val champCombosMap = mutableMapOf<String, List<ChampionComboItem>>()
         champions.forEach { champ ->
             val det = championDetails[champ.id]
+            val webGuide = webGuides.champions[champ.id]
+            val webOrder = webGuide?.comboOrder?.withIndex()?.associate { it.value to it.index }.orEmpty()
             val curatedIds = buildSet {
                 det?.pinnedComboIds?.forEach { add(it) }
                 det?.combos?.forEach { add(it.id) }
@@ -220,6 +232,7 @@ class AramRepository(private val context: Context) {
             val relatedIds = buildSet {
                 addAll(curatedIds)
                 det?.allComboIds?.forEach { add(it) }
+                addAll(webOrder.keys)
                 combos.forEach { cb ->
                     if (champ.id in cb.champions) add(cb.id)
                 }
@@ -236,8 +249,8 @@ class AramRepository(private val context: Context) {
 
                 val pinKind = when {
                     cb.community -> ComboPinKind.COMMUNITY
-                    isBugOrEx || isSignature -> ComboPinKind.PINNED_EX
-                    isCurated -> ComboPinKind.CURATED
+                    isBugOrEx -> ComboPinKind.PINNED_EX
+                    isCurated || isSignature -> ComboPinKind.CURATED
                     else -> ComboPinKind.RECOMMENDED
                 }
 
@@ -251,18 +264,51 @@ class AramRepository(private val context: Context) {
                 score += (10 - SearchUtils.tierRank(cb.tier)) * 12
                 if (idx >= 0) score += (20 - idx.coerceAtMost(20))
 
-                ChampionComboItem(combo = cb, pinKind = pinKind, score = score)
+                ChampionComboItem(
+                    combo = cb,
+                    pinKind = pinKind,
+                    score = score,
+                    webOrder = webOrder[cb.id],
+                    equipment = webGuide?.combos?.get(cb.id)
+                )
             }.sortedWith(
                 compareBy(
+                    // All combos currently shown by aramwiki come first, in the
+                    // exact order Bug/EX, pinned and top-ranked picks appear there.
+                    { it.webOrder ?: Int.MAX_VALUE },
+                    // Extra related combos then follow the same priority:
+                    // community -> BUG/EX -> pinned -> S+ -> lower tiers.
                     { it.pinKind.ordinal },
-                    { -it.score },
                     { SearchUtils.tierRank(it.combo.tier) },
+                    { -it.score },
                     { it.combo.en.lowercase() }
                 )
             )
             champCombosMap[champ.id] = resolved
         }
         combosByChampId = champCombosMap
+    }
+
+    fun webGuideFor(champId: String): ChampionWebGuide? = webGuides.champions[champId]
+
+    fun globalBuild(comboId: String): GlobalComboBuild? = webGuides.globalCombos[comboId]
+
+    /**
+     * Default six-item build shown on the web before any augment strategy is
+     * selected: preferred boots first, followed by the champion's core items.
+     * Big Spender options occupy the optional seventh slot.
+     */
+    fun defaultEquipment(detail: ChampionDetail): ComboEquipment {
+        val regular = buildList {
+            detail.preferredBoot?.id?.takeIf { it.isNotBlank() }?.let { add(it) }
+            detail.coreItems.forEach { ref ->
+                if (ref.id.isNotBlank() && ref.id !in this) add(ref.id)
+            }
+        }.distinct().take(6)
+        return ComboEquipment(
+            items = regular,
+            kejin = detail.bigSpenderItems.map { it.id }.filter { it.isNotBlank() }.distinct().take(2)
+        )
     }
 
     /** Returns updated count summary on success, or error message. */

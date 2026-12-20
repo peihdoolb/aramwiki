@@ -288,7 +288,71 @@ enum class ComboPinKind {
 data class ChampionComboItem(
     val combo: ComboEntry,
     val pinKind: ComboPinKind,
-    val score: Int
+    val score: Int,
+    /** Position in the live web guide for this champion; null for extra related combos. */
+    val webOrder: Int? = null,
+    /** Champion-specific 6-item build (+ optional 7th-slot Big Spender options). */
+    val equipment: ComboEquipment? = null
+)
+
+// --- Web guide snapshot (computed by aramwiki for a specific champion) ---
+
+@Serializable
+data class ComboEquipment(
+    val items: List<String> = emptyList(),
+    val kejin: List<String> = emptyList()
+)
+
+@Serializable
+data class GlobalComboBuild(
+    val useHeroBuild: Boolean = false,
+    val items: List<String> = emptyList(),
+    val kejin: List<String> = emptyList()
+)
+
+@Serializable
+data class QuickPickGuide(
+    val id: String = "",
+    val group: String = "",
+    val rank: String = "",
+    val guideTarget: String = "",
+    val whyEn: String = "",
+    val whyVi: String = ""
+)
+
+@Serializable
+data class GuideItemRef(
+    val id: String = "",
+    val isKejin: Boolean = false
+)
+
+@Serializable
+data class RemainingCardGuide(
+    val cardId: String = "",
+    val tierLabel: String = "",
+    val whyEn: String = "",
+    val whyVi: String = "",
+    val loopEn: String = "",
+    val loopVi: String = "",
+    val partners: List<String> = emptyList(),
+    val items: List<GuideItemRef> = emptyList(),
+    val strategyId: String = ""
+)
+
+@Serializable
+data class ChampionWebGuide(
+    val quickPicks: List<QuickPickGuide> = emptyList(),
+    val comboOrder: List<String> = emptyList(),
+    val combos: Map<String, ComboEquipment> = emptyMap(),
+    val extraGuides: List<RemainingCardGuide> = emptyList()
+)
+
+@Serializable
+data class WebGuidesPayload(
+    val patch: String = "",
+    val source: String = "",
+    val globalCombos: Map<String, GlobalComboBuild> = emptyMap(),
+    val champions: Map<String, ChampionWebGuide> = emptyMap()
 )
 
 // --- Vietnamese Translation Overlay Models ---

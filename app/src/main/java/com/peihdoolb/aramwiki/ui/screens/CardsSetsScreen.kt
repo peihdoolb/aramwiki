@@ -413,6 +413,7 @@ private fun AugmentSetCard(
     onOpenCard: (String) -> Unit
 ) {
     val cards = set.cardIds.mapNotNull { repository.cardById[it] }
+        .sortedWith(compareBy({ SearchUtils.tierRank(it.tier) }, { it.en.lowercase() }))
     val first = cards.firstOrNull()
     Surface(
         shape = RoundedCornerShape(14.dp),

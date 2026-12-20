@@ -28,7 +28,7 @@ OVERLAY = ASSETS / "vi" / "translations_vi.json"
 
 EXPECTED = {
     "cards": 209,
-    "combos": 93,
+    "combos": 97,
     "sets": 23,
     "items": 113,
     "kejin": 20,
@@ -94,6 +94,7 @@ def main() -> int:
     sim_payload = load_json(DATA / "sim_bench.json")
     meta = load_json(DATA / "meta.json")
     overlay = load_json(OVERLAY)
+    web_guides = load_json(DATA / "web_guides.json")
 
     cards = cards_payload.get("cards", [])
     combos = cards_payload.get("combos", [])
@@ -192,6 +193,83 @@ def main() -> int:
         hidden_count += len(detail.get("hiddenMechanics", []))
     for key in sim_cards:
         check(key in card_ids, f"sim_bench: thẻ {key} không tồn tại")
+
+    # Live-web guide snapshot: exact ordering, per-champion 6-item builds and
+    # the "Remaining Recommended Card Guides" content.
+    web_champs = web_guides.get("champions", {})
+    global_builds = web_guides.get("globalCombos", {})
+    check(web_guides.get("patch") == "7.3h", "web_guides: patch khác 7.3h")
+    check_id_set("web_guides.champions", set(web_champs), champion_ids)
+    check_id_set("web_guides.globalCombos", set(global_builds), combo_ids)
+    check(sum(1 for b in global_builds.values() if b.get("useHeroBuild")) == 28, "web_guides: số combo dùng bản dựng theo tướng khác 28")
+    for combo_id, build in global_builds.items():
+        check(all(i in item_ids for i in build.get("items", [])), f"globalBuild {combo_id}: item thường không hợp lệ")
+        check(all(i in kejin_ids for i in build.get("kejin", [])), f"globalBuild {combo_id}: Đại Gia không hợp lệ")
+        if not build.get("useHeroBuild"):
+            check(bool(build.get("items")), f"globalBuild {combo_id}: combo chung không có trang bị")
+
+    guide_pair_count = 0
+    guide_extra_count = 0
+    guide_pick_count = 0
+    for cid, web in web_champs.items():
+        order = web.get("comboOrder", [])
+        builds = web.get("combos", {})
+        picks = web.get("quickPicks", [])
+        extras = web.get("extraGuides", [])
+        guide_pair_count += len(builds)
+        guide_extra_count += len(extras)
+        guide_pick_count += len(picks)
+        check(len(order) == len(set(order)), f"web_guides {cid}: comboOrder trùng ID")
+        check(set(order) <= set(builds), f"web_guides {cid}: comboOrder thiếu build")
+        check(all(x in combo_ids for x in order), f"web_guides {cid}: comboOrder có ID lạ")
+        for combo_id, build in builds.items():
+            check(combo_id in combo_ids, f"web_guides {cid}: combo {combo_id} không tồn tại")
+            ids = build.get("items", [])
+            check(len(ids) == 6 and len(set(ids)) == 6, f"web_guides {cid}/{combo_id}: bản dựng phải có đúng 6 món khác nhau")
+            check(all(i in item_ids for i in ids), f"web_guides {cid}/{combo_id}: có item thường không hợp lệ")
+            check(all(i in kejin_ids for i in build.get("kejin", [])), f"web_guides {cid}/{combo_id}: có Đại Gia không hợp lệ")
+
+        # The app's old related-combo union plus the web's displayed guide must
+        # all have a concrete champion-specific build in the new snapshot.
+        detail = details[cid]
+        related = set(detail.get("pinnedComboIds", [])) | set(detail.get("allComboIds", [])) | {x["id"] for x in detail.get("combos", [])}
+        related |= {co["id"] for co in combos if cid in (co.get("champions") or [])}
+        related |= set(order)
+        related &= combo_ids
+        check(related <= set(builds), f"web_guides {cid}: thiếu bản dựng cho {sorted(related - set(builds))[:5]}")
+
+        extra_by_card = {g["cardId"]: g for g in extras}
+        check(len(extra_by_card) == len(extras), f"web_guides {cid}: extraGuides trùng thẻ")
+        check(len(picks) in (8, 9), f"web_guides {cid}: số quick picks bất thường ({len(picks)})")
+        seen_pick_ids = set()
+        for pick in picks:
+            pid = pick.get("id", "")
+            check(pid in card_ids, f"web_guides {cid}: quick pick thẻ lạ {pid}")
+            check(pid not in seen_pick_ids, f"web_guides {cid}: quick pick lặp {pid}")
+            seen_pick_ids.add(pid)
+            check(pick.get("group") in {"qp-core", "qp-synergy", "qp-poke"}, f"web_guides {cid}/{pid}: nhóm lạ {pick.get('group')}")
+            target = pick.get("guideTarget", "")
+            if target.startswith("guide-combo-"):
+                check(target.removeprefix("guide-combo-") in builds, f"web_guides {cid}/{pid}: đích combo không có build")
+            elif target.startswith("guide-card-"):
+                check(target.removeprefix("guide-card-") == pid and pid in extra_by_card, f"web_guides {cid}/{pid}: đích thẻ không khớp extra guide")
+            else:
+                check(False, f"web_guides {cid}/{pid}: thiếu đích hướng dẫn")
+        for g in extras:
+            card_id = g.get("cardId", "")
+            check(card_id in card_ids, f"web_guides {cid}: extra guide thẻ lạ {card_id}")
+            check(card_id in seen_pick_ids, f"web_guides {cid}: extra guide {card_id} không nằm trong quick picks")
+            for field in ("tierLabel", "whyEn", "whyVi", "loopEn", "loopVi"):
+                check(bool(str(g.get(field, "")).strip()), f"web_guides {cid}/{card_id}: {field} trống")
+            check(all(x in card_ids for x in g.get("partners", [])), f"web_guides {cid}/{card_id}: partner thẻ lạ")
+            for ref in g.get("items", []):
+                domain = kejin_ids if ref.get("isKejin") else item_ids
+                check(ref.get("id") in domain, f"web_guides {cid}/{card_id}: item ref sai {ref}")
+            strategy = g.get("strategyId", "")
+            check(strategy == "__default__" or strategy in combo_ids, f"web_guides {cid}/{card_id}: strategyId lạ {strategy}")
+    check(guide_pair_count == 1596, f"web_guides: số cặp tướng/combo {guide_pair_count} != 1596")
+    check(guide_pick_count == 1159, f"web_guides: số quick picks {guide_pick_count} != 1159")
+    check(guide_extra_count == 615, f"web_guides: số Remaining Card Guides {guide_extra_count} != 615")
 
     # Icon binaries: verify references, exact expected set and container magic bytes.
     def is_webp(path: Path) -> bool:

@@ -1,6 +1,7 @@
 package com.peihdoolb.aramwiki.data
 
 import com.peihdoolb.aramwiki.data.model.LanguageMode
+import com.peihdoolb.aramwiki.data.model.ComboEntry
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -64,5 +65,26 @@ class SearchUtilsTest {
         assertEquals("English", SearchUtils.pickText("", "English", LanguageMode.BILINGUAL))
         assertEquals("English", SearchUtils.pickText("", "English", LanguageMode.VI_ONLY))
         assertEquals("Tiếng Việt", SearchUtils.pickText("Tiếng Việt", "", LanguageMode.EN_ONLY))
+    }
+
+    @Test
+    fun comboSortPriority_putsBugExThenPinnedThenSPlusOnTop() {
+        fun combo(tier: String = "", category: String = "", community: Boolean = false) =
+            ComboEntry(id = "test", tier = tier, category = category, community = community)
+
+        assertEquals(0, SearchUtils.comboSortPriority(combo(tier = "EX")))
+        assertEquals(0, SearchUtils.comboSortPriority(combo(tier = "S", category = "bug")))
+        assertEquals(1, SearchUtils.comboSortPriority(combo(tier = "S", community = true)))
+        assertEquals(2, SearchUtils.comboSortPriority(combo(tier = "S+")))
+        assertEquals(3, SearchUtils.comboSortPriority(combo(tier = "S")))
+        assertTrue(
+            listOf(
+                combo(tier = "S", community = true),
+                combo(tier = "A"),
+                combo(tier = "EX"),
+                combo(tier = "S+")
+            ).sortedBy { SearchUtils.comboSortPriority(it) }.map { it.tier to it.community } ==
+                listOf("EX" to false, "S" to true, "S+" to false, "A" to false)
+        )
     }
 }

@@ -121,8 +121,8 @@ fun TierBadge(tier: String, modifier: Modifier = Modifier) {
 fun PinKindBadge(pinKind: ComboPinKind, modifier: Modifier = Modifier) {
     val (label, bg, fg, border) = when (pinKind) {
         ComboPinKind.COMMUNITY -> Quad("CỘNG ĐỒNG", Color(0x33F59E0B), Color(0xFFFCD34D), Color(0xFFF59E0B))
-        ComboPinKind.PINNED_EX -> Quad("GHIM · EX", AramColors.RoseSoft, Color(0xFFFFB4C1), AramColors.Rose)
-        ComboPinKind.CURATED -> Quad("GHIM WEB", AramColors.CyanSoft, AramColors.Cyan, AramColors.Cyan.copy(alpha = 0.7f))
+        ComboPinKind.PINNED_EX -> Quad("BUG / EX", AramColors.RoseSoft, Color(0xFFFFB4C1), AramColors.Rose)
+        ComboPinKind.CURATED -> Quad("ĐÃ GHIM", AramColors.CyanSoft, AramColors.Cyan, AramColors.Cyan.copy(alpha = 0.7f))
         ComboPinKind.RECOMMENDED -> Quad("ĐỀ XUẤT", AramColors.EmeraldSoft, AramColors.Emerald, AramColors.Emerald.copy(alpha = 0.6f))
     }
     Row(

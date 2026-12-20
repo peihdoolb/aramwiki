@@ -465,6 +465,22 @@
   "bonus_anvil_goliath": {
    "nameVi": "Chuyên Gia Đe Rèn × Hệ Số Nhân Chỉ Số",
    "descVi": "Cộng dồn Đe Rèn khuếch đại máu và Sức Mạnh Thích Ứng theo phần trăm của Khổng Lồ (Goliath), nên mỗi lần rèn càng giá trị hơn, giúp nhanh chóng chạm tới nội tại ẩn của trang bị ở mốc 40 cộng dồn."
+  },
+  "senna_dual_harmony_earthwake": {
+   "nameVi": "Song Hòa Âm × Địa Chấn",
+   "descVi": "Phi tiêu của Song Hòa Âm được tính là hiệu ứng di chuyển, nên tướng không có lướt vẫn kích hoạt được Địa Chấn. Mỗi kỹ năng hoặc đòn đánh trúng gửi hai phi tiêu sát thương chuẩn (hồi 8 giây mỗi mục tiêu), và mỗi lần bay để lại vệt Địa Chấn nổ sau 1 giây gây sát thương vật lý, làm chậm và tăng tốc khi trúng. Kết hợp với Bão Runaan, có mũi tên áp dụng Song Hòa Âm lên tối đa 3 mục tiêu cùng lúc cho ba vệt chồng lên, hoặc dùng Bóng Tối Xuyên Thấu (Q) của Senna xuyên qua đội địch tụ lại. Song Hòa Âm cũng hoàn thành bộ 2 lá Sát Thương Chuẩn cho Song Tấu, và Dấu Lửa hay Đại Gia thêm hệ số tốc độ đánh và trang bị riêng."
+  },
+  "monkeyking_duststorm_thread_the_needle": {
+   "nameVi": "Bão Cát × Xỏ Kim",
+   "descVi": "Bão Cát cho 20 giáp, 20 kháng phép và 10% xuyên kép trong 6 giây sau mỗi cú lướt, và mỗi lần hạ gục vĩnh viễn cải thiện hiệu ứng đó thêm 5%. Xỏ Kim thêm xuyên giáp và xuyên phép không điều kiện (20% trong ảnh CN, 15% trong bản TW), nên cặp này lột phần lớn kháng của tanker. Wukong nối Nimbus Strike (E) và Warrior Trickster (W) để giữ Bão Cát gần như liên tục, Crushing Blow (Q) bóc giáp mục tiêu, và bản sao cùng đòn xoay đều hưởng xuyên chồng. Jayce, Irelia, Pantheon, Katarina, Akali và Jax cũng lướt đủ thường để giữ hiệu ứng. Dao Vô Tình, Kiếm Phép Xuyên Thấu và Dao Sương Mù thêm xuyên, bóc kháng và hoàn hồi Q, còn Đại Gia thêm một ô trang bị."
+  },
+  "nidalee_quicksand_devour_thunder_strike": {
+   "nameVi": "Cát Lún Nuốt Chửng × Lôi Đình Vang Vọng",
+   "descVi": "Nuốt Cát Lún cho khiên 40% máu tối đa, 30% kích thước và 35% làm chậm xung quanh khi bạn tung R (thời lượng và hồi chiêu 8 giây). Sấm Đánh cho thêm kích thước cùng 40 AP, giáp và kháng phép, và dùng R cho máu và kháng cộng thêm theo AP trong 12 giây. Nidalee kích hoạt cả hai lá mỗi lần đổi Dạng Báo (R): Sấm Đánh biến bộ đồ AP đầy đủ thành khoảng 6,300 đến 6,800 máu tối đa và khoảng 300 giáp và kháng phép, rồi Nuốt Cát Lún bọc lượng máu phình to đó bằng khiên 40% máu tối đa trị giá 2,600 trở lên. Với hồi đổi dạng chỉ 2 đến 3 giây, cửa sổ Sấm Đánh 12 giây luôn được giữ và khiên làm mới đúng lúc khiên trước hết. Kích thước chồng nới tầm Báo Vồ (W) và Cào (E), và vùng làm chậm 35% khiến kẻ địch không thể kéo giãn khỏi Hạ Gục (Q). Kassadin (Riftwalk 2 đến 4 giây), Zoe (Portal Jump 5 đến 6 giây) và Jayce (đổi dạng 4.5 giây) cũng tung R đủ thường để giữ cả hai lá. Khiên chí mạng phép của Nghi Lễ Hủy Diệt chồng lên khiên Nuốt Cát Lún, và Mũ Phù Thủy Rabadon biến AP thêm thành máu và kháng. Đại Gia thêm một ô trang bị."
+  },
+  "fiora_golden_single_neverending_encore": {
+   "nameVi": "Đĩa Đơn Vàng × Encore Bất Tận",
+   "descVi": "Đĩa Đơn Vàng cho 5 tầng Tim Thép mỗi 6 giây, và mỗi đòn kỹ năng trúng đẩy nhanh đồng hồ 0.5 giây. Màn Trình Diễn Bất Tận cho 10 lượt làm mới; dùng hoặc bỏ một lượt làm mới cho 30 tầng, và chọn nó từ vòng 5 cho ngay 180 tầng. Dùng lượt làm mới cho Thợ Săn Nhịp Điệu và Remix Đỏ-Xanh để hoàn thành 4/4 HEARTSTEEL. Lunge (Q) hồi nhanh của Fiora và các đòn Điểm Yếu liên tục rút ngắn đồng hồ Đĩa Đơn Vàng trong khi cô mạnh dần theo AD và máu cộng thêm, và trong video Patch 7.3h thực tế cô vượt 2,000 tầng Tim Thép (20+ rương) vào khoảng phút thứ 7. Irelia, Jayce, Nasus, Smolder và Ezreal cũng tung kỹ năng trúng đủ thường để giữ đồng hồ ngắn. Rương trả thưởng như sau: rương đầu cho 300 vàng hoặc 1 Đe Chỉ Số miễn phí (không cần Chuyên Gia Đe), rương giữa cho 2 Đe Chỉ Số miễn phí, và rương cầu vồng trên cùng là jackpot với 1 lá lõi nâng cấp thưởng thêm mà lượt làm mới còn lại cũng làm mới được. Đại Gia thêm một ô trang bị."
   }
  }
 }

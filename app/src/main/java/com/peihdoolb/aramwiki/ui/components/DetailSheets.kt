@@ -31,7 +31,7 @@ sealed class SheetTarget {
     data class Card(val id: String) : SheetTarget()
     data class Item(val id: String) : SheetTarget()
     data class Rune(val id: String) : SheetTarget()
-    data class Combo(val id: String) : SheetTarget()
+    data class Combo(val id: String, val championId: String? = null) : SheetTarget()
 }
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
@@ -89,7 +89,7 @@ fun AramDetailSheet(
                 is SheetTarget.Combo -> {
                     val combo = repository.comboById[target.id]
                     if (combo != null) {
-                        ComboSheetBody(combo, repository, langMode, onDismiss, onOpenSheet, onOpenChampion)
+                        ComboSheetBody(combo, repository, langMode, target.championId, onDismiss, onOpenSheet, onOpenChampion)
                     } else {
                         MissingBox("Không tìm thấy combo: ${target.id}", onDismiss)
                     }
@@ -558,12 +558,19 @@ private fun ComboSheetBody(
     combo: ComboEntry,
     repo: AramRepository,
     mode: LanguageMode,
+    championId: String?,
     onDismiss: () -> Unit,
     onOpenSheet: (SheetTarget) -> Unit,
     onOpenChampion: (String) -> Unit
 ) {
     val name = repo.comboName(combo, mode)
     val desc = repo.comboDesc(combo, mode)
+    val champion = championId?.let { repo.champById[it] }
+    val globalBuild = repo.globalBuild(combo.id)
+    val championEquipment = championId?.let { repo.webGuideFor(it)?.combos?.get(combo.id) }
+    val displayedEquipment = championEquipment ?: globalBuild
+        ?.takeIf { !it.useHeroBuild && it.items.isNotEmpty() }
+        ?.let { ComboEquipment(items = it.items, kejin = it.kejin) }
 
     Row(
         modifier = Modifier.fillMaxWidth(),
@@ -624,6 +631,47 @@ private fun ComboSheetBody(
         }
     }
 
+    // Equipment that belongs to this combo on the web.
+    if (displayedEquipment != null) {
+        SectionHeader(
+            title = if (champion != null) "Bản dựng 6 trang bị cho ${champion.en}" else "Trang bị combo gợi ý",
+            count = displayedEquipment.items.size,
+            subtitle = if (champion != null) "Thứ tự mua riêng theo tướng, kèm ô thứ 7 Đại Gia nếu có"
+            else "Bản dựng chung của combo; chọn tướng phù hợp để xem bản dựng riêng"
+        )
+        EquipmentBuildStrip(
+            equipment = displayedEquipment,
+            repository = repo,
+            langMode = mode,
+            onOpenItem = { iid -> onOpenSheet(SheetTarget.Item(iid)) },
+            title = if (champion != null) "Bản dựng cho ${champion.en}" else "Bản dựng gợi ý",
+            subtitle = "Chạm từng món để xem giá vàng, chỉ số và nội tại tiếng Việt"
+        )
+    } else if (champion == null && globalBuild?.useHeroBuild == true) {
+        Surface(
+            shape = RoundedCornerShape(10.dp),
+            color = AramColors.CyanSoft,
+            border = BorderStroke(1.dp, AramColors.Cyan.copy(alpha = 0.4f))
+        ) {
+            Text(
+                "Combo này có bản dựng 6 trang bị riêng cho từng tướng. Chạm vào một tướng phù hợp ở mục bên dưới để mở đúng thứ tự mua.",
+                color = AramColors.TextPrimary,
+                fontSize = 12.5.sp,
+                lineHeight = 18.sp,
+                modifier = Modifier.padding(10.dp)
+            )
+        }
+    } else if (combo.items.isNotEmpty()) {
+        SectionHeader("Trang bị gợi ý", combo.items.size)
+        EquipmentBuildStrip(
+            equipment = ComboEquipment(items = combo.items),
+            repository = repo,
+            langMode = mode,
+            onOpenItem = { iid -> onOpenSheet(SheetTarget.Item(iid)) },
+            title = "Trang bị combo gợi ý"
+        )
+    }
+
     // Full combo guide
     Surface(
         shape = RoundedCornerShape(12.dp),
@@ -665,39 +713,6 @@ private fun ComboSheetBody(
                 ) {
                     GameIcon(repo.cardIconUri(card.id), card.en, 28.dp)
                     Text(repo.cardName(card, mode), color = AramColors.TextPrimary, fontSize = 12.sp)
-                }
-            }
-        }
-    }
-
-    // Synergy items
-    if (combo.items.isNotEmpty()) {
-        SectionHeader("Trang bị cộng hưởng", combo.items.size)
-        combo.items.mapNotNull { repo.itemById[it] }.forEach { item ->
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(AramColors.SurfaceElevated, RoundedCornerShape(10.dp))
-                    .border(1.dp, AramColors.Border, RoundedCornerShape(10.dp))
-                    .clickable { onOpenSheet(SheetTarget.Item(item.id)) }
-                    .padding(8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                GameIcon(repo.itemIconUri(item.id), item.name, 40.dp)
-                Column(modifier = Modifier.weight(1f)) {
-                    LocalizedHeading(repo.itemName(item, mode), item.name, mode, fontSize = 13.5f)
-                    val s = repo.itemStats(item, mode)
-                    if (s.isNotBlank()) {
-                        Text(s, color = AramColors.Gold, fontSize = 11.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    }
-                    val ef = repo.itemEffect(item, mode)
-                    if (ef.isNotBlank()) {
-                        Text(ef, color = AramColors.TextMuted, fontSize = 11.5.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                    }
-                }
-                if (item.price > 0) {
-                    Text("${item.price}g", color = AramColors.Gold, fontSize = 11.5.sp, fontWeight = FontWeight.Bold)
                 }
             }
         }

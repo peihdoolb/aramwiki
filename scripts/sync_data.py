@@ -69,8 +69,9 @@ def strip_cjk(obj):
         "aliases",
     }
     if isinstance(obj, dict):
-        # Special case: nested {en, zh, zh-tw, ko} maps like item.name/stats/effect
-        if "en" in obj and set(obj.keys()).issubset({"en", "zh", "zh-tw", "ko"}):
+        # Special case: nested localized maps like item.name/stats/effect.
+        # aramwiki now also ships a "vi" entry, so flatten any {en + locales} map.
+        if "en" in obj and set(obj.keys()).issubset({"en", "zh", "zh-tw", "zhTw", "ko", "vi"}):
             return obj["en"]
         return {k: strip_cjk(v) for k, v in obj.items() if k not in drop_keys}
     if isinstance(obj, list):

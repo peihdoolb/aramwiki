@@ -53,11 +53,47 @@ fun ChampionDetailScreen(
         return
     }
 
-    val allCombos = remember(champId, repository.combosByChampId) {
+    val webGuide = remember(champId, repository.webGuides) { repository.webGuideFor(champId) }
+    val allCombos = remember(champId, repository.combosByChampId, repository.webGuides) {
         repository.getChampionCombos(champId)
     }
+    val quickPickRank = remember(webGuide) {
+        webGuide?.quickPicks?.mapIndexed { index, pick -> pick.id to index }?.toMap().orEmpty()
+    }
+    val sortedCore = remember(detail, quickPickRank) {
+        detail.coreCards.sortedWith(
+            compareBy(
+                { SearchUtils.tierRank(repository.cardById[it.id]?.tier.orEmpty()) },
+                { quickPickRank[it.id] ?: Int.MAX_VALUE },
+                { it.id }
+            )
+        )
+    }
+    val sortedFlex = remember(detail, quickPickRank) {
+        detail.flexCards.sortedWith(
+            compareBy(
+                { SearchUtils.tierRank(repository.cardById[it.id]?.tier.orEmpty()) },
+                { quickPickRank[it.id] ?: Int.MAX_VALUE },
+                { it.id }
+            )
+        )
+    }
+    val defaultEquipment = remember(detail, repository.items) { repository.defaultEquipment(detail) }
+    val extraGuides = webGuide?.extraGuides.orEmpty()
+
     var selectedRuneBuildIdx by remember(champId) { mutableIntStateOf(0) }
-    val pinnedCount = allCombos.count { it.pinKind != ComboPinKind.RECOMMENDED }
+    val selectedRuneBuild = detail.runeBuilds.getOrNull(
+        selectedRuneBuildIdx.coerceIn(0, (detail.runeBuilds.size - 1).coerceAtLeast(0))
+    )
+    val selectedRuneCardIds = selectedRuneBuild?.cards?.toSet().orEmpty()
+    val selectedRuneLabel = selectedRuneBuild
+        ?.let { repository.runeBuildLabel(detail.id, it, langMode) }
+        .orEmpty()
+
+    val bugExCount = allCombos.count { it.pinKind == ComboPinKind.PINNED_EX }
+    val pinnedCount = allCombos.count { it.pinKind != ComboPinKind.RECOMMENDED && it.pinKind != ComboPinKind.PINNED_EX }
+    val sPlusCount = allCombos.count { it.combo.tier.equals("S+", ignoreCase = true) }
+    val totalRecommended = webGuide?.quickPicks?.size ?: 0
 
     Column(
         modifier = Modifier
@@ -123,7 +159,7 @@ fun ChampionDetailScreen(
                     }
                     IconButton(onClick = onTogglePin) {
                         Icon(
-                            imageVector = if (isPinned) Icons.Rounded.PushPin else Icons.Rounded.PushPin,
+                            imageVector = Icons.Rounded.PushPin,
                             contentDescription = if (isPinned) "Bỏ ghim" else "Ghim tướng",
                             tint = if (isPinned) AramColors.Gold else AramColors.TextMuted
                         )
@@ -138,10 +174,10 @@ fun ChampionDetailScreen(
             contentPadding = PaddingValues(14.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // 1. Quick Tips & Balance note
+            // 1. Quick tips & balance note
             val tips = repository.champTips(detail, langMode)
             val balance = repository.champBalance(detail, langMode)
-            if (tips.isNotBlank() || balance.isNotBlank()) {
+            if (tips.isNotBlank() || balance.isNotBlank() || detail.tags.isNotEmpty()) {
                 item {
                     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (tips.isNotBlank()) {
@@ -183,7 +219,12 @@ fun ChampionDetailScreen(
                                         horizontalArrangement = Arrangement.spacedBy(6.dp)
                                     ) {
                                         Icon(Icons.Rounded.Tune, null, tint = AramColors.Cyan, modifier = Modifier.size(15.dp))
-                                        Text("Điều chỉnh ARAM (Patch ${detail.patch.ifBlank { repository.meta.patch }})", color = AramColors.Cyan, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                        Text(
+                                            "Điều chỉnh ARAM (Patch ${detail.patch.ifBlank { repository.meta.patch }})",
+                                            color = AramColors.Cyan,
+                                            fontSize = 12.sp,
+                                            fontWeight = FontWeight.Bold
+                                        )
                                         if (langMode != LanguageMode.EN_ONLY && repository.vi.champions[detail.id]?.balanceVi.isNullOrBlank()) {
                                             SmallTagPill("EN", AramColors.Amber)
                                         }
@@ -204,219 +245,22 @@ fun ChampionDetailScreen(
                 }
             }
 
-            // 2. ALL Combos (Pinned Community / EX / BUG / Curated + ALL Recommended!)
-            if (allCombos.isNotEmpty()) {
-                item {
-                    SectionHeader(
-                        title = "Combo đề xuất & GHIM",
-                        count = allCombos.size,
-                        subtitle = "$pinnedCount combo ghim ưu tiên (Cộng đồng / EX / Web) · Hiển thị đầy đủ không cắt bớt"
-                    )
-                }
-                items(allCombos, key = { "combo_${it.combo.id}" }) { comboItem ->
-                    ChampionComboCard(
-                        item = comboItem,
-                        repository = repository,
-                        langMode = langMode,
-                        onOpenSheet = onOpenSheet
-                    )
-                }
-            }
-
-            // 3. Core Item Build + Boot + Big Spender Items
-            if (detail.coreItems.isNotEmpty() || detail.preferredBoot != null || detail.bigSpenderItems.isNotEmpty()) {
-                item {
-                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        SectionHeader(
-                            title = "Lộ trình Trang bị",
-                            count = detail.coreItems.size + (if (detail.preferredBoot != null) 1 else 0),
-                            subtitle = "Chạm từng trang bị để xem chỉ số & nội tại đầy đủ"
-                        )
-                        Surface(
-                            shape = RoundedCornerShape(14.dp),
-                            color = AramColors.Surface,
-                            border = BorderStroke(1.dp, AramColors.Border)
-                        ) {
-                            Column(
-                                modifier = Modifier.fillMaxWidth().padding(12.dp),
-                                verticalArrangement = Arrangement.spacedBy(12.dp)
-                            ) {
-                                if (detail.coreItems.isNotEmpty()) {
-                                    Text("Trang bị cốt lõi", color = AramColors.Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold)
-                                    FlowRow(
-                                        horizontalArrangement = Arrangement.spacedBy(10.dp),
-                                        verticalArrangement = Arrangement.spacedBy(10.dp)
-                                    ) {
-                                        detail.coreItems.forEachIndexed { idx, ref ->
-                                            val item = repository.itemById[ref.id]
-                                            ItemTileChip(
-                                                order = idx + 1,
-                                                name = item?.let { repository.itemName(it, langMode) } ?: ref.en,
-                                                sub = item?.let { "${it.price}g" } ?: "",
-                                                iconUri = repository.itemIconUri(ref.id),
-                                                tier = item?.tier ?: "",
-                                                onClick = { onOpenSheet(SheetTarget.Item(ref.id)) }
-                                            )
-                                        }
-                                    }
-                                }
-
-                                if (detail.preferredBoot != null) {
-                                    val bootRef = detail.preferredBoot
-                                    val bootItem = repository.itemById[bootRef.id]
-                                    HorizontalDivider(color = AramColors.Border)
-                                    Text("Giày ưu tiên", color = AramColors.Cyan, fontSize = 12.sp, fontWeight = FontWeight.Bold)
-                                    Row(
-                                        modifier = Modifier
-                                            .fillMaxWidth()
-                                            .background(AramColors.SurfaceElevated, RoundedCornerShape(10.dp))
-                                            .clickable { onOpenSheet(SheetTarget.Item(bootRef.id)) }
-                                            .padding(8.dp),
-                                        verticalAlignment = Alignment.CenterVertically,
-                                        horizontalArrangement = Arrangement.spacedBy(10.dp)
-                                    ) {
-                                        GameIcon(repository.itemIconUri(bootRef.id), bootRef.en, 42.dp)
-                                        Column(modifier = Modifier.weight(1f)) {
-                                            LocalizedHeading(
-                                                bootItem?.let { repository.itemName(it, langMode) } ?: bootRef.en,
-                                                bootRef.en,
-                                                langMode,
-                                                fontSize = 13.5f
-                                            )
-                                            val s = bootItem?.let { repository.itemStats(it, langMode) }.orEmpty()
-                                            if (s.isNotBlank()) {
-                                                Text(s, color = AramColors.Gold, fontSize = 11.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                                            }
-                                            val ef = bootItem?.let { repository.itemEffect(it, langMode) }.orEmpty()
-                                            if (ef.isNotBlank()) {
-                                                Text(ef, color = AramColors.TextMuted, fontSize = 11.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                                            }
-                                        }
-                                    }
-                                }
-
-                                if (detail.bigSpenderItems.isNotEmpty()) {
-                                    HorizontalDivider(color = AramColors.Border)
-                                    Text(
-                                        "Trang bị Big Spender (nếu có thẻ Đại Gia)",
-                                        color = AramColors.Rose,
-                                        fontSize = 12.sp,
-                                        fontWeight = FontWeight.Bold
-                                    )
-                                    FlowRow(
-                                        horizontalArrangement = Arrangement.spacedBy(10.dp),
-                                        verticalArrangement = Arrangement.spacedBy(10.dp)
-                                    ) {
-                                        detail.bigSpenderItems.forEach { ref ->
-                                            val item = repository.itemById[ref.id]
-                                            ItemTileChip(
-                                                order = null,
-                                                name = item?.let { repository.itemName(it, langMode) } ?: ref.en,
-                                                sub = item?.let { "${it.price}g" } ?: "",
-                                                iconUri = repository.itemIconUri(ref.id),
-                                                tier = item?.tier ?: "",
-                                                isSpecial = true,
-                                                onClick = { onOpenSheet(SheetTarget.Item(ref.id)) }
-                                            )
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            // 4. Core Cards
-            if (detail.coreCards.isNotEmpty()) {
-                item {
-                    SectionHeader(
-                        title = "Thẻ cường hóa cốt lõi",
-                        count = detail.coreCards.size,
-                        subtitle = "Ưu tiên bốc đầu tiên khi xuất hiện"
-                    )
-                }
-                items(detail.coreCards, key = { "core_${it.id}" }) { rec ->
-                    val card = repository.cardById[rec.id]
-                    val reason = repository.coreReason(detail.id, rec, langMode)
-                    ChampionCardRow(
-                        cardId = rec.id,
-                        card = card,
-                        fallbackName = rec.en,
-                        reasonText = reason,
-                        repository = repository,
-                        langMode = langMode,
-                        isCore = true,
-                        onClick = { onOpenSheet(SheetTarget.Card(rec.id)) }
-                    )
-                }
-            }
-
-            // 5. Flex Cards
-            if (detail.flexCards.isNotEmpty()) {
-                item {
-                    SectionHeader(
-                        title = "Thẻ linh hoạt (tùy tình huống)",
-                        count = detail.flexCards.size
-                    )
-                }
-                item {
-                    FlowRow(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        detail.flexCards.forEach { rec ->
-                            val card = repository.cardById[rec.id]
-                            Row(
-                                modifier = Modifier
-                                    .background(AramColors.Surface, RoundedCornerShape(10.dp))
-                                    .border(1.dp, AramColors.Border, RoundedCornerShape(10.dp))
-                                    .clickable { onOpenSheet(SheetTarget.Card(rec.id)) }
-                                    .padding(horizontal = 8.dp, vertical = 6.dp),
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(6.dp)
-                            ) {
-                                GameIcon(
-                                    repository.cardIconUri(rec.id),
-                                    rec.en,
-                                    30.dp,
-                                    borderColor = AramColors.tierColor(card?.tier ?: "")
-                                )
-                                Column {
-                                    LocalizedHeading(
-                                        primary = card?.let { repository.cardName(it, langMode) } ?: rec.en,
-                                        englishOriginal = card?.en ?: rec.en,
-                                        mode = langMode,
-                                        fontSize = 12f,
-                                        maxLines = 1
-                                    )
-                                    if (!card?.tier.isNullOrBlank()) {
-                                        Text(
-                                            card!!.tier,
-                                            color = AramColors.tierColor(card.tier),
-                                            fontSize = 10.sp,
-                                            fontWeight = FontWeight.Bold
-                                        )
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            // 6. Rune Builds switcher
+            // 2. RUNE BUILDS FIRST: choose the playstyle before the in-game combo/items.
             if (detail.runeBuilds.isNotEmpty()) {
                 item {
                     val safeIdx = selectedRuneBuildIdx.coerceIn(0, detail.runeBuilds.lastIndex)
                     val rb = detail.runeBuilds[safeIdx]
+                    val orderedRuneCards = rb.cards.mapNotNull { repository.cardById[it] }
+                        .sortedWith(compareBy({ SearchUtils.tierRank(it.tier) }, { it.en.lowercase() }))
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        SectionHeader("Bảng ngọc gợi ý", detail.runeBuilds.size)
+                        SectionHeader(
+                            title = "Bảng ngọc gợi ý",
+                            count = detail.runeBuilds.size,
+                            subtitle = "Bước 1 · Chọn bảng ngọc theo lối chơi trước khi vào trận"
+                        )
                         if (detail.runeBuilds.size > 1) {
                             Row(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .horizontalScroll(rememberScrollState()),
+                                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
                                 horizontalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
                                 detail.runeBuilds.forEachIndexed { idx, build ->
@@ -448,11 +292,12 @@ fun ChampionDetailScreen(
                                 modifier = Modifier.fillMaxWidth().padding(12.dp),
                                 verticalArrangement = Arrangement.spacedBy(10.dp)
                             ) {
-                                Text(
-                                    repository.runeBuildLabel(detail.id, rb, langMode),
-                                    color = AramColors.Purple,
-                                    fontSize = 14.5.sp,
-                                    fontWeight = FontWeight.Bold
+                                LocalizedHeading(
+                                    primary = repository.runeBuildLabel(detail.id, rb, langMode),
+                                    englishOriginal = rb.labelEn,
+                                    mode = langMode,
+                                    fontSize = 14.5f,
+                                    maxLines = 2
                                 )
                                 val note = repository.runeBuildNote(detail.id, rb, langMode)
                                 if (note.isNotBlank()) {
@@ -496,29 +341,34 @@ fun ChampionDetailScreen(
                                         }
                                     }
                                 }
-                                if (rb.cards.isNotEmpty()) {
+                                if (orderedRuneCards.isNotEmpty()) {
                                     HorizontalDivider(color = AramColors.Border)
-                                    Text("Thẻ cộng hưởng với bảng ngọc:", color = AramColors.TextMuted, fontSize = 11.5.sp)
+                                    Text(
+                                        "Thẻ cộng hưởng với bảng ngọc · ${orderedRuneCards.size} thẻ",
+                                        color = AramColors.TextMuted,
+                                        fontSize = 11.5.sp
+                                    )
                                     FlowRow(
                                         horizontalArrangement = Arrangement.spacedBy(6.dp),
                                         verticalArrangement = Arrangement.spacedBy(6.dp)
                                     ) {
-                                        rb.cards.forEach { cid ->
-                                            val card = repository.cardById[cid]
+                                        orderedRuneCards.forEach { card ->
                                             Row(
                                                 modifier = Modifier
                                                     .background(AramColors.SurfaceElevated, RoundedCornerShape(8.dp))
-                                                    .clickable { onOpenSheet(SheetTarget.Card(cid)) }
+                                                    .border(1.dp, AramColors.tierColor(card.tier).copy(alpha = 0.4f), RoundedCornerShape(8.dp))
+                                                    .clickable { onOpenSheet(SheetTarget.Card(card.id)) }
                                                     .padding(horizontal = 6.dp, vertical = 4.dp),
                                                 verticalAlignment = Alignment.CenterVertically,
                                                 horizontalArrangement = Arrangement.spacedBy(5.dp)
                                             ) {
-                                                GameIcon(repository.cardIconUri(cid), card?.en ?: cid, 20.dp)
+                                                GameIcon(repository.cardIconUri(card.id), card.en, 20.dp, borderColor = AramColors.tierColor(card.tier))
                                                 Text(
-                                                    card?.let { repository.cardName(it, langMode) } ?: cid,
+                                                    card.let { repository.cardName(it, langMode) },
                                                     color = AramColors.TextPrimary,
                                                     fontSize = 11.sp
                                                 )
+                                                TierBadge(card.tier)
                                             }
                                         }
                                     }
@@ -529,7 +379,162 @@ fun ChampionDetailScreen(
                 }
             }
 
-            // 7. Hidden Mechanics
+            // 3. Recommended augment cards, grouped by Tier with S+ first.
+            if (sortedCore.isNotEmpty()) {
+                item {
+                    SectionHeader(
+                        title = "Thẻ cường hóa cốt lõi",
+                        count = sortedCore.size,
+                        subtitle = "Xếp theo Tier: S+ → S → A → B · Ưu tiên bốc đầu tiên khi xuất hiện"
+                    )
+                }
+                items(sortedCore, key = { "core_${it.id}" }) { rec ->
+                    val card = repository.cardById[rec.id]
+                    ChampionCardRow(
+                        cardId = rec.id,
+                        card = card,
+                        fallbackName = rec.en,
+                        reasonText = repository.coreReason(detail.id, rec, langMode),
+                        repository = repository,
+                        langMode = langMode,
+                        isCore = true,
+                        onClick = { onOpenSheet(SheetTarget.Card(rec.id)) }
+                    )
+                }
+            }
+
+            if (sortedFlex.isNotEmpty()) {
+                item {
+                    SectionHeader(
+                        title = "Thẻ linh hoạt (tùy tình huống)",
+                        count = sortedFlex.size,
+                        subtitle = "Cũng được xếp S+ → S → A → B, không để thẻ Tier thấp xen giữa"
+                    )
+                }
+                item {
+                    FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        sortedFlex.forEach { rec ->
+                            val card = repository.cardById[rec.id]
+                            Row(
+                                modifier = Modifier
+                                    .background(AramColors.Surface, RoundedCornerShape(10.dp))
+                                    .border(1.dp, AramColors.Border, RoundedCornerShape(10.dp))
+                                    .clickable { onOpenSheet(SheetTarget.Card(rec.id)) }
+                                    .padding(horizontal = 8.dp, vertical = 6.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                GameIcon(
+                                    repository.cardIconUri(rec.id),
+                                    rec.en,
+                                    30.dp,
+                                    borderColor = AramColors.tierColor(card?.tier ?: "")
+                                )
+                                Column {
+                                    LocalizedHeading(
+                                        primary = card?.let { repository.cardName(it, langMode) } ?: rec.en,
+                                        englishOriginal = card?.en ?: rec.en,
+                                        mode = langMode,
+                                        fontSize = 12f,
+                                        maxLines = 1
+                                    )
+                                    if (!card?.tier.isNullOrBlank()) {
+                                        TierBadge(card?.tier.orEmpty())
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            // 4. COMBOS: exact web guide order, each with its champion-specific 6-item build.
+            if (allCombos.isNotEmpty()) {
+                item {
+                    SectionHeader(
+                        title = "Combo đề xuất (thứ tự theo web)",
+                        count = allCombos.size,
+                        subtitle = "Bước 2 · $bugExCount BUG/EX · $pinnedCount đã ghim · $sPlusCount S+ nằm trên · Mỗi combo đã kèm bản dựng 6 trang bị riêng"
+                    )
+                }
+                items(allCombos, key = { "combo_${it.combo.id}" }) { comboItem ->
+                    ChampionComboCard(
+                        item = comboItem,
+                        championId = detail.id,
+                        championName = detail.en,
+                        repository = repository,
+                        langMode = langMode,
+                        selectedRuneBuildLabel = selectedRuneLabel,
+                        selectedRuneCardIds = selectedRuneCardIds,
+                        onOpenSheet = onOpenSheet
+                    )
+                }
+            }
+
+            // 5. Remaining Recommended Card Guides (the extra quick-pick cards not covered by a combo above).
+            if (extraGuides.isNotEmpty()) {
+                item {
+                    SectionHeader(
+                        title = "Hướng dẫn các thẻ đề xuất còn lại",
+                        count = extraGuides.size,
+                        subtitle = "Remaining Recommended Card Guides · Bổ sung ${extraGuides.size} thẻ để phủ đủ $totalRecommended/$totalRecommended thẻ đề xuất"
+                    )
+                }
+                items(extraGuides, key = { "guide_${it.cardId}" }) { guide ->
+                    RemainingCardGuideCard(
+                        guide = guide,
+                        repository = repository,
+                        langMode = langMode,
+                        onOpenCard = { cid -> onOpenSheet(SheetTarget.Card(cid)) },
+                        onOpenItem = { iid -> onOpenSheet(SheetTarget.Item(iid)) },
+                        onOpenCombo = { comboId -> onOpenSheet(SheetTarget.Combo(comboId, detail.id)) }
+                    )
+                }
+            }
+
+            // 6. DEFAULT ITEMS LAST: choose after champion -> rune -> combo.
+            if (defaultEquipment.items.isNotEmpty()) {
+                item {
+                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        SectionHeader(
+                            title = "Lộ trình Trang bị",
+                            count = defaultEquipment.items.size,
+                            subtitle = "Bước 3 · Bản dựng mặc định khi chưa áp dụng combo riêng · Chạm từng món để xem giá vàng, chỉ số, nội tại tiếng Việt"
+                        )
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = AramColors.Surface,
+                            border = BorderStroke(1.dp, AramColors.Border)
+                        ) {
+                            Column(
+                                modifier = Modifier.fillMaxWidth().padding(12.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                EquipmentBuildStrip(
+                                    equipment = defaultEquipment,
+                                    repository = repository,
+                                    langMode = langMode,
+                                    onOpenItem = { iid -> onOpenSheet(SheetTarget.Item(iid)) },
+                                    title = "Bản dựng mặc định · ${defaultEquipment.items.size} trang bị",
+                                    subtitle = "Thứ tự mua: Giày ưu tiên → 5 món cốt lõi → ô thứ 7 Đại Gia nếu có thẻ"
+                                )
+                                HorizontalDivider(color = AramColors.Border)
+                                Text(
+                                    "Mỗi combo ở trên đã kèm bản dựng 6 món riêng của ${detail.en}. Khi không theo combo nào, hãy dùng bản dựng mặc định này. Chỉ mua món Đại Gia 4000 vàng sau khi đã có thẻ Đại Gia và hoàn thành trang bị lõi thường.",
+                                    color = AramColors.TextSecondary,
+                                    fontSize = 12.sp,
+                                    lineHeight = 18.sp
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
+            // 7. Hidden mechanics & special interactions
             if (detail.hiddenMechanics.isNotEmpty()) {
                 item {
                     SectionHeader(
@@ -606,8 +611,12 @@ fun ChampionDetailScreen(
 @Composable
 private fun ChampionComboCard(
     item: ChampionComboItem,
+    championId: String,
+    championName: String,
     repository: AramRepository,
     langMode: LanguageMode,
+    selectedRuneBuildLabel: String,
+    selectedRuneCardIds: Set<String>,
     onOpenSheet: (SheetTarget) -> Unit
 ) {
     val combo = item.combo
@@ -617,6 +626,7 @@ private fun ChampionComboCard(
         ComboPinKind.CURATED -> AramColors.Cyan.copy(alpha = 0.55f)
         ComboPinKind.RECOMMENDED -> AramColors.Border
     }
+    val runeOverlap = combo.cards.count { it in selectedRuneCardIds }
 
     Surface(
         shape = RoundedCornerShape(14.dp),
@@ -624,20 +634,28 @@ private fun ChampionComboCard(
         border = BorderStroke(1.2.dp, borderColor),
         modifier = Modifier
             .fillMaxWidth()
-            .clickable { onOpenSheet(SheetTarget.Combo(combo.id)) }
+            .clickable { onOpenSheet(SheetTarget.Combo(combo.id, championId)) }
     ) {
         Column(
             modifier = Modifier.padding(12.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            // Badges + Title
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                 verticalArrangement = Arrangement.spacedBy(4.dp)
             ) {
+                if (item.webOrder != null) {
+                    SmallTagPill("WEB #${item.webOrder + 1}", AramColors.TextSecondary)
+                }
                 PinKindBadge(item.pinKind)
                 TierBadge(combo.tier)
                 SmallTagPill(SearchUtils.categoryVi(combo.category), AramColors.Cyan)
+                if (runeOverlap > 0) {
+                    SmallTagPill(
+                        "Hợp bảng ngọc · $runeOverlap/${combo.cards.size}",
+                        AramColors.Emerald
+                    )
+                }
             }
 
             LocalizedHeading(
@@ -680,7 +698,25 @@ private fun ChampionComboCard(
                 }
             }
 
-            // Full Guide text (NEVER truncated on champion build screen!)
+            // Exact champion-specific build shown by the web for this combo.
+            if (item.equipment != null) {
+                EquipmentBuildStrip(
+                    equipment = item.equipment,
+                    repository = repository,
+                    langMode = langMode,
+                    onOpenItem = { iid -> onOpenSheet(SheetTarget.Item(iid)) },
+                    title = "Bản dựng 6 trang bị cho $championName",
+                    subtitle = "Thứ tự mua riêng theo tướng · Chạm từng món để xem chi tiết"
+                )
+            } else {
+                Text(
+                    "Web chưa có bản dựng riêng cho combo này ở tướng $championName.",
+                    color = AramColors.TextMuted,
+                    fontSize = 11.5.sp
+                )
+            }
+
+            // Full guide text
             val desc = repository.comboDesc(combo, langMode)
             if (desc.isNotBlank()) {
                 Text(
@@ -720,85 +756,14 @@ private fun ChampionComboCard(
                 }
             }
 
-            // Synergy items
-            if (combo.items.isNotEmpty()) {
-                Row(
-                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(6.dp)
-                ) {
-                    Text("Đồ hợp:", color = AramColors.Gold, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
-                    combo.items.forEach { iid ->
-                        val shopItem = repository.itemById[iid]
-                        Row(
-                            modifier = Modifier
-                                .background(AramColors.SurfaceMuted, RoundedCornerShape(8.dp))
-                                .border(0.8.dp, AramColors.Border, RoundedCornerShape(8.dp))
-                                .clickable { onOpenSheet(SheetTarget.Item(iid)) }
-                                .padding(horizontal = 5.dp, vertical = 3.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(4.dp)
-                        ) {
-                            GameIcon(repository.itemIconUri(iid), shopItem?.name ?: iid, 22.dp)
-                            Text(
-                                shopItem?.let { repository.itemName(it, langMode) } ?: iid,
-                                color = AramColors.TextPrimary,
-                                fontSize = 10.5.sp
-                            )
-                        }
-                    }
-                }
+            if (selectedRuneBuildLabel.isNotBlank() && runeOverlap > 0) {
+                Text(
+                    "Bảng ngọc đang chọn: $selectedRuneBuildLabel · Thẻ trong combo trùng ${runeOverlap}/${combo.cards.size} thẻ cộng hưởng.",
+                    color = AramColors.Emerald.copy(alpha = 0.9f),
+                    fontSize = 11.sp,
+                    lineHeight = 16.sp
+                )
             }
-        }
-    }
-}
-
-@Composable
-private fun ItemTileChip(
-    order: Int?,
-    name: String,
-    sub: String,
-    iconUri: String,
-    tier: String,
-    isSpecial: Boolean = false,
-    onClick: () -> Unit
-) {
-    Column(
-        horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = Modifier
-            .width(74.dp)
-            .clickable(onClick = onClick)
-    ) {
-        Box {
-            GameIcon(
-                uri = iconUri,
-                fallbackText = name,
-                size = 50.dp,
-                borderColor = if (isSpecial) AramColors.Rose else AramColors.tierColor(tier),
-                borderWidth = 1.5.dp
-            )
-            if (order != null) {
-                Box(
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .background(AramColors.Gold, RoundedCornerShape(bottomEnd = 6.dp, topStart = 9.dp))
-                        .padding(horizontal = 5.dp, vertical = 1.dp)
-                ) {
-                    Text("$order", color = AramColors.Background, fontSize = 9.5.sp, fontWeight = FontWeight.ExtraBold)
-                }
-            }
-        }
-        Spacer(Modifier.height(3.dp))
-        Text(
-            name,
-            color = AramColors.TextPrimary,
-            fontSize = 10.5.sp,
-            maxLines = 2,
-            overflow = TextOverflow.Ellipsis,
-            lineHeight = 12.sp
-        )
-        if (sub.isNotBlank()) {
-            Text(sub, color = AramColors.Gold, fontSize = 9.5.sp)
         }
     }
 }

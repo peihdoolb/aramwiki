@@ -1,5 +1,6 @@
 package com.peihdoolb.aramwiki.data
 
+import com.peihdoolb.aramwiki.data.model.ComboEntry
 import java.text.Normalizer
 
 object SearchUtils {
@@ -148,6 +149,17 @@ object SearchUtils {
         "C" -> 7
         "ĐẶC BIỆT" -> 8
         else -> 9
+    }
+
+    /**
+     * General Combo tab priority: BUG/EX first, then verified community pins
+     * ("ghim"), then regular S+ and the remaining tiers in rank order.
+     */
+    fun comboSortPriority(combo: ComboEntry): Int = when {
+        combo.category.equals("bug", ignoreCase = true) || combo.tier.equals("EX", ignoreCase = true) -> 0
+        combo.community -> 1
+        combo.tier.equals("S+", ignoreCase = true) -> 2
+        else -> 3
     }
 
     fun pickText(vi: String, en: String, mode: com.peihdoolb.aramwiki.data.model.LanguageMode): String {

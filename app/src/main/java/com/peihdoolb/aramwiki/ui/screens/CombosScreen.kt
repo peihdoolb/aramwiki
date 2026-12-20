@@ -22,6 +22,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.peihdoolb.aramwiki.data.AramRepository
 import com.peihdoolb.aramwiki.data.SearchUtils
+import com.peihdoolb.aramwiki.data.model.ComboEquipment
 import com.peihdoolb.aramwiki.data.model.ComboEntry
 import com.peihdoolb.aramwiki.data.model.ComboPinKind
 import com.peihdoolb.aramwiki.data.model.LanguageMode
@@ -91,6 +92,11 @@ fun CombosScreen(
                 fontSize = 18.sp,
                 fontWeight = FontWeight.ExtraBold
             )
+            Text(
+                "Ưu tiên BUG/EX → Cộng đồng đã ghim → S+ → các bậc còn lại",
+                color = AramColors.TextMuted,
+                fontSize = 11.sp
+            )
             AramSearchBar(
                 query = query,
                 onQueryChange = { query = it },
@@ -149,6 +155,7 @@ private fun ComboListCard(
         combo.tier.equals("EX", true) || combo.category.equals("bug", true) -> AramColors.Rose.copy(alpha = 0.7f)
         else -> AramColors.Border
     }
+    val globalBuild = repo.globalBuild(combo.id)
 
     Surface(
         shape = RoundedCornerShape(14.dp),
@@ -218,23 +225,44 @@ private fun ComboListCard(
                 lineHeight = 19.sp
             )
 
-            // Synergy items
-            if (combo.items.isNotEmpty()) {
-                Row(
-                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(6.dp)
-                ) {
-                    Text("Đồ hợp:", color = AramColors.Gold, fontSize = 10.5.sp, fontWeight = FontWeight.Bold)
-                    combo.items.forEach { iid ->
-                        val item = repo.itemById[iid]
-                        GameIcon(
-                            uri = repo.itemIconUri(iid),
-                            fallbackText = item?.name ?: iid,
-                            size = 28.dp,
-                            modifier = Modifier.clickable { onOpenSheet(SheetTarget.Item(iid)) }
+            // Same item presentation as the web combo explorer: a generic build
+            // for global combos, or a prompt to choose a champion when the build
+            // is computed per champion.
+            when {
+                globalBuild?.useHeroBuild == true -> {
+                    Surface(
+                        shape = RoundedCornerShape(9.dp),
+                        color = AramColors.CyanSoft,
+                        border = BorderStroke(1.dp, AramColors.Cyan.copy(alpha = 0.4f))
+                    ) {
+                        Text(
+                            "Chọn một tướng phù hợp bên dưới để xem bản dựng 6 trang bị riêng.",
+                            color = AramColors.TextPrimary,
+                            fontSize = 11.5.sp,
+                            lineHeight = 16.sp,
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp)
                         )
                     }
+                }
+                globalBuild != null && (globalBuild.items.isNotEmpty() || globalBuild.kejin.isNotEmpty()) -> {
+                    EquipmentBuildStrip(
+                        equipment = ComboEquipment(items = globalBuild.items, kejin = globalBuild.kejin),
+                        repository = repo,
+                        langMode = mode,
+                        onOpenItem = { iid -> onOpenSheet(SheetTarget.Item(iid)) },
+                        title = "Trang bị gợi ý theo combo",
+                        subtitle = "Bản dựng chung · Mở tướng phù hợp để xem bản dựng 6 món riêng"
+                    )
+                }
+                combo.items.isNotEmpty() -> {
+                    EquipmentBuildStrip(
+                        equipment = ComboEquipment(items = combo.items),
+                        repository = repo,
+                        langMode = mode,
+                        onOpenItem = { iid -> onOpenSheet(SheetTarget.Item(iid)) },
+                        title = "Trang bị gợi ý theo combo",
+                        subtitle = "Bản dựng chung"
+                    )
                 }
             }
 
